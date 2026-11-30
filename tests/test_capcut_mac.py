@@ -111,6 +111,45 @@ class MacCapCutTests(unittest.TestCase):
         self.assertEqual(app_meta["draft_fold_path"], str(app_folder))
         self.assertTrue((app_folder / "draft_cover.jpg").is_file())
 
+    def test_accepts_capcut_99_template_layout(self):
+        # 9.9.0 keeps template.tmp and attachment_editing.json only in the timeline folder.
+        for path in (self.template / "draft_info.json",
+                     self.template / "Timelines" / "TEMPLATE-ID" / "draft_info.json"):
+            info = json.loads(path.read_text())
+            info.update({
+                "new_version": "195.0.0",
+                "platform": {"os": "mac", "app_version": "9.9.0"},
+                "last_modified_platform": {"os": "mac", "app_version": "9.9.0"},
+            })
+            path.write_text(json.dumps(info))
+        timeline = self.template / "Timelines" / "TEMPLATE-ID"
+        (self.template / "template.tmp").rename(timeline / "template.tmp")
+        (self.template / "attachment_editing.json").rename(timeline / "attachment_editing.json")
+
+        with patch("capcut_mac.subprocess.run", side_effect=self.fake_subprocess):
+            create_mac98_draft(
+                self.draft, self.preview, "s1", self.output_root,
+                projects_dir=self.projects,
+            )
+
+        output_info = json.loads((self.draft / "draft_info.json").read_text())
+        self.assertEqual(output_info["new_version"], "195.0.0")
+        self.assertEqual(output_info["platform"]["app_version"], "9.9.0")
+        out_timeline = self.draft / "Timelines" / output_info["id"]
+        self.assertTrue((out_timeline / "template.tmp").is_file())
+        self.assertTrue((out_timeline / "attachment_editing.json").is_file())
+
+    def test_unsupported_version_is_rejected(self):
+        info = json.loads((self.template / "draft_info.json").read_text())
+        info["platform"]["app_version"] = "9.7.0"
+        (self.template / "draft_info.json").write_text(json.dumps(info))
+        with patch("capcut_mac.subprocess.run", side_effect=self.fake_subprocess):
+            with self.assertRaises(FileNotFoundError):
+                create_mac98_draft(
+                    self.draft, self.preview, "s1", self.output_root,
+                    projects_dir=self.projects,
+                )
+
     def test_missing_source_media_is_rejected(self):
         content = json.loads((self.draft / "draft_content.json").read_text())
         content["materials"]["videos"][0]["path"] = str(self.base / "missing.mp4")

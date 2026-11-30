@@ -8,6 +8,7 @@
 * 채널별 영상 목록 조회 조건 - 최근 50개
 
 # TODO
+* vim 설치
 * 캡컷 directory와 내용 동일한가?
 * db 백업, dj channel에서 좋아요누르기 댓글달기
 * sound 효과음 추가

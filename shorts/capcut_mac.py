@@ -9,8 +9,8 @@ import uuid
 from pathlib import Path
 
 
-VERSION = "9.8.0"
-NEW_VERSION = "193.0.0"
+# CapCut app version -> draft "new_version" written by that app on macOS.
+SUPPORTED_VERSIONS = {"9.8.0": "193.0.0", "9.9.0": "195.0.0"}
 
 
 def projects_root():
@@ -42,11 +42,10 @@ def find_native_template(root):
         timeline = folder / "Timelines" / str(timeline_id)
         if (
             platform.get("os") == "mac"
-            and platform.get("app_version") == VERSION
-            and info.get("new_version") == NEW_VERSION
+            and SUPPORTED_VERSIONS.get(platform.get("app_version")) == info.get("new_version")
             and str(folder) in registered
             and (folder / "draft_meta_info.json").is_file()
-            and (folder / "template.tmp").is_file()
+            and _template_file(folder, "template.tmp").is_file()
             and (folder / "template-2.tmp").is_file()
             and (folder / "Timelines" / "project.json").is_file()
             and (timeline / "draft_info.json").is_file()
@@ -55,13 +54,24 @@ def find_native_template(root):
             candidates.append((folder, blank))
     if not candidates:
         raise FileNotFoundError(
-            "A registered native CapCut 9.8.0 project is required; "
+            "A registered native CapCut project "
+            f"({', '.join(SUPPORTED_VERSIONS)}) is required; "
             "create and save a project in CapCut before rendering"
         )
     return max(
         candidates,
         key=lambda item: (item[1], item[0].stat().st_mtime_ns),
     )[0]
+
+
+def _template_file(template, filename):
+    """CapCut 9.8.0 keeps some files at the project root; 9.9.0 keeps them
+    only inside the main timeline folder."""
+    template = Path(template)
+    if (template / filename).is_file():
+        return template / filename
+    timeline_id = _read_json(template / "draft_info.json").get("id")
+    return template / "Timelines" / str(timeline_id) / filename
 
 
 def _read_json(path):
@@ -99,7 +109,7 @@ def _write_project(folder, template, project, meta, meta_id, created_us):
                      "draft_info.json.bak"):
         (folder / filename).write_text(project_json, encoding="utf-8")
 
-    legacy = _read_json(Path(template) / "template.tmp")
+    legacy = _read_json(_template_file(template, "template.tmp"))
     legacy.update(project)
     _write_json(folder / "template.tmp", legacy, compact=True)
 
@@ -110,7 +120,7 @@ def _write_project(folder, template, project, meta, meta_id, created_us):
         (timeline_folder / filename).write_text(project_json, encoding="utf-8")
     _write_json(timeline_folder / "template.tmp", legacy, compact=True)
     for filename in ("attachment_editing.json", "attachment_pc_common.json"):
-        shutil.copy2(Path(template) / filename, timeline_folder / filename)
+        shutil.copy2(_template_file(template, filename), timeline_folder / filename)
 
     index = _read_json(Path(template) / "Timelines" / "project.json")
     index["id"] = timeline_id
@@ -221,7 +231,7 @@ def create_mac98_draft(draft_folder, rendered_video, short_id, output_root,
         "id": str(uuid.uuid4()).upper(),
         "name": short_id,
         "version": native_info["version"],
-        "new_version": NEW_VERSION,
+        "new_version": native_info["new_version"],
         "platform": copy.deepcopy(native_info["platform"]),
         "last_modified_platform": copy.deepcopy(native_info["last_modified_platform"]),
     })
@@ -283,4 +293,4 @@ def create_mac98_draft(draft_folder, rendered_video, short_id, output_root,
     })
     registry["all_draft_store"].append(entry)
     _write_registry(root, registry)
-    print("CapCut 9.8.0 draft registered:", app_folder)
+    print(f"CapCut {native_info['platform']['app_version']} draft registered:", app_folder)
