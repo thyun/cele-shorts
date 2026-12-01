@@ -12,6 +12,7 @@ from title_style import highlight_color, title_parts
 from narration import narration_clips
 from history import connect, import_json, lookup, record_generation, record_uses, video_id
 from crop import validate_crops
+import captions as caption_fx
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -44,6 +45,7 @@ def validate_visual_options(short):
     if short.get("editorial_position", "bottom") not in {"top", "bottom"}:
         raise ValueError(f"{short['id']}: editorial_position은 top 또는 bottom이어야 합니다")
     validate_crops(short)
+    caption_fx.validate(short)
     for start, end, text in short.get("editorial_notes", []):
         if not isinstance(text, str) or not text.strip() or "\n" in text:
             raise ValueError(f"{short['id']}: 추가 화면 문구는 비어 있지 않은 한 줄이어야 합니다")

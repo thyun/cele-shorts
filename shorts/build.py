@@ -1,5 +1,6 @@
-import json, os, subprocess, sys
+import json, math, os, subprocess, sys
 from PIL import Image, ImageDraw, ImageFont
+import captions as caption_fx
 from title_style import highlight_color, title_parts
 from narration import narration_clips
 from crop import segment_crop, source_dimensions
@@ -18,6 +19,10 @@ os.makedirs(OUT, exist_ok=True)
 os.makedirs(PNG_DIR, exist_ok=True)
 FONT = "/System/Library/Fonts/AppleSDGothicNeo.ttc"
 W, H = 1080, 1920
+FPS = 30
+CAPTION_SIZE, CAPTION_Y, CAPTION_STROKE = 64, 1560, 9
+# Styled captions are rendered as a transparent frame sequence for this band only.
+CAPTION_BAND_TOP, CAPTION_BAND_HEIGHT = 1430, 420
 
 
 def font(size):
@@ -70,6 +75,99 @@ def title_png(path, short):
     im.save(path)
 
 
+def rgba(color):
+    return tuple(round(c * 255) for c in color) + (255,)
+
+
+def caption_font(text):
+    probe = ImageDraw.Draw(Image.new("RGBA", (1, 1)))
+    size = CAPTION_SIZE
+    while size > 30 and probe.textlength(text, font=font(size)) > W - 120:
+        size -= 2
+    return size
+
+
+def draw_word(draw, xy, text, start, end, f, base, spans):
+    """Draw text[start:end] at xy: black outline first, then colour runs."""
+    word = text[start:end]
+    draw.text(xy, word, font=f, fill=(0, 0, 0, 255),
+              stroke_width=CAPTION_STROKE, stroke_fill=(0, 0, 0, 255))
+    cuts = sorted({start, end, *(p for s, e, _ in spans for p in (s, e) if start < p < end)})
+    for a, b in zip(cuts, cuts[1:]):
+        color = next((c for s, e, c in spans if s <= a and b <= e), base)
+        x = xy[0] + draw.textlength(text[start:a], font=f)
+        draw.text((x, xy[1]), text[a:b], font=f, fill=rgba(color))
+
+
+def caption_band(short, index, visible, scale):
+    """Caption band image showing the first ``visible`` words, the last one at ``scale``."""
+    text = short["captions"][index][2]
+    base, spans = caption_fx.caption_colors(short, index)
+    size = caption_font(text)
+    f = font(size)
+    band = Image.new("RGBA", (W, CAPTION_BAND_HEIGHT), (0, 0, 0, 0))
+    d = ImageDraw.Draw(band)
+    spans_shown = caption_fx.word_spans(text)[:visible]
+    # Lay out the whole caption centred first; words then fill in from the left
+    # at their final positions, so the line never shifts while it is revealed.
+    x0 = (W - d.textlength(text, font=f)) / 2
+    y = CAPTION_Y - CAPTION_BAND_TOP
+    for k, (start, end) in enumerate(spans_shown):
+        x = x0 + d.textlength(text[:start], font=f)
+        if k < visible - 1 or abs(scale - 1) < 1e-3:
+            draw_word(d, (x, y), text, start, end, f, base, spans)
+            continue
+        box = d.textbbox((x, y), text[start:end], font=f, stroke_width=CAPTION_STROKE)
+        big = font(round(size * scale))
+        word = Image.new("RGBA", (W, CAPTION_BAND_HEIGHT), (0, 0, 0, 0))
+        draw_word(ImageDraw.Draw(word), (0, 0), text, start, end, big, base, spans)
+        word = word.crop(word.getbbox())
+        cx, cy = (box[0] + box[2]) / 2, (box[1] + box[3]) / 2
+        band.alpha_composite(word, (round(cx - word.width / 2), round(cy - word.height / 2)))
+    return band
+
+
+def caption_windows(short, to_out):
+    """Output (start, end) of each caption, mapped in order so repeated source ranges resolve."""
+    windows, cursor = [], -1.0
+    for a, b, _ in short["captions"]:
+        oa = to_out(a, cursor)
+        ob = to_out(b, oa)
+        windows.append((oa, ob))
+        cursor = ob
+    return windows
+
+
+def caption_frames(short, to_out, total, folder):
+    """Write one PNG per output frame for the styled caption band; return the input pattern."""
+    os.makedirs(folder, exist_ok=False)
+    timeline = []
+    for k, (oa, ob) in enumerate(caption_windows(short, to_out)):
+        times = [to_out(t, oa) for t in caption_fx.word_times(short, k)]
+        if not caption_fx.animated(short):
+            times = [oa] * len(times)
+        timeline.append((oa, ob, times))
+    cache = {}
+    for frame in range(math.ceil(total * FPS - 1e-6)):
+        t = frame / FPS
+        key = None
+        for k, (oa, ob, times) in enumerate(timeline):
+            if oa <= t < ob:
+                visible = max(1, sum(1 for wt in times if wt <= t + 1e-6))
+                age = t - max(oa, times[visible - 1])
+                key = (k, visible, round(caption_fx.pop_scale(age), 3))
+                break
+        if key not in cache:
+            path = os.path.join(folder, f"cache_{len(cache):04d}.png")
+            if key is None:
+                Image.new("RGBA", (W, CAPTION_BAND_HEIGHT), (0, 0, 0, 0)).save(path)
+            else:
+                caption_band(short, *key).save(path)
+            cache[key] = path
+        os.link(cache[key], os.path.join(folder, f"{frame:05d}.png"))
+    return os.path.join(folder, "%05d.png")
+
+
 def srt_time(t):
     ms = int(round(t * 1000))
     return f"{ms//3600000:02d}:{ms//60000%60:02d}:{ms//1000%60:02d},{ms%1000:03d}"
@@ -87,9 +185,11 @@ def build(s):
         acc += (b - a) / SPEED
     total = acc
 
-    def to_out(t):
+    def to_out(t, after=-1.0):
+        # Source ranges may repeat (e.g. a hook line reused at the end): take the
+        # first segment containing t whose output time is not before ``after``.
         for (a, b, _), o in zip(segs, offs):
-            if a - 1e-6 <= t <= b + 1e-6:
+            if a - 1e-6 <= t <= b + 1e-6 and o + (t - a) / SPEED >= after - 1e-6:
                 return o + (t - a) / SPEED
         raise ValueError(t)
 
@@ -122,11 +222,12 @@ def build(s):
     intro_duration = clips.get("intro", {}).get("duration", 0)
     if "intro" in clips:
         srt.append((0, intro_duration, clips["intro"]["text"]))
-    for k, (a, b, t) in enumerate(s["captions"], 1):
-        oa, ob = to_out(a), to_out(b)
-        p = f"{PNG_DIR}/{s['id']}_c{k}.png"
-        text_png(p, t, 64, 1560, (255, 255, 255, 255), 9)
-        pngs.append((p, oa, ob))
+    for k, (oa, ob) in enumerate(caption_windows(s, to_out), 1):
+        t = s["captions"][k - 1][2]
+        if not caption_fx.styled(s):
+            p = f"{PNG_DIR}/{s['id']}_c{k}.png"
+            text_png(p, t, CAPTION_SIZE, CAPTION_Y, (255, 255, 255, 255), CAPTION_STROKE)
+            pngs.append((p, oa, ob))
         srt.append((oa + intro_duration, ob + intro_duration, t))
 
     for k, (a, b, text) in enumerate(s.get("editorial_notes", []), 1):
@@ -151,6 +252,11 @@ def build(s):
         idx = n + j
         fc.append(f"[{last}][{idx}:v]overlay=0:0:enable='between(t,{oa:.3f},{ob:.3f})'[o{j}]")
         last = f"o{j}"
+    if caption_fx.styled(s):
+        pattern = caption_frames(s, to_out, total, os.path.join(PNG_DIR, f"{s['id']}_captions"))
+        inputs += ["-framerate", str(FPS), "-i", pattern]
+        fc.append(f"[{last}][{n + len(pngs)}:v]overlay=0:{CAPTION_BAND_TOP}:eof_action=pass[cap]")
+        last = "cap"
     out = f"{OUT}/{s['id']}.mp4"
     base = os.path.join(PNG_DIR, f"{s['id']}_base.mp4") if clips else out
     cmd = ["ffmpeg", "-v", "error", "-n"] + inputs + [

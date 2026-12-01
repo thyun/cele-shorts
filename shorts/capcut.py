@@ -6,6 +6,7 @@ import uuid
 import pycapcut as cc
 from pycapcut import trange, tim
 from title_style import highlight_color, title_ranges
+import captions as caption_fx
 from narration import narration_clips
 from crop import segment_crop, source_dimensions
 if sys.platform == "darwin":
@@ -24,6 +25,52 @@ if SPEED <= 0:
     raise ValueError("SHORTS_SPEED must be positive")
 
 folder = cc.DraftFolder(ROOT)
+MIN_TEXT_US = 34_000  # about one frame at 30 fps
+
+
+def color_ranges(script, length, ranges, base=None, hidden_from=None):
+    """Colour character ranges of the text segment just added to ``script``.
+
+    Characters from ``hidden_from`` on are made fully transparent (fill and
+    outline), so a caption keeps its final layout while words are revealed."""
+    material = script.materials.texts[-1]
+    content = json.loads(material["content"])
+    style0 = content["styles"][0]
+    cuts = [p for a, b, _ in ranges for p in (a, b)] + ([hidden_from] if hidden_from else [])
+    boundaries = sorted({0, length, *(p for p in cuts if 0 < p < length)})
+    styles = []
+    for start, end in zip(boundaries, boundaries[1:]):
+        style = copy.deepcopy(style0)
+        style["range"] = [start, end]
+        color = next((c for a, b, c in ranges if start >= a and end <= b), base)
+        if color is not None:
+            style["fill"]["content"]["solid"]["color"] = list(color)
+        if hidden_from is not None and start >= hidden_from:
+            style["fill"]["alpha"] = 0.0
+            style["fill"]["content"]["solid"]["alpha"] = 0.0
+            for stroke in style.get("strokes", []):
+                stroke["content"]["solid"]["alpha"] = 0.0
+        styles.append(style)
+    content["styles"] = styles
+    material["content"] = json.dumps(content, ensure_ascii=False)
+
+
+def caption_steps(s, index, oa, ob, to_out):
+    """(revealed_chars, start_s, end_s) steps for one caption: one per revealed word when animated."""
+    text = s["captions"][index][2]
+    if not caption_fx.animated(s):
+        return [(len(text), oa, ob)]
+    spans = caption_fx.word_spans(text)
+    starts = [max(oa, to_out(t, oa)) for t in caption_fx.word_times(s, index)]
+    steps = []
+    for k, start in enumerate(starts):
+        end = starts[k + 1] if k + 1 < len(starts) else ob
+        shown = spans[k][1]
+        if steps and (start - steps[-1][1]) * 1_000_000 < MIN_TEXT_US:
+            steps[-1] = (shown, steps[-1][1], end)   # too short to show: merge into previous step
+        else:
+            steps.append((shown, start, end))
+    return steps
 
 for s in SHORTS:
     clips = narration_clips(s, os.environ["SHORTS_WORK"])
@@ -83,10 +130,12 @@ for s in SHORTS:
         outro = cc.VideoMaterial(clips["outro"]["path"])
         script.add_segment(cc.VideoSegment(outro, trange(round(total * 1_000_000), outro.duration)), "main")
         total += outro.duration / 1_000_000
-    def to_out(t):
+    def to_out(t, after=-1.0):
+        # Same rule as build.py: repeated source ranges map in output order.
         for (a, b, _), o in zip(segs, offs):
-            if a - 1e-6 <= t <= b + 1e-6:
+            if a - 1e-6 <= t <= b + 1e-6 and o + (t - a) / SPEED >= after - 1e-6:
                 return o + (t - a) / SPEED
+        raise ValueError(t)
 
     title = cc.TextSegment(
         s["title"], trange(tim(f"{base_start}s"), tim(f"{base_total-base_start}s")),
@@ -95,20 +144,8 @@ for s in SHORTS:
         border=cc.TextBorder(color=(0, 0, 0), width=30.0),
     )
     script.add_segment(title, "title")
-    material = script.materials.texts[-1]
-    content = json.loads(material["content"])
-    base = content["styles"][0]
-    ranges = title_ranges(s)
-    boundaries = sorted({0, len(s["title"]), *(p for pair in ranges for p in pair)})
-    styles = []
-    for start, end in zip(boundaries, boundaries[1:]):
-        style = copy.deepcopy(base)
-        style["range"] = [start, end]
-        if any(start >= a and end <= b for a, b in ranges):
-            style["fill"]["content"]["solid"]["color"] = list(highlight_color(s))
-        styles.append(style)
-    content["styles"] = styles
-    material["content"] = json.dumps(content, ensure_ascii=False)
+    color_ranges(script, len(s["title"]),
+                 [(a, b, highlight_color(s)) for a, b in title_ranges(s)])
 
     source = cc.TextSegment(
         f"출처: {s['source']}", trange(tim(f"{base_start}s"), tim(f"{base_total-base_start}s")),
@@ -118,16 +155,27 @@ for s in SHORTS:
     )
     script.add_segment(source, "source")
 
-    for a, b, t in s["captions"]:
-        oa, ob = to_out(a), to_out(b)
-        start_us, end_us = round(oa * 1_000_000), round(ob * 1_000_000)
-        cap = cc.TextSegment(
-            t, trange(start_us, end_us - start_us),
-            style=cc.TextStyle(size=8.0, bold=True, color=(1, 1, 1), align=1),
-            clip_settings=cc.ClipSettings(transform_y=-0.62),
-            border=cc.TextBorder(color=(0, 0, 0), width=40.0),
-        )
-        script.add_segment(cap, "caption")
+    cursor = -1.0
+    for k, (a, b, t) in enumerate(s["captions"]):
+        base, spans = (caption_fx.caption_colors(s, k) if caption_fx.styled(s)
+                       else (None, []))
+        cap_start = to_out(a, cursor)
+        cap_end = to_out(b, cap_start)
+        cursor = cap_end
+        for shown, oa, ob in caption_steps(s, k, cap_start, cap_end, to_out):
+            start_us, end_us = round(oa * 1_000_000), round(ob * 1_000_000)
+            # Always the full caption text so CapCut keeps one fixed layout;
+            # words not yet spoken are transparent.
+            cap = cc.TextSegment(
+                t, trange(start_us, end_us - start_us),
+                style=cc.TextStyle(size=8.0, bold=True, color=(1, 1, 1), align=1),
+                clip_settings=cc.ClipSettings(transform_y=-0.62),
+                border=cc.TextBorder(color=(0, 0, 0), width=40.0),
+            )
+            script.add_segment(cap, "caption")
+            if caption_fx.styled(s):
+                color_ranges(script, len(t), spans, base,
+                             hidden_from=shown if shown < len(t) else None)
 
     for a, b, text in s.get("editorial_notes", []):
         start_us, end_us = round(to_out(a) * 1_000_000), round(to_out(b) * 1_000_000)
