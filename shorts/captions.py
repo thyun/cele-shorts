@@ -2,8 +2,12 @@
 word-by-word "pop" reveal.
 
 Plan fields (all optional; omitted means the original plain white captions):
-- ``caption_animation``: ``"none"`` (default) or ``"pop"`` — reveal each
-  space-separated word at its spoken time, newest word briefly enlarged.
+- ``caption_animation``: ``"none"`` (default), ``"typewriter"`` or ``"pop"``.
+  ``typewriter`` (default for new work since 2026-12-01) is not rendered by us:
+  the MP4 shows each caption whole and still, and the CapCut draft gives each
+  caption CapCut's own 打字机 (typewriter) intro, timed so the last word
+  appears about when it is spoken. ``pop`` (earlier work) renders a
+  word-by-word reveal into the MP4 and step segments into CapCut.
 - ``caption_styles``: list with one object per ``captions`` entry. Keys:
   ``color`` [r, g, b] 0–1 (default white), ``highlights`` substrings of the
   caption drawn in ``highlight_color`` (default the title's highlight colour),
@@ -14,7 +18,8 @@ import math
 
 from title_style import highlight_color
 
-ANIMATIONS = {"none", "pop"}
+ANIMATIONS = {"none", "pop", "typewriter"}
+TYPEWRITER_MIN = 0.2  # shortest typewriter reveal, output seconds
 STYLE_KEYS = {"color", "highlights", "highlight_color", "word_times"}
 WHITE = (1.0, 1.0, 1.0)
 POP_SECONDS = 0.16   # output-time length of the enlarge-and-settle motion
@@ -26,7 +31,28 @@ def styled(short):
 
 
 def animated(short):
+    """True when we render the reveal ourselves (MP4 frames, CapCut step segments)."""
     return short.get("caption_animation", "none") == "pop"
+
+
+def typewriter(short):
+    """True when the reveal is left to CapCut's typewriter text animation."""
+    return short.get("caption_animation", "none") == "typewriter"
+
+
+def typewriter_seconds(short, index, oa, ob, to_out):
+    """Output-seconds length of the CapCut typewriter intro for one caption.
+
+    The typewriter reveals characters at an even pace. The length is chosen so
+    the last word starts appearing at its spoken time (``word_times``), which
+    keeps the whole line in step with speech without per-word segments.
+    """
+    text = short["captions"][index][2]
+    spans = word_spans(text)
+    last = to_out(word_times(short, index)[-1], oa)
+    before = spans[-1][0]  # characters shown before the last word starts
+    length = (last - oa) * len(text) / before if before else (ob - oa) * 0.5
+    return max(min(TYPEWRITER_MIN, ob - oa), min(length, ob - oa))
 
 
 def _color(value, name, sid):
@@ -99,7 +125,7 @@ def pop_scale(age):
 def validate(short):
     sid = short["id"]
     if short.get("caption_animation", "none") not in ANIMATIONS:
-        raise ValueError(f"{sid}: caption_animation은 none 또는 pop이어야 합니다")
+        raise ValueError(f"{sid}: caption_animation은 none, typewriter 또는 pop이어야 합니다")
     if "caption_styles" not in short:
         return
     styles = short["caption_styles"]

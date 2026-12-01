@@ -7,6 +7,7 @@ import pycapcut as cc
 from pycapcut import trange, tim
 from title_style import highlight_color, title_ranges
 import captions as caption_fx
+import layout
 from narration import narration_clips
 from crop import segment_crop, source_dimensions
 if sys.platform == "darwin":
@@ -87,6 +88,8 @@ for s in SHORTS:
     script.add_track(cc.TrackType.text, "title")
     script.add_track(cc.TrackType.text, "caption")
     script.add_track(cc.TrackType.text, "source")
+    if layout.disclosure(s):
+        script.add_track(cc.TrackType.text, "disclosure")
     if s.get("editorial_notes"):
         script.add_track(cc.TrackType.text, "editorial")
     if s.get("visual_labels"):
@@ -137,11 +140,16 @@ for s in SHORTS:
                 return o + (t - a) / SPEED
         raise ValueError(t)
 
+    title_px = layout.fit_size(s["title"], layout.TITLE_SIZE, layout.TITLE_MAX_WIDTH, 35)
     title = cc.TextSegment(
         s["title"], trange(tim(f"{base_start}s"), tim(f"{base_total-base_start}s")),
-        style=cc.TextStyle(size=9.0, bold=True, color=(1, 1, 1), align=1),
-        clip_settings=cc.ClipSettings(transform_y=0.79),
-        border=cc.TextBorder(color=(0, 0, 0), width=30.0),
+        style=cc.TextStyle(
+            size=layout.capcut_size(layout.TITLE_CC, title_px, layout.TITLE_SIZE),
+            bold=True, color=(1, 1, 1), align=1,
+            # pycapcut exports 0.02 + 0.05 * n; 4 gives CapCut's 0.22.
+            line_spacing=round((layout.TITLE_CC["line_spacing"] - 0.02) / 0.05)),
+        clip_settings=cc.ClipSettings(transform_y=layout.TITLE_CC["y"]),
+        border=cc.TextBorder(color=(0, 0, 0), width=layout.TITLE_CC["border"]),
     )
     script.add_segment(title, "title")
     color_ranges(script, len(s["title"]),
@@ -149,11 +157,20 @@ for s in SHORTS:
 
     source = cc.TextSegment(
         f"출처: {s['source']}", trange(tim(f"{base_start}s"), tim(f"{base_total-base_start}s")),
-        style=cc.TextStyle(size=4.0, color=(1, 1, 1), align=1),
-        clip_settings=cc.ClipSettings(transform_y=-0.9),
-        border=cc.TextBorder(color=(0, 0, 0), width=25.0),
+        style=cc.TextStyle(size=layout.SOURCE_CC["size"], color=(1, 1, 1), align=1),
+        clip_settings=cc.ClipSettings(transform_y=layout.SOURCE_CC["y"]),
+        border=cc.TextBorder(color=(0, 0, 0), width=layout.SOURCE_CC["border"]),
     )
     script.add_segment(source, "source")
+    if layout.disclosure(s):
+        script.add_segment(cc.TextSegment(
+            layout.disclosure(s), trange(tim(f"{base_start}s"), tim(f"{base_total-base_start}s")),
+            style=cc.TextStyle(size=layout.SOURCE_CC["size"], color=(1, 1, 1), align=0),
+            clip_settings=cc.ClipSettings(
+                transform_x=layout.disclosure_transform_x(layout.disclosure(s)),
+                transform_y=layout.SOURCE_CC["y"]),
+            border=cc.TextBorder(color=(0, 0, 0), width=layout.SOURCE_CC["border"]),
+        ), "disclosure")
 
     cursor = -1.0
     for k, (a, b, t) in enumerate(s["captions"]):
@@ -162,16 +179,25 @@ for s in SHORTS:
         cap_start = to_out(a, cursor)
         cap_end = to_out(b, cap_start)
         cursor = cap_end
+        # Long lines shrink exactly as in the MP4 instead of wrapping in CapCut.
+        cap_size = layout.capcut_size(
+            layout.CAPTION_CC,
+            layout.fit_size(t, layout.CAPTION_SIZE, layout.CAPTION_MAX_WIDTH),
+            layout.CAPTION_SIZE)
         for shown, oa, ob in caption_steps(s, k, cap_start, cap_end, to_out):
             start_us, end_us = round(oa * 1_000_000), round(ob * 1_000_000)
             # Always the full caption text so CapCut keeps one fixed layout;
             # words not yet spoken are transparent.
             cap = cc.TextSegment(
                 t, trange(start_us, end_us - start_us),
-                style=cc.TextStyle(size=8.0, bold=True, color=(1, 1, 1), align=1),
-                clip_settings=cc.ClipSettings(transform_y=-0.62),
-                border=cc.TextBorder(color=(0, 0, 0), width=40.0),
+                style=cc.TextStyle(size=cap_size, bold=True, color=(1, 1, 1), align=1),
+                clip_settings=cc.ClipSettings(transform_y=layout.CAPTION_CC["y"]),
+                border=cc.TextBorder(color=(0, 0, 0), width=layout.CAPTION_CC["border"]),
             )
+            if caption_fx.typewriter(s):
+                # CapCut animates the reveal itself; we only set how long it takes.
+                seconds = caption_fx.typewriter_seconds(s, k, cap_start, cap_end, to_out)
+                cap.add_animation(cc.TextIntro.打字机, round(seconds * 1_000_000))
             script.add_segment(cap, "caption")
             if caption_fx.styled(s):
                 color_ranges(script, len(t), spans, base,

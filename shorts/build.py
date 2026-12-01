@@ -1,5 +1,7 @@
 import json, math, os, subprocess, sys
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw
+import layout
+from layout import W, H, font, CAPTION_SIZE, CAPTION_STROKE, CAPTION_Y
 import captions as caption_fx
 from title_style import highlight_color, title_parts
 from narration import narration_clips
@@ -17,24 +19,14 @@ if SPEED <= 0:
     raise ValueError("SHORTS_SPEED must be positive")
 os.makedirs(OUT, exist_ok=True)
 os.makedirs(PNG_DIR, exist_ok=True)
-FONT = "/System/Library/Fonts/AppleSDGothicNeo.ttc"
-W, H = 1080, 1920
 FPS = 30
-CAPTION_SIZE, CAPTION_Y, CAPTION_STROKE = 64, 1560, 9
 # Styled captions are rendered as a transparent frame sequence for this band only.
-CAPTION_BAND_TOP, CAPTION_BAND_HEIGHT = 1430, 420
+CAPTION_BAND_HEIGHT = 420
+CAPTION_BAND_TOP = round(CAPTION_Y - CAPTION_BAND_HEIGHT / 2)
 
 
-def font(size):
-    f = ImageFont.truetype(FONT, size)
-    try:
-        f.set_variation_by_name("Bold")
-    except Exception:
-        pass
-    return f
-
-
-def text_png(path, text, size, y, fill, stroke, box=None, max_width=None):
+def text_png(path, text, size, y, fill, stroke, box=None, max_width=None, center=False):
+    """Centred text; ``y`` is the top, or the anchor="mm" centre when ``center``."""
     im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(im)
     f = font(size)
@@ -45,9 +37,21 @@ def text_png(path, text, size, y, fill, stroke, box=None, max_width=None):
     bb = d.textbbox((0, 0), text, font=f, stroke_width=stroke)
     tw, th = bb[2] - bb[0], bb[3] - bb[1]
     x = (W - tw) // 2 - bb[0]
+    if center:
+        mid = d.textbbox((0, 0), text, font=f, stroke_width=stroke, anchor="mm")
+        y = round(y + mid[1] - bb[1])
     if box:
         d.rounded_rectangle((x + bb[0] - 40, y + bb[1] - 24, x + bb[0] + tw + 40, y + bb[1] + th + 24), 28, fill=box)
     d.text((x, y), text, font=f, fill=fill, stroke_width=stroke, stroke_fill=stroke and (0, 0, 0, 255))
+    im.save(path)
+
+
+def left_text_png(path, text, size, left, y, stroke):
+    """White left-aligned text; ``left`` is the ink's left edge, ``y`` the "lm" centre."""
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    d.text((left + stroke, y), text, font=font(size), fill=(255, 255, 255, 255),
+           stroke_width=stroke, stroke_fill=(0, 0, 0, 255), anchor="lm")
     im.save(path)
 
 
@@ -55,23 +59,21 @@ def title_png(path, short):
     lines = title_parts(short)
     im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(im)
-    size = 78
-    while size > 35:
-        f = font(size)
-        if max(d.textlength(line, font=f) for line, _ in lines) <= W - 150:
-            break
-        size -= 2
+    size = title_size(short)
     f = font(size)
-    height = size + 22
+    pitch = layout.TITLE_LINE_PITCH * size / layout.TITLE_SIZE
+    stroke = layout.TITLE_STROKE
     for row, (line, spans) in enumerate(lines):
         x = (W - d.textlength(line, font=f)) / 2
-        y = 110 + row * height
-        d.text((x, y), line, font=f, fill="white", stroke_width=7, stroke_fill="black")
+        # Lines are stacked around the CapCut title centre.
+        y = layout.TITLE_Y + (row - (len(lines) - 1) / 2) * pitch
+        d.text((x, y), line, font=f, fill="white", stroke_width=stroke,
+               stroke_fill="black", anchor="lm")
         for start, end in spans:
             pos = x + d.textlength(line[:start], font=f)
             d.text((pos, y), line[start:end], font=f,
                    fill=tuple(round(c * 255) for c in highlight_color(short)),
-                   stroke_width=7, stroke_fill="black")
+                   stroke_width=stroke, stroke_fill="black", anchor="lm")
     im.save(path)
 
 
@@ -79,24 +81,24 @@ def rgba(color):
     return tuple(round(c * 255) for c in color) + (255,)
 
 
+def title_size(short):
+    return layout.fit_size(short["title"], layout.TITLE_SIZE, layout.TITLE_MAX_WIDTH, 35)
+
+
 def caption_font(text):
-    probe = ImageDraw.Draw(Image.new("RGBA", (1, 1)))
-    size = CAPTION_SIZE
-    while size > 30 and probe.textlength(text, font=font(size)) > W - 120:
-        size -= 2
-    return size
+    return layout.fit_size(text, CAPTION_SIZE, layout.CAPTION_MAX_WIDTH)
 
 
 def draw_word(draw, xy, text, start, end, f, base, spans):
     """Draw text[start:end] at xy: black outline first, then colour runs."""
     word = text[start:end]
-    draw.text(xy, word, font=f, fill=(0, 0, 0, 255),
+    draw.text(xy, word, font=f, fill=(0, 0, 0, 255), anchor="lm",
               stroke_width=CAPTION_STROKE, stroke_fill=(0, 0, 0, 255))
     cuts = sorted({start, end, *(p for s, e, _ in spans for p in (s, e) if start < p < end)})
     for a, b in zip(cuts, cuts[1:]):
         color = next((c for s, e, c in spans if s <= a and b <= e), base)
         x = xy[0] + draw.textlength(text[start:a], font=f)
-        draw.text((x, xy[1]), text[a:b], font=f, fill=rgba(color))
+        draw.text((x, xy[1]), text[a:b], font=f, fill=rgba(color), anchor="lm")
 
 
 def caption_band(short, index, visible, scale):
@@ -117,10 +119,11 @@ def caption_band(short, index, visible, scale):
         if k < visible - 1 or abs(scale - 1) < 1e-3:
             draw_word(d, (x, y), text, start, end, f, base, spans)
             continue
-        box = d.textbbox((x, y), text[start:end], font=f, stroke_width=CAPTION_STROKE)
+        box = d.textbbox((x, y), text[start:end], font=f, stroke_width=CAPTION_STROKE, anchor="lm")
         big = font(round(size * scale))
         word = Image.new("RGBA", (W, CAPTION_BAND_HEIGHT), (0, 0, 0, 0))
-        draw_word(ImageDraw.Draw(word), (0, 0), text, start, end, big, base, spans)
+        draw_word(ImageDraw.Draw(word), (CAPTION_STROKE, CAPTION_BAND_HEIGHT / 2),
+                  text, start, end, big, base, spans)
         word = word.crop(word.getbbox())
         cx, cy = (box[0] + box[2]) / 2, (box[1] + box[3]) / 2
         band.alpha_composite(word, (round(cx - word.width / 2), round(cy - word.height / 2)))
@@ -142,9 +145,10 @@ def caption_frames(short, to_out, total, folder):
     """Write one PNG per output frame for the styled caption band; return the input pattern."""
     os.makedirs(folder, exist_ok=False)
     timeline = []
+    animated = caption_fx.animated(short)
     for k, (oa, ob) in enumerate(caption_windows(short, to_out)):
         times = [to_out(t, oa) for t in caption_fx.word_times(short, k)]
-        if not caption_fx.animated(short):
+        if not animated:
             times = [oa] * len(times)
         timeline.append((oa, ob, times))
     cache = {}
@@ -155,7 +159,9 @@ def caption_frames(short, to_out, total, folder):
             if oa <= t < ob:
                 visible = max(1, sum(1 for wt in times if wt <= t + 1e-6))
                 age = t - max(oa, times[visible - 1])
-                key = (k, visible, round(caption_fx.pop_scale(age), 3))
+                # Only "pop" enlarges new words; "none" and "typewriter" stay static in the MP4.
+                scale = round(caption_fx.pop_scale(age), 3) if animated else 1.0
+                key = (k, visible, scale)
                 break
         if key not in cache:
             path = os.path.join(folder, f"cache_{len(cache):04d}.png")
@@ -216,8 +222,14 @@ def build(s):
     title_png(tp, s)
     pngs.append((tp, 0.0, total))
     source_png = f"{PNG_DIR}/{s['id']}_source.png"
-    text_png(source_png, f"출처: {s['source']}", 32, 1810, (255, 255, 255, 255), 3)
+    text_png(source_png, f"출처: {s['source']}", layout.SOURCE_SIZE, layout.SOURCE_Y,
+             (255, 255, 255, 255), layout.SOURCE_STROKE, center=True)
     pngs.append((source_png, 0.0, total))
+    if layout.disclosure(s):
+        disclosure_png = f"{PNG_DIR}/{s['id']}_disclosure.png"
+        left_text_png(disclosure_png, layout.disclosure(s), layout.SOURCE_SIZE,
+                      layout.DISCLOSURE_LEFT, layout.SOURCE_Y, layout.SOURCE_STROKE)
+        pngs.append((disclosure_png, 0.0, total))
     srt = []
     intro_duration = clips.get("intro", {}).get("duration", 0)
     if "intro" in clips:
@@ -226,7 +238,8 @@ def build(s):
         t = s["captions"][k - 1][2]
         if not caption_fx.styled(s):
             p = f"{PNG_DIR}/{s['id']}_c{k}.png"
-            text_png(p, t, CAPTION_SIZE, CAPTION_Y, (255, 255, 255, 255), CAPTION_STROKE)
+            text_png(p, t, caption_font(t), CAPTION_Y, (255, 255, 255, 255), CAPTION_STROKE,
+                     center=True)
             pngs.append((p, oa, ob))
         srt.append((oa + intro_duration, ob + intro_duration, t))
 

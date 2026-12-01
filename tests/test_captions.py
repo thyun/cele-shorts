@@ -108,6 +108,37 @@ class CaptionStyleTests(unittest.TestCase):
             self.assertEqual(len(frames), 125)
             self.assertLess(len(list(folder.glob("cache_*.png"))), len(frames))
 
+    def test_static_captions_never_pop_in_mp4(self):
+        for animation in ("typewriter", "none"):
+            short = SHORT | {"caption_animation": animation}
+            with tempfile.TemporaryDirectory() as directory:
+                build = load_build(Path(directory))
+                calls = []
+                band = build.caption_band
+                with patch.object(build, "caption_band",
+                                  lambda s, k, visible, scale: calls.append(scale) or band(s, k, visible, scale)):
+                    build.caption_frames(short, lambda t, after=-1: (t - 10) / 1.2, 5 / 1.2,
+                                         Path(directory) / "frames")
+            self.assertTrue(calls)
+            self.assertEqual(set(calls), {1.0}, animation)
+
+    def test_typewriter_is_left_to_capcut(self):
+        short = SHORT | {"caption_animation": "typewriter",
+                         "caption_styles": [{"word_times": [10, 10.5, 11, 11.6]}, {}]}
+        validate_visual_options(short)
+        self.assertTrue(captions.typewriter(short))
+        self.assertFalse(captions.animated(short))  # MP4 shows captions whole and still
+        # "립밤 중 세계 최고": last word starts at character 8 of 10, spoken at 11.6s.
+        seconds = captions.typewriter_seconds(short, 0, 0.0, 2.0, lambda t, after=-1: t - 10)
+        self.assertAlmostEqual(seconds, 1.6 * 10 / 8 if 1.6 * 10 / 8 <= 2.0 else 2.0)
+        self.assertLessEqual(seconds, 2.0)
+
+    def test_typewriter_reveal_never_outlasts_caption(self):
+        short = SHORT | {"caption_animation": "typewriter"}
+        seconds = captions.typewriter_seconds(short, 1, 0.0, 0.1, lambda t, after=-1: (t - 12.01) / 20)
+        self.assertLessEqual(seconds, 0.1)
+        self.assertGreater(seconds, 0)
+
 
 class RepeatedSourceRangeTests(unittest.TestCase):
     def test_repeated_line_maps_to_later_segment_in_order(self):
