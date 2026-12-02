@@ -9,7 +9,7 @@ from pathlib import Path
 from urllib.parse import urlparse
 
 from title_style import highlight_color, title_parts
-from narration import narration_clips
+from narration import check_cue_lengths, narration_clips, narration_cues
 from history import connect, import_json, lookup, record_generation, record_uses, video_id
 from crop import validate_crops
 import captions as caption_fx
@@ -132,6 +132,8 @@ def main():
                 raise ValueError(f"{name}: 자막이 한 구간에 속해야 합니다")
         validate_visual_options(short)
         narration_clips(short, work)
+        narration_cues(short)
+        check_cue_lengths(short, float(os.environ.get("SHORTS_SPEED", "1.2")))
 
     output.mkdir(parents=True, exist_ok=False)
     png = work / "renders" / args.job

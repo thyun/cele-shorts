@@ -4,7 +4,7 @@ import layout
 from layout import W, H, font, CAPTION_SIZE, CAPTION_STROKE, CAPTION_Y
 import captions as caption_fx
 from title_style import highlight_color, title_parts
-from narration import narration_clips
+from narration import narration_clips, narration_cues
 from crop import segment_crop, source_dimensions
 with open(os.environ["SHORTS_PLAN"], encoding="utf-8") as plan_file:
     plan = json.load(plan_file)
@@ -25,15 +25,16 @@ CAPTION_BAND_HEIGHT = 420
 CAPTION_BAND_TOP = round(CAPTION_Y - CAPTION_BAND_HEIGHT / 2)
 
 
-def text_png(path, text, size, y, fill, stroke, box=None, max_width=None, center=False):
+def text_png(path, text, size, y, fill, stroke, box=None, max_width=None, center=False,
+             face=font):
     """Centred text; ``y`` is the top, or the anchor="mm" centre when ``center``."""
     im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(im)
-    f = font(size)
+    f = face(size)
     if max_width:
         while size > 20 and d.textlength(text, font=f) > max_width:
             size -= 2
-            f = font(size)
+            f = face(size)
     bb = d.textbbox((0, 0), text, font=f, stroke_width=stroke)
     tw, th = bb[2] - bb[0], bb[3] - bb[1]
     x = (W - tw) // 2 - bb[0]
@@ -50,7 +51,7 @@ def left_text_png(path, text, size, left, y, stroke):
     """White left-aligned text; ``left`` is the ink's left edge, ``y`` the "lm" centre."""
     im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(im)
-    d.text((left + stroke, y), text, font=font(size), fill=(255, 255, 255, 255),
+    d.text((left + stroke, y), text, font=layout.ui_font(size), fill=(255, 255, 255, 255),
            stroke_width=stroke, stroke_fill=(0, 0, 0, 255), anchor="lm")
     im.save(path)
 
@@ -62,18 +63,26 @@ def title_png(path, short):
     size = title_size(short)
     f = font(size)
     pitch = layout.TITLE_LINE_PITCH * size / layout.TITLE_SIZE
-    stroke = layout.TITLE_STROKE
+    stroke = max(1, round(layout.TITLE_STROKE * size / layout.TITLE_SIZE))
+    band = round(size * 3)
     for row, (line, spans) in enumerate(lines):
-        x = (W - d.textlength(line, font=f)) / 2
+        strip = Image.new("RGBA", (W, band), (0, 0, 0, 0))
+        sd = ImageDraw.Draw(strip)
+        x = (W - sd.textlength(line, font=f)) / 2
+        sd.text((x, band / 2), line, font=f, fill="white", stroke_width=stroke,
+                stroke_fill="black", anchor="lm")
+        for start, end in spans:
+            pos = x + sd.textlength(line[:start], font=f)
+            sd.text((pos, band / 2), line[start:end], font=f,
+                    fill=tuple(round(c * 255) for c in highlight_color(short)),
+                    stroke_width=stroke, stroke_fill="black", anchor="lm")
+        # CapCut's italic: lean right about the line's centre.
+        t = layout.TITLE_ITALIC
+        strip = strip.transform(strip.size, Image.AFFINE, (1, t, -t * band / 2, 0, 1, 0),
+                                resample=Image.BICUBIC)
         # Lines are stacked around the CapCut title centre.
         y = layout.TITLE_Y + (row - (len(lines) - 1) / 2) * pitch
-        d.text((x, y), line, font=f, fill="white", stroke_width=stroke,
-               stroke_fill="black", anchor="lm")
-        for start, end in spans:
-            pos = x + d.textlength(line[:start], font=f)
-            d.text((pos, y), line[start:end], font=f,
-                   fill=tuple(round(c * 255) for c in highlight_color(short)),
-                   stroke_width=stroke, stroke_fill="black", anchor="lm")
+        im.alpha_composite(strip, (0, round(y - band / 2)))
     im.save(path)
 
 
@@ -223,11 +232,11 @@ def build(s):
     pngs.append((tp, 0.0, total))
     source_png = f"{PNG_DIR}/{s['id']}_source.png"
     text_png(source_png, f"출처: {s['source']}", layout.SOURCE_SIZE, layout.SOURCE_Y,
-             (255, 255, 255, 255), layout.SOURCE_STROKE, center=True)
+             (255, 255, 255, 255), layout.SOURCE_STROKE, center=True, face=layout.ui_font)
     pngs.append((source_png, 0.0, total))
     if layout.disclosure(s):
         disclosure_png = f"{PNG_DIR}/{s['id']}_disclosure.png"
-        left_text_png(disclosure_png, layout.disclosure(s), layout.SOURCE_SIZE,
+        left_text_png(disclosure_png, layout.disclosure(s), layout.DISCLOSURE_SIZE,
                       layout.DISCLOSURE_LEFT, layout.SOURCE_Y, layout.SOURCE_STROKE)
         pngs.append((disclosure_png, 0.0, total))
     srt = []
@@ -242,6 +251,20 @@ def build(s):
                      center=True)
             pngs.append((p, oa, ob))
         srt.append((oa + intro_duration, ob + intro_duration, t))
+
+    # Mid-video narration: boxed line on the caption row; the voice itself is
+    # added in CapCut (text-to-speech), so the MP4 keeps the original audio.
+    box = tuple(int(layout.NARRATION_CC["box"][i:i + 2], 16) for i in (1, 3, 5)) + (
+        round(layout.NARRATION_CC["box_alpha"] * 255),)
+    for k, cue in enumerate(narration_cues(s), 1):
+        oa = to_out(cue["start"])
+        ob = to_out(cue["end"], oa)
+        p = f"{PNG_DIR}/{s['id']}_narration{k}.png"
+        text_png(p, cue["text"], layout.NARRATION_SIZE, CAPTION_Y, (255, 255, 255, 255), 0,
+                 box=box, max_width=layout.CAPTION_MAX_WIDTH - 80, center=True)
+        pngs.append((p, oa, ob))
+        srt.append((oa + intro_duration, ob + intro_duration, cue["text"]))
+    srt.sort(key=lambda item: item[0])
 
     for k, (a, b, text) in enumerate(s.get("editorial_notes", []), 1):
         p = f"{PNG_DIR}/{s['id']}_note{k}.png"

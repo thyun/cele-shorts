@@ -1,0 +1,19 @@
+{
+  "checked_date": "2026-12-02",
+  "duration_s": 23.27,
+  "resolution": "1080x1920",
+  "frames_checked": ["review/narration-contact.jpg: 0.05·0.9·1.68·1.76·10.3·11.0·11.68·11.78초"],
+  "fixed_from_previous": "whoo-cream-v2-narration 첫 구간 끝(출력 1.85초)에 '일편단심' 그래픽, 상단에 원본 질문 카드 띠가 보였다. 구간 끝 583.72초·크롭 top 0.16으로 해결.",
+  "narration": [
+    {"output": "0.000–1.725", "text": "촬영장에 하나만 챙긴다면?", "capcut_volume": 0.25, "source_basis": "원본 화면 질문 카드 'Q. 촬영장에 단 하나의 아이템만 챙길 수 있다면?'"},
+    {"output": "10.225–11.725", "text": "처음 추천이 아니래요", "capcut_volume": 0.25, "source_basis": "바로 다음 발언 '제가 굉장히 오랜 기간 동안 또 여러분들께 추천해 드리기도 했고'"}
+  ],
+  "capcut_draft_checked": "draft_info.json의 main 트랙 7개 구간과 내레이션 구간 volume 0.25, narration 텍스트 2개의 시각을 확인했다. 앱에서 열기·TTS 적용은 하지 않았다.",
+  "not_checked": [
+    "실제 청취: 내레이션 구간의 원본 웅얼거림, 컷 연결, 말끝",
+    "CapCut 텍스트 음성 변환 결과의 길이·자연스러움(구간보다 길면 다음 대사와 겹침)",
+    "MP4에는 내레이션 음성이 없다(문구만 표시). 최종본은 CapCut에서 TTS 적용 후 내보내야 한다",
+    "배경 블러에 원본 질문 카드의 초록색이 번져 보이는 정도(타이틀 뒤)",
+    "독립 업로드 심사 미실행"
+  ]
+}

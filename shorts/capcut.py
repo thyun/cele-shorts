@@ -8,7 +8,7 @@ from pycapcut import trange, tim
 from title_style import highlight_color, title_ranges
 import captions as caption_fx
 import layout
-from narration import narration_clips
+from narration import narration_clips, narration_cues, volume_pieces
 from crop import segment_crop, source_dimensions
 if sys.platform == "darwin":
     from capcut_mac import create_mac98_draft
@@ -94,6 +94,9 @@ for s in SHORTS:
         script.add_track(cc.TrackType.text, "editorial")
     if s.get("visual_labels"):
         script.add_track(cc.TrackType.text, "visual_labels")
+    cues = narration_cues(s)
+    if cues:
+        script.add_track(cc.TrackType.text, "narration")
 
     segs = s["segments"]
     offs, acc = [], 0.0
@@ -116,17 +119,30 @@ for s in SHORTS:
             lower_left_x=x0, lower_left_y=crop_top + crop_height,
             lower_right_x=x0 + crop_width, lower_right_y=crop_top + crop_height,
         )
-        mat = cc.VideoMaterial(SRC_ABS, crop_settings=crop)
-        seg = cc.VideoSegment(
-            mat,
-            trange(tim(f"{o}s"), tim(f"{(b-a)/SPEED}s")),
-            source_timerange=trange(tim(f"{a}s"), tim(f"{b-a}s")),
-            speed=SPEED,
-        )
-        seg.add_background_filling("blur", 0.75)
-        if END_FADE and i == len(segs) - 1:
-            seg.add_fade(0, round(END_FADE * 1_000_000))
-        script.add_segment(seg, "main")
+        pieces = volume_pieces(a, b, cues)
+        seg_start_us = tim(f"{o}s")
+        seg_end_us = seg_start_us + tim(f"{(b-a)/SPEED}s")
+        for j, (pa, pb, volume) in enumerate(pieces):
+            # A narration cue splits the segment so only its stretch is ducked.
+            speed = SPEED
+            if len(pieces) == 1:
+                target = trange(seg_start_us, seg_end_us - seg_start_us)
+                source = trange(tim(f"{a}s"), tim(f"{b-a}s"))
+            else:
+                # Exact target edges; CapCut derives the speed (SPEED within rounding).
+                speed = None
+                ta = seg_start_us + round((pa - a) * 1_000_000 / SPEED)
+                tb = (seg_end_us if j == len(pieces) - 1
+                      else seg_start_us + round((pb - a) * 1_000_000 / SPEED))
+                target = trange(ta, tb - ta)
+                source = trange(round(pa * 1_000_000), round((tb - ta) * SPEED))
+            mat = cc.VideoMaterial(SRC_ABS, crop_settings=crop)
+            seg = cc.VideoSegment(mat, target, source_timerange=source, speed=speed,
+                                  volume=volume)
+            seg.add_background_filling("blur", 0.75)
+            if END_FADE and i == len(segs) - 1 and j == len(pieces) - 1:
+                seg.add_fade(0, round(END_FADE * 1_000_000))
+            script.add_segment(seg, "main")
 
     base_total = total
     if "outro" in clips:
@@ -145,13 +161,14 @@ for s in SHORTS:
         s["title"], trange(tim(f"{base_start}s"), tim(f"{base_total-base_start}s")),
         style=cc.TextStyle(
             size=layout.capcut_size(layout.TITLE_CC, title_px, layout.TITLE_SIZE),
-            bold=True, color=(1, 1, 1), align=1,
-            # pycapcut exports 0.02 + 0.05 * n; 4 gives CapCut's 0.22.
+            bold=True, italic=True, color=(1, 1, 1), align=1,
+            # pycapcut exports 0.02 + 0.05 * n; 3 gives CapCut's 0.17.
             line_spacing=round((layout.TITLE_CC["line_spacing"] - 0.02) / 0.05)),
         clip_settings=cc.ClipSettings(transform_y=layout.TITLE_CC["y"]),
         border=cc.TextBorder(color=(0, 0, 0), width=layout.TITLE_CC["border"]),
     )
     script.add_segment(title, "title")
+    layout.capcut_font(script.materials.texts[-1], italic=True)
     color_ranges(script, len(s["title"]),
                  [(a, b, highlight_color(s)) for a, b in title_ranges(s)])
 
@@ -165,7 +182,7 @@ for s in SHORTS:
     if layout.disclosure(s):
         script.add_segment(cc.TextSegment(
             layout.disclosure(s), trange(tim(f"{base_start}s"), tim(f"{base_total-base_start}s")),
-            style=cc.TextStyle(size=layout.SOURCE_CC["size"], color=(1, 1, 1), align=0),
+            style=cc.TextStyle(size=layout.DISCLOSURE_CC["size"], color=(1, 1, 1), align=0),
             clip_settings=cc.ClipSettings(
                 transform_x=layout.disclosure_transform_x(layout.disclosure(s)),
                 transform_y=layout.SOURCE_CC["y"]),
@@ -199,9 +216,25 @@ for s in SHORTS:
                 seconds = caption_fx.typewriter_seconds(s, k, cap_start, cap_end, to_out)
                 cap.add_animation(cc.TextIntro.打字机, round(seconds * 1_000_000))
             script.add_segment(cap, "caption")
+            layout.capcut_font(script.materials.texts[-1])
             if caption_fx.styled(s):
                 color_ranges(script, len(t), spans, base,
                              hidden_from=shown if shown < len(t) else None)
+
+    for cue in cues:
+        # Select this text in CapCut and use text-to-speech to voice it.
+        oa = to_out(cue["start"])
+        ob = to_out(cue["end"], oa)
+        start_us, end_us = round(oa * 1_000_000), round(ob * 1_000_000)
+        script.add_segment(cc.TextSegment(
+            cue["text"], trange(start_us, end_us - start_us),
+            style=cc.TextStyle(size=layout.NARRATION_CC["size"], color=(1, 1, 1), align=1),
+            clip_settings=cc.ClipSettings(transform_y=layout.NARRATION_CC["y"]),
+            background=cc.TextBackground(color=layout.NARRATION_CC["box"],
+                                         alpha=layout.NARRATION_CC["box_alpha"],
+                                         round_radius=0.3),
+        ), "narration")
+        layout.capcut_font(script.materials.texts[-1])
 
     for a, b, text in s.get("editorial_notes", []):
         start_us, end_us = round(to_out(a) * 1_000_000), round(to_out(b) * 1_000_000)
