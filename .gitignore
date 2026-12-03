@@ -31,3 +31,20 @@ venv/
 # Browser automation dependencies and private login profile
 node_modules/
 .browser-profile/
+
+# Image files (previews, frames, covers, references)
+*.png
+*.PNG
+*.jpg
+*.JPG
+*.jpeg
+*.JPEG
+*.gif
+*.GIF
+*.webp
+*.WEBP
+*.bmp
+*.tif
+*.tiff
+*.heic
+*.HEIC
