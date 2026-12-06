@@ -1,0 +1,3651 @@
+{
+  "cloud_draft_cover": false,
+  "cloud_draft_sync": false,
+  "cloud_package_completed_time": "",
+  "draft_cloud_capcut_purchase_info": "",
+  "draft_cloud_last_action_download": false,
+  "draft_cloud_package_type": "",
+  "draft_cloud_purchase_info": "",
+  "draft_cloud_template_id": "",
+  "draft_cloud_tutorial_info": "",
+  "draft_cloud_videocut_purchase_info": "",
+  "draft_cover": "draft_cover.jpg",
+  "draft_deeplink_url": "",
+  "draft_enterprise_info": {
+    "draft_enterprise_extra": "",
+    "draft_enterprise_id": "",
+    "draft_enterprise_name": "",
+    "enterprise_material": []
+  },
+  "draft_fold_path": "/Users/thyun/Desktop/workspace/cele-shorts/output/2026-12-06/parkjihyun-mc/capcut_drafts/s1_band",
+  "draft_has_unfinished_aigc_video_effect": false,
+  "draft_id": "E5F5BA7E-B246-4CD1-874D-E0A84AFB52BD",
+  "draft_is_ae_produce": false,
+  "draft_is_ai_packaging_used": false,
+  "draft_is_ai_shorts": false,
+  "draft_is_ai_translate": false,
+  "draft_is_article_video_draft": false,
+  "draft_is_cloud_temp_draft": false,
+  "draft_is_from_deeplink": "false",
+  "draft_is_infinite_canvas_draft": false,
+  "draft_is_invisible": false,
+  "draft_is_pippit_draft": false,
+  "draft_is_web_article_video": false,
+  "draft_materials": [
+    {
+      "type": 0,
+      "value": [
+        {
+          "ai_group_type": "",
+          "create_time": 1795721949,
+          "duration": 5125000,
+          "enter_from": 0,
+          "extra_info": "example.mp4",
+          "file_Path": "/Applications/CapCut.app/Contents/MacOS/../Resources/oobe/example.mp4",
+          "height": 432,
+          "id": "d01d772f-7e9e-4d69-900f-d01d7a46190a",
+          "import_time": 1796043446,
+          "import_time_ms": 1796043445958437,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "video",
+          "roughcut_time_range": {
+            "duration": 5125000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 818
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796373811,
+          "duration": 33333,
+          "enter_from": 0,
+          "extra_info": "",
+          "file_Path": "",
+          "height": 0,
+          "id": "cd484075-d92a-4bc9-b45c-d093d2f9e71b",
+          "import_time": 1796373811,
+          "import_time_ms": 1796373811421562,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "none",
+          "roughcut_time_range": {
+            "duration": 33333,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081794,
+          "duration": 948000,
+          "enter_from": 0,
+          "extra_info": "015_띠링.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/015_띠링.mp3",
+          "height": 0,
+          "id": "b391a12a-429c-4fd2-b642-a9301f3cb09c",
+          "import_time": 1796374519,
+          "import_time_ms": 1796374517507346,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 948000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081794,
+          "duration": 1306000,
+          "enter_from": 0,
+          "extra_info": "026_띠딩2.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/026_띠딩2.mp3",
+          "height": 0,
+          "id": "9716c3b6-46ab-4cb9-896c-13efa3925f53",
+          "import_time": 1796374520,
+          "import_time_ms": 1796374517512180,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 1306000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081794,
+          "duration": 1814000,
+          "enter_from": 0,
+          "extra_info": "033_와우.wav",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/033_와우.wav",
+          "height": 0,
+          "id": "78f9f40f-8b3e-4c95-839d-8226918add7d",
+          "import_time": 1796374521,
+          "import_time_ms": 1796374517512815,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 1814000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081794,
+          "duration": 2429000,
+          "enter_from": 0,
+          "extra_info": "036_뾰로롱.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/036_뾰로롱.mp3",
+          "height": 0,
+          "id": "5f3f65c5-4763-4584-984e-da757f05776a",
+          "import_time": 1796374522,
+          "import_time_ms": 1796374517513130,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 2429000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081794,
+          "duration": 1131000,
+          "enter_from": 0,
+          "extra_info": "055_뜨헉.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/055_뜨헉.mp3",
+          "height": 0,
+          "id": "4f7adfa1-2809-4c13-905c-6206f6601002",
+          "import_time": 1796374523,
+          "import_time_ms": 1796374517513538,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 1131000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081794,
+          "duration": 2011000,
+          "enter_from": 0,
+          "extra_info": "056_띠동띠동(물음표).mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/056_띠동띠동(물음표).mp3",
+          "height": 0,
+          "id": "b105aca0-46bd-414d-85bc-a7b2981c9a64",
+          "import_time": 1796374524,
+          "import_time_ms": 1796374517514052,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 2011000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081794,
+          "duration": 3375000,
+          "enter_from": 0,
+          "extra_info": "061_뾰로로롱 (하프).mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/061_뾰로로롱 (하프).mp3",
+          "height": 0,
+          "id": "f5135bf6-5fd8-48db-afa7-f5f332f13abd",
+          "import_time": 1796374525,
+          "import_time_ms": 1796374517514336,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 3375000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081794,
+          "duration": 1651000,
+          "enter_from": 0,
+          "extra_info": "065_삐처리할때 (욕가리는).mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/065_삐처리할때 (욕가리는).mp3",
+          "height": 0,
+          "id": "3b93f91b-4135-4bb5-b6b0-06370f98edd2",
+          "import_time": 1796374526,
+          "import_time_ms": 1796374517514582,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 1651000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081794,
+          "duration": 9560000,
+          "enter_from": 0,
+          "extra_info": "068_슬픈음악배경.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/068_슬픈음악배경.mp3",
+          "height": 0,
+          "id": "72eaffd3-5134-44ec-9f7e-7433b7df60c1",
+          "import_time": 1796374527,
+          "import_time_ms": 1796374517514785,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 9560000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081794,
+          "duration": 9120000,
+          "enter_from": 0,
+          "extra_info": "069_슬픈음악배경2.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/069_슬픈음악배경2.mp3",
+          "height": 0,
+          "id": "53b06f0b-279a-4b83-91cf-375c0f786720",
+          "import_time": 1796374528,
+          "import_time_ms": 1796374517515025,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 9120000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081794,
+          "duration": 1080000,
+          "enter_from": 0,
+          "extra_info": "070_휘익.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/070_휘익.mp3",
+          "height": 0,
+          "id": "2fc65fab-66a7-451d-8c29-a7a085b6eacb",
+          "import_time": 1796374529,
+          "import_time_ms": 1796374517515729,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 1080000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081794,
+          "duration": 1253000,
+          "enter_from": 0,
+          "extra_info": "071_쉭.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/071_쉭.mp3",
+          "height": 0,
+          "id": "f7384ab1-adb2-4716-90ea-a65854334dad",
+          "import_time": 1796374530,
+          "import_time_ms": 1796374517516251,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 1253000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081795,
+          "duration": 666000,
+          "enter_from": 0,
+          "extra_info": "094_헉.wav",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/094_헉.wav",
+          "height": 0,
+          "id": "380a13fd-ffb1-4958-8dc0-4d0e4d0642b7",
+          "import_time": 1796374531,
+          "import_time_ms": 1796374517516621,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 666000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081795,
+          "duration": 1296000,
+          "enter_from": 0,
+          "extra_info": "100_허얽!.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/100_허얽!.mp3",
+          "height": 0,
+          "id": "db1f30d4-0f26-4ccb-8c07-c6828168510e",
+          "import_time": 1796374532,
+          "import_time_ms": 1796374517516893,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 1296000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081795,
+          "duration": 18024000,
+          "enter_from": 0,
+          "extra_info": "119_축복 배경음.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/119_축복 배경음.mp3",
+          "height": 0,
+          "id": "d0169d65-1c6e-4fb5-a55c-af4b1057329a",
+          "import_time": 1796374533,
+          "import_time_ms": 1796374517517128,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 18024000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081795,
+          "duration": 2500000,
+          "enter_from": 0,
+          "extra_info": "001_뽁.wav",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #01/001_뽁.wav",
+          "height": 0,
+          "id": "7e37c84d-f866-40a3-a836-7750cbb940bb",
+          "import_time": 1796374535,
+          "import_time_ms": 1796374517517461,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 2500000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081795,
+          "duration": 1080000,
+          "enter_from": 0,
+          "extra_info": "002_휙(만화적).mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #01/002_휙(만화적).mp3",
+          "height": 0,
+          "id": "81573fbe-35a2-4e95-aecd-f7aec698209d",
+          "import_time": 1796374536,
+          "import_time_ms": 1796374517517548,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 1080000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081795,
+          "duration": 1071000,
+          "enter_from": 0,
+          "extra_info": "003_띠요용(바운스).mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #01/003_띠요용(바운스).mp3",
+          "height": 0,
+          "id": "705dd57e-5f89-4575-9843-3632090c2608",
+          "import_time": 1796374537,
+          "import_time_ms": 1796374517517689,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 1071000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081795,
+          "duration": 936000,
+          "enter_from": 0,
+          "extra_info": "004_띠용(빠른).mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #01/004_띠용(빠른).mp3",
+          "height": 0,
+          "id": "c77cbdc4-46fe-4978-96af-cc4ac736c3a1",
+          "import_time": 1796374538,
+          "import_time_ms": 1796374517517761,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 936000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081795,
+          "duration": 3168000,
+          "enter_from": 0,
+          "extra_info": "005_넘기는소리(장면효과).mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #01/005_넘기는소리(장면효과).mp3",
+          "height": 0,
+          "id": "e45ac32d-0887-4822-8490-08b70390491c",
+          "import_time": 1796374539,
+          "import_time_ms": 1796374517517855,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 3168000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081795,
+          "duration": 2693000,
+          "enter_from": 0,
+          "extra_info": "006_동전떨어지는소리.wav",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #01/006_동전떨어지는소리.wav",
+          "height": 0,
+          "id": "045b4251-7f3b-4db2-9015-5dc50f1cf881",
+          "import_time": 1796374540,
+          "import_time_ms": 1796374517517947,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 2693000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081795,
+          "duration": 4453000,
+          "enter_from": 0,
+          "extra_info": "007_싸이렌(소리큼).mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #01/007_싸이렌(소리큼).mp3",
+          "height": 0,
+          "id": "d31ec2df-fda0-40e9-a189-1b39e822e7c4",
+          "import_time": 1796374541,
+          "import_time_ms": 1796374517518025,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 4453000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081796,
+          "duration": 5280000,
+          "enter_from": 0,
+          "extra_info": "008_바림소리(다가와서사라지는).mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #01/008_바림소리(다가와서사라지는).mp3",
+          "height": 0,
+          "id": "31c1f77d-2414-482a-b228-0d9d3b35a39e",
+          "import_time": 1796374542,
+          "import_time_ms": 1796374517518107,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 5280000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081797,
+          "duration": 3001000,
+          "enter_from": 0,
+          "extra_info": "009_카톡.wav",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #01/009_카톡.wav",
+          "height": 0,
+          "id": "ba4137c4-a80b-4cb1-a286-12e1d8248469",
+          "import_time": 1796374543,
+          "import_time_ms": 1796374517518179,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 3001000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081797,
+          "duration": 1933000,
+          "enter_from": 0,
+          "extra_info": "010_닥쳐.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #01/010_닥쳐.mp3",
+          "height": 0,
+          "id": "b6108ee2-4270-462c-888c-8e15ed12477b",
+          "import_time": 1796374544,
+          "import_time_ms": 1796374517518300,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 1933000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081797,
+          "duration": 46344000,
+          "enter_from": 0,
+          "extra_info": "011_키보드+타이핑.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #01/011_키보드+타이핑.mp3",
+          "height": 0,
+          "id": "fd504306-447a-43f5-9766-311996ab4080",
+          "import_time": 1796374545,
+          "import_time_ms": 1796374517518371,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 46344000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081797,
+          "duration": 10272000,
+          "enter_from": 0,
+          "extra_info": "012_군중환호.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #01/012_군중환호.mp3",
+          "height": 0,
+          "id": "688782b3-7418-4758-bcae-67e0effe4755",
+          "import_time": 1796374546,
+          "import_time_ms": 1796374517518453,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 10272000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081797,
+          "duration": 3633000,
+          "enter_from": 0,
+          "extra_info": "013_air horn.mp4",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #01/013_air horn.mp4",
+          "height": 720,
+          "id": "07b08c42-572a-4955-b892-9996daa584a1",
+          "import_time": 1796374547,
+          "import_time_ms": 1796374517518525,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "video",
+          "roughcut_time_range": {
+            "duration": 3633000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 1280
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081799,
+          "duration": 2788000,
+          "enter_from": 0,
+          "extra_info": "014_등장(드럼소리).mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #01/014_등장(드럼소리).mp3",
+          "height": 0,
+          "id": "10cc43a6-e1d3-447d-be60-3802d53e4648",
+          "import_time": 1796374548,
+          "import_time_ms": 1796374517518725,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 2788000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081799,
+          "duration": 948000,
+          "enter_from": 0,
+          "extra_info": "015_띠링.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #01/015_띠링.mp3",
+          "height": 0,
+          "id": "5f15a36a-de7b-441f-bc42-711dd075a2c8",
+          "import_time": 1796374549,
+          "import_time_ms": 1796374517518851,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 948000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081799,
+          "duration": 2560000,
+          "enter_from": 0,
+          "extra_info": "016. 웃음소리.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #01/016. 웃음소리.mp3",
+          "height": 0,
+          "id": "dabb3775-cacd-412d-a5d3-ce1a58ecdd39",
+          "import_time": 1796374550,
+          "import_time_ms": 1796374517518967,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 2560000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081799,
+          "duration": 2037000,
+          "enter_from": 0,
+          "extra_info": "017_으악내눈!.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #01/017_으악내눈!.mp3",
+          "height": 0,
+          "id": "27c35555-80e5-4f86-a6d0-17ff944e9461",
+          "import_time": 1796374551,
+          "import_time_ms": 1796374517519058,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 2037000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081799,
+          "duration": 1306000,
+          "enter_from": 0,
+          "extra_info": "018_접시깨지는소리.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #01/018_접시깨지는소리.mp3",
+          "height": 0,
+          "id": "ef49ff3c-6eb8-414a-84f6-edf8f661f5bc",
+          "import_time": 1796374552,
+          "import_time_ms": 1796374517519142,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 1306000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081799,
+          "duration": 2403000,
+          "enter_from": 0,
+          "extra_info": "019_퓨히익.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #01/019_퓨히익.mp3",
+          "height": 0,
+          "id": "bb79904c-7355-4b4f-8658-158009d7fa0a",
+          "import_time": 1796374553,
+          "import_time_ms": 1796374517519232,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 2403000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081799,
+          "duration": 2977000,
+          "enter_from": 0,
+          "extra_info": "020_뒤로감기.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #01/020_뒤로감기.mp3",
+          "height": 0,
+          "id": "36d4d973-1521-4adc-9d3c-530ec1af74d7",
+          "import_time": 1796374554,
+          "import_time_ms": 1796374517519308,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 2977000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081799,
+          "duration": 11154000,
+          "enter_from": 0,
+          "extra_info": "021_노갓플리즈.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #01/021_노갓플리즈.mp3",
+          "height": 0,
+          "id": "07ead66d-25b1-4590-9410-41cb89145074",
+          "import_time": 1796374555,
+          "import_time_ms": 1796374517519380,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 11154000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081800,
+          "duration": 3186000,
+          "enter_from": 0,
+          "extra_info": "022_왓더퍽.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #01/022_왓더퍽.mp3",
+          "height": 0,
+          "id": "32351a8a-f3da-4665-8170-9a3803e3a090",
+          "import_time": 1796374556,
+          "import_time_ms": 1796374517519460,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 3186000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081800,
+          "duration": 2377000,
+          "enter_from": 0,
+          "extra_info": "023_스파르타.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #01/023_스파르타.mp3",
+          "height": 0,
+          "id": "6e543632-6fa8-4418-9481-f3b12e0ffc0f",
+          "import_time": 1796374557,
+          "import_time_ms": 1796374517519537,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 2377000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081800,
+          "duration": 66119000,
+          "enter_from": 0,
+          "extra_info": "024_짠짠짠(점점커지는 공포BGM).mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #01/024_짠짠짠(점점커지는 공포BGM).mp3",
+          "height": 0,
+          "id": "4466fed9-2af6-4d65-b376-5cff21ee9ac6",
+          "import_time": 1796374558,
+          "import_time_ms": 1796374517519609,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 66119000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081801,
+          "duration": 1148000,
+          "enter_from": 0,
+          "extra_info": "025_터지는소리BOOM.WAV",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #01/025_터지는소리BOOM.WAV",
+          "height": 0,
+          "id": "37d0f1de-d30d-4543-a721-199b8a616b9d",
+          "import_time": 1796374559,
+          "import_time_ms": 1796374517519689,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 1148000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081801,
+          "duration": 1306000,
+          "enter_from": 0,
+          "extra_info": "026_띠딩2.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #01/026_띠딩2.mp3",
+          "height": 0,
+          "id": "0a14fc41-6a33-49a9-83b4-319c0f6a237e",
+          "import_time": 1796374560,
+          "import_time_ms": 1796374517519764,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 1306000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081801,
+          "duration": 3239000,
+          "enter_from": 0,
+          "extra_info": "027_높nope.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #01/027_높nope.mp3",
+          "height": 0,
+          "id": "84af3a45-1990-491f-9e33-ced236038c59",
+          "import_time": 1796374561,
+          "import_time_ms": 1796374517519838,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 3239000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081802,
+          "duration": 2246000,
+          "enter_from": 0,
+          "extra_info": "028_예~YEAH!.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #01/028_예~YEAH!.mp3",
+          "height": 0,
+          "id": "149d0a23-f6e3-490a-9bec-500e8779a2a2",
+          "import_time": 1796374562,
+          "import_time_ms": 1796374517519922,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 2246000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081802,
+          "duration": 803000,
+          "enter_from": 0,
+          "extra_info": "029_권총한발.WAV",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #01/029_권총한발.WAV",
+          "height": 0,
+          "id": "a26267f7-93db-4f81-b22c-b338f72fffb7",
+          "import_time": 1796374563,
+          "import_time_ms": 1796374517520039,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 803000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081802,
+          "duration": 914000,
+          "enter_from": 0,
+          "extra_info": "030_뜨헉!.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #01/030_뜨헉!.mp3",
+          "height": 0,
+          "id": "8961ac27-3fb7-4f00-8287-796bcc69eeeb",
+          "import_time": 1796374564,
+          "import_time_ms": 1796374517520125,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 914000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081802,
+          "duration": 847000,
+          "enter_from": 0,
+          "extra_info": "031_슈퍼마리오.WAV",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #01/031_슈퍼마리오.WAV",
+          "height": 0,
+          "id": "2bd1b96f-7802-4184-b32e-a61fc305eb27",
+          "import_time": 1796374565,
+          "import_time_ms": 1796374517520273,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 847000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081802,
+          "duration": 1044000,
+          "enter_from": 0,
+          "extra_info": "032_뾰로롱 마법.WAV",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #01/032_뾰로롱 마법.WAV",
+          "height": 0,
+          "id": "439795f5-763c-45d3-a1be-08cdbd95ef22",
+          "import_time": 1796374566,
+          "import_time_ms": 1796374517520393,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 1044000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081802,
+          "duration": 1814000,
+          "enter_from": 0,
+          "extra_info": "033_와우.wav",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #01/033_와우.wav",
+          "height": 0,
+          "id": "bc0e79d0-46af-41b4-aa04-b5c9480dee6b",
+          "import_time": 1796374567,
+          "import_time_ms": 1796374517520522,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 1814000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081802,
+          "duration": 8196000,
+          "enter_from": 0,
+          "extra_info": "034_천둥소리.wav",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #01/034_천둥소리.wav",
+          "height": 0,
+          "id": "61b12ff6-3861-4790-b52a-763d5bc3c1ac",
+          "import_time": 1796374568,
+          "import_time_ms": 1796374517520620,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 8196000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081802,
+          "duration": 6210000,
+          "enter_from": 0,
+          "extra_info": "035_화장실물내려가는소리.wav",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #01/035_화장실물내려가는소리.wav",
+          "height": 0,
+          "id": "e5dae0c4-7ef2-4c72-99d9-1f1a2fa3c478",
+          "import_time": 1796374569,
+          "import_time_ms": 1796374517520709,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 6210000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081802,
+          "duration": 2429000,
+          "enter_from": 0,
+          "extra_info": "036_뾰로롱.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #01/036_뾰로롱.mp3",
+          "height": 0,
+          "id": "27f6440d-45ff-4eb9-9b61-4ac93e737ea9",
+          "import_time": 1796374570,
+          "import_time_ms": 1796374517520802,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 2429000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081802,
+          "duration": 5251000,
+          "enter_from": 0,
+          "extra_info": "037_두루룽둥~~액션.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #01/037_두루룽둥~~액션.mp3",
+          "height": 0,
+          "id": "67102c68-df3a-471b-90ed-042880998fa9",
+          "import_time": 1796374571,
+          "import_time_ms": 1796374517520899,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 5251000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081802,
+          "duration": 313000,
+          "enter_from": 0,
+          "extra_info": "038_뿅.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #01/038_뿅.mp3",
+          "height": 0,
+          "id": "c9e4c775-8d0d-4ae6-b50c-198a468f91ba",
+          "import_time": 1796374572,
+          "import_time_ms": 1796374517520998,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 313000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081802,
+          "duration": 862000,
+          "enter_from": 0,
+          "extra_info": "039_삐.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #01/039_삐.mp3",
+          "height": 0,
+          "id": "275dd6ca-676a-421a-8e64-500f3ffeac18",
+          "import_time": 1796374573,
+          "import_time_ms": 1796374517521105,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 862000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081803,
+          "duration": 6288000,
+          "enter_from": 0,
+          "extra_info": "040_뚱뚜둥두둥~휘리릭~(어이없음).mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #01/040_뚱뚜둥두둥~휘리릭~(어이없음).mp3",
+          "height": 0,
+          "id": "741ac714-f5a8-438f-9687-088befd13e93",
+          "import_time": 1796374574,
+          "import_time_ms": 1796374517521220,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 6288000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081803,
+          "duration": 744000,
+          "enter_from": 0,
+          "extra_info": "041_바람.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #02/041_바람.mp3",
+          "height": 0,
+          "id": "8f97868b-16a6-407b-b308-04c095a7b4b8",
+          "import_time": 1796374576,
+          "import_time_ms": 1796374517521632,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 744000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081803,
+          "duration": 672000,
+          "enter_from": 0,
+          "extra_info": "042_바람2.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #02/042_바람2.mp3",
+          "height": 0,
+          "id": "7d37d8eb-d01b-494a-a49a-425984648bbc",
+          "import_time": 1796374577,
+          "import_time_ms": 1796374517521711,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 672000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081803,
+          "duration": 2482000,
+          "enter_from": 0,
+          "extra_info": "043_관중웃음소리.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #02/043_관중웃음소리.mp3",
+          "height": 0,
+          "id": "245b5c8f-d9c0-4481-b822-6765227a0d44",
+          "import_time": 1796374578,
+          "import_time_ms": 1796374517521783,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 2482000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081803,
+          "duration": 10031000,
+          "enter_from": 0,
+          "extra_info": "044_tv지지직.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #02/044_tv지지직.mp3",
+          "height": 0,
+          "id": "0be782fd-e3f3-4eee-809d-1283078038d5",
+          "import_time": 1796374579,
+          "import_time_ms": 1796374517521854,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 10031000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081803,
+          "duration": 2115000,
+          "enter_from": 0,
+          "extra_info": "045_개x끼야!!!!!!!.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #02/045_개x끼야!!!!!!!.mp3",
+          "height": 0,
+          "id": "7a3a1e68-0ea1-4a03-9471-508a9d8ec655",
+          "import_time": 1796374580,
+          "import_time_ms": 1796374517521935,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 2115000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081803,
+          "duration": 672000,
+          "enter_from": 0,
+          "extra_info": "046_푸직.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #02/046_푸직.mp3",
+          "height": 0,
+          "id": "156e093a-6349-49e6-b4ce-22ff9e258b96",
+          "import_time": 1796374581,
+          "import_time_ms": 1796374517522031,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 672000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081803,
+          "duration": 2533000,
+          "enter_from": 0,
+          "extra_info": "047_놀라는배경.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #02/047_놀라는배경.mp3",
+          "height": 0,
+          "id": "5a962067-12ca-4891-8ff7-2e72bf5902c0",
+          "import_time": 1796374582,
+          "import_time_ms": 1796374517522116,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 2533000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081803,
+          "duration": 18522000,
+          "enter_from": 0,
+          "extra_info": "048_남자혼자 웃는소리크게.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #02/048_남자혼자 웃는소리크게.mp3",
+          "height": 0,
+          "id": "fdcf6703-2c01-4ff3-960e-714bcbaaf7c8",
+          "import_time": 1796374583,
+          "import_time_ms": 1796374517522211,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 18522000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081803,
+          "duration": 1337000,
+          "enter_from": 0,
+          "extra_info": "049_띠룽 (슈퍼마리오 코인먹).mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #02/049_띠룽 (슈퍼마리오 코인먹).mp3",
+          "height": 0,
+          "id": "59af476b-1ed9-4fea-98d8-c7f12652d177",
+          "import_time": 1796374584,
+          "import_time_ms": 1796374517522287,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 1337000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081803,
+          "duration": 2251000,
+          "enter_from": 0,
+          "extra_info": "050_철컥띵 (캐셔).mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #02/050_철컥띵 (캐셔).mp3",
+          "height": 0,
+          "id": "514d77f2-90d5-4f64-ad91-eeced22078d9",
+          "import_time": 1796374585,
+          "import_time_ms": 1796374517522363,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 2251000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081803,
+          "duration": 3151000,
+          "enter_from": 0,
+          "extra_info": "051_둥(큰북소리).wav",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #02/051_둥(큰북소리).wav",
+          "height": 0,
+          "id": "1c856e26-a3e0-4b57-a572-c5c3b9861cfe",
+          "import_time": 1796374586,
+          "import_time_ms": 1796374517522445,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 3151000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081805,
+          "duration": 1075000,
+          "enter_from": 0,
+          "extra_info": "052_드럼.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #02/052_드럼.mp3",
+          "height": 0,
+          "id": "44a6e3e2-a0bf-4a14-91c6-e9190b7cbfcd",
+          "import_time": 1796374587,
+          "import_time_ms": 1796374517522592,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 1075000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081805,
+          "duration": 2011000,
+          "enter_from": 0,
+          "extra_info": "053_DJ스크레치.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #02/053_DJ스크레치.mp3",
+          "height": 0,
+          "id": "aa66445f-0c57-4480-b797-0df2cb8424b8",
+          "import_time": 1796374588,
+          "import_time_ms": 1796374517522687,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 2011000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081805,
+          "duration": 3766000,
+          "enter_from": 0,
+          "extra_info": "054_짠짠짜~~~~.mp4",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #02/054_짠짠짜~~~~.mp4",
+          "height": 1080,
+          "id": "8d527a9a-cead-487c-8d2c-97f62bed4ab4",
+          "import_time": 1796374589,
+          "import_time_ms": 1796374517522781,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "video",
+          "roughcut_time_range": {
+            "duration": 3766000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 1920
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081805,
+          "duration": 1131000,
+          "enter_from": 0,
+          "extra_info": "055_뜨헉.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #02/055_뜨헉.mp3",
+          "height": 0,
+          "id": "8242a682-9c69-4956-a4f7-e6b131ac8b37",
+          "import_time": 1796374590,
+          "import_time_ms": 1796374517523743,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 1131000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081805,
+          "duration": 2011000,
+          "enter_from": 0,
+          "extra_info": "056_띠동띠동(물음표).mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #02/056_띠동띠동(물음표).mp3",
+          "height": 0,
+          "id": "315edb36-8e9c-4e80-8ecb-f0f7db78cd22",
+          "import_time": 1796374591,
+          "import_time_ms": 1796374517523840,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 2011000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081805,
+          "duration": 4864000,
+          "enter_from": 0,
+          "extra_info": "057분위기깔기 -무서운.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #02/057분위기깔기 -무서운.mp3",
+          "height": 0,
+          "id": "bd1d6fbc-5e52-4657-806b-f94c5232909d",
+          "import_time": 1796374592,
+          "import_time_ms": 1796374517523919,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 4864000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081805,
+          "duration": 7292000,
+          "enter_from": 0,
+          "extra_info": "058_등장신(트랜스포머)1.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #02/058_등장신(트랜스포머)1.mp3",
+          "height": 0,
+          "id": "bdb2b309-1246-49dd-b1ad-a2c602cc5415",
+          "import_time": 1796374593,
+          "import_time_ms": 1796374517524005,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 7292000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081806,
+          "duration": 5099000,
+          "enter_from": 0,
+          "extra_info": "059_등장신(트랜스포머)2.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #02/059_등장신(트랜스포머)2.mp3",
+          "height": 0,
+          "id": "157caf55-82a9-45b5-b553-5ccdc79eef25",
+          "import_time": 1796374594,
+          "import_time_ms": 1796374517524085,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 5099000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081806,
+          "duration": 522000,
+          "enter_from": 0,
+          "extra_info": "060_뽀옹 (폰문자전송).mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #02/060_뽀옹 (폰문자전송).mp3",
+          "height": 0,
+          "id": "4a7648fd-5b13-48f1-aa3d-51cafced47c8",
+          "import_time": 1796374595,
+          "import_time_ms": 1796374517524164,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 522000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081806,
+          "duration": 3375000,
+          "enter_from": 0,
+          "extra_info": "061_뾰로로롱 (하프).mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #02/061_뾰로로롱 (하프).mp3",
+          "height": 0,
+          "id": "92f2c31f-8a9b-49f1-829d-27ddc0ace67a",
+          "import_time": 1796374596,
+          "import_time_ms": 1796374517524250,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 3375000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081806,
+          "duration": 687000,
+          "enter_from": 0,
+          "extra_info": "062_뾰옥 (물방울).mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #02/062_뾰옥 (물방울).mp3",
+          "height": 0,
+          "id": "1ed11d49-1766-4c93-9113-27273e64e545",
+          "import_time": 1796374597,
+          "import_time_ms": 1796374517524325,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 687000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081806,
+          "duration": 548000,
+          "enter_from": 0,
+          "extra_info": "063_삐삑 (오답 -짧은).mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #02/063_삐삑 (오답 -짧은).mp3",
+          "height": 0,
+          "id": "42892526-a55f-4ec1-a1e0-9377897832b5",
+          "import_time": 1796374598,
+          "import_time_ms": 1796374517524401,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 548000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081806,
+          "duration": 1781000,
+          "enter_from": 0,
+          "extra_info": "064_삐이이 (오답 -긴).mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #02/064_삐이이 (오답 -긴).mp3",
+          "height": 0,
+          "id": "92df3fb3-b23d-4565-8da1-1d4626c71600",
+          "import_time": 1796374599,
+          "import_time_ms": 1796374517524485,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 1781000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081806,
+          "duration": 1651000,
+          "enter_from": 0,
+          "extra_info": "065_삐처리할때 (욕가리는).mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #02/065_삐처리할때 (욕가리는).mp3",
+          "height": 0,
+          "id": "c36f5c09-57ae-4571-b237-2fa601e93d1e",
+          "import_time": 1796374600,
+          "import_time_ms": 1796374517524570,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 1651000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081806,
+          "duration": 501000,
+          "enter_from": 0,
+          "extra_info": "066_뽀욕 (고무장난감 누르는).mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #02/066_뽀욕 (고무장난감 누르는).mp3",
+          "height": 0,
+          "id": "58494d78-3d63-41ab-b541-3fd5101f8fe5",
+          "import_time": 1796374601,
+          "import_time_ms": 1796374517524679,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 501000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081806,
+          "duration": 2873000,
+          "enter_from": 0,
+          "extra_info": "067_사악한웃음소리.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #02/067_사악한웃음소리.mp3",
+          "height": 0,
+          "id": "924ca381-471b-4934-99d0-0f3b7a34da9a",
+          "import_time": 1796374602,
+          "import_time_ms": 1796374517524759,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 2873000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081806,
+          "duration": 9560000,
+          "enter_from": 0,
+          "extra_info": "068_슬픈음악배경.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #02/068_슬픈음악배경.mp3",
+          "height": 0,
+          "id": "b5779f64-7912-407e-9459-dbf35c0150db",
+          "import_time": 1796374603,
+          "import_time_ms": 1796374517524841,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 9560000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081806,
+          "duration": 9120000,
+          "enter_from": 0,
+          "extra_info": "069_슬픈음악배경2.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #02/069_슬픈음악배경2.mp3",
+          "height": 0,
+          "id": "06dbec67-f1eb-4b29-bb5b-8e754d96d4c5",
+          "import_time": 1796374604,
+          "import_time_ms": 1796374517524922,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 9120000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081806,
+          "duration": 1080000,
+          "enter_from": 0,
+          "extra_info": "070_휘익.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #02/070_휘익.mp3",
+          "height": 0,
+          "id": "6afa9057-1f56-4873-ac5c-f36975409f37",
+          "import_time": 1796374605,
+          "import_time_ms": 1796374517525015,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 1080000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081806,
+          "duration": 1253000,
+          "enter_from": 0,
+          "extra_info": "071_쉭.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #02/071_쉭.mp3",
+          "height": 0,
+          "id": "60fd4f6c-410c-47a5-a004-fa95ab04b920",
+          "import_time": 1796374606,
+          "import_time_ms": 1796374517525110,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 1253000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081806,
+          "duration": 13576000,
+          "enter_from": 0,
+          "extra_info": "072_아기웃음.wav",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #02/072_아기웃음.wav",
+          "height": 0,
+          "id": "5fb22283-ded4-46d6-b231-af9b3dde4b7b",
+          "import_time": 1796374607,
+          "import_time_ms": 1796374517525192,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 13576000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081807,
+          "duration": 2100000,
+          "enter_from": 0,
+          "extra_info": "073_아아악!.mp4",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #02/073_아아악!.mp4",
+          "height": 1080,
+          "id": "83a9cc87-b6ba-49f9-9366-97dfbb6929f7",
+          "import_time": 1796374608,
+          "import_time_ms": 1796374517525273,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "video",
+          "roughcut_time_range": {
+            "duration": 2100000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 1920
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081808,
+          "duration": 5825000,
+          "enter_from": 0,
+          "extra_info": "074_어이없는 웃음소리.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #02/074_어이없는 웃음소리.mp3",
+          "height": 0,
+          "id": "0670046d-0e12-4bff-929c-ec9f58062acb",
+          "import_time": 1796374609,
+          "import_time_ms": 1796374517525655,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 5825000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081808,
+          "duration": 2977000,
+          "enter_from": 0,
+          "extra_info": "075_이건너무한거아니냐고시.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #02/075_이건너무한거아니냐고시.mp3",
+          "height": 0,
+          "id": "cfe59bef-b8d3-4aba-8ed9-5e1a4178dca8",
+          "import_time": 1796374610,
+          "import_time_ms": 1796374517525746,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 2977000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081808,
+          "duration": 1720000,
+          "enter_from": 0,
+          "extra_info": "076_이뭔개소리야.mp4",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #02/076_이뭔개소리야.mp4",
+          "height": 1080,
+          "id": "53e67299-e9ab-4c9e-aea9-7ea8a266605a",
+          "import_time": 1796374611,
+          "import_time_ms": 1796374517525838,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "video",
+          "roughcut_time_range": {
+            "duration": 1720000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 1920
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081810,
+          "duration": 8364000,
+          "enter_from": 0,
+          "extra_info": "077_째깍째깍 (시계).mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #02/077_째깍째깍 (시계).mp3",
+          "height": 0,
+          "id": "b221a514-d1fc-41bf-babc-78da4d85ab60",
+          "import_time": 1796374612,
+          "import_time_ms": 1796374517526036,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 8364000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081810,
+          "duration": 496000,
+          "enter_from": 0,
+          "extra_info": "078_찰칵 (카메라).mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #02/078_찰칵 (카메라).mp3",
+          "height": 0,
+          "id": "2758de3f-9dc9-4992-a52c-fc2c6bfcc8e5",
+          "import_time": 1796374613,
+          "import_time_ms": 1796374517526128,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 496000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081810,
+          "duration": 8196000,
+          "enter_from": 0,
+          "extra_info": "079_천둥.wav",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #02/079_천둥.wav",
+          "height": 0,
+          "id": "957980b2-15bd-42ba-a33d-d3ecbcd65cd7",
+          "import_time": 1796374614,
+          "import_time_ms": 1796374517526222,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 8196000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081810,
+          "duration": 2638000,
+          "enter_from": 0,
+          "extra_info": "080_깨달음.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #02/080_깨달음.mp3",
+          "height": 0,
+          "id": "b8deedcc-f502-41de-91b3-e603f7dcdce5",
+          "import_time": 1796374615,
+          "import_time_ms": 1796374517526316,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 2638000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081810,
+          "duration": 1175000,
+          "enter_from": 0,
+          "extra_info": "081_뚝배기!.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #03/081_뚝배기!.mp3",
+          "height": 0,
+          "id": "98263f06-1dc3-4c1c-90e2-a76e09c346f7",
+          "import_time": 1796374617,
+          "import_time_ms": 1796374517526563,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 1175000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081810,
+          "duration": 2194000,
+          "enter_from": 0,
+          "extra_info": "082_띵.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #03/082_띵.mp3",
+          "height": 0,
+          "id": "7162cf85-abfc-4911-887c-f7d1f246f6df",
+          "import_time": 1796374618,
+          "import_time_ms": 1796374517526639,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 2194000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081810,
+          "duration": 643000,
+          "enter_from": 0,
+          "extra_info": "083_치직 (글리치).wav",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #03/083_치직 (글리치).wav",
+          "height": 0,
+          "id": "0ac811b5-3e40-4301-ad82-94d65fe42f0f",
+          "import_time": 1796374619,
+          "import_time_ms": 1796374517526719,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 643000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081810,
+          "duration": 1750000,
+          "enter_from": 0,
+          "extra_info": "084_휘리릭.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #03/084_휘리릭.mp3",
+          "height": 0,
+          "id": "53426759-3f9d-4ed7-9b2c-9294a1985951",
+          "import_time": 1796374620,
+          "import_time_ms": 1796374517526792,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 1750000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081811,
+          "duration": 182000,
+          "enter_from": 0,
+          "extra_info": "085_마우스클릭.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #03/085_마우스클릭.mp3",
+          "height": 0,
+          "id": "4139944a-4874-4d68-b366-1c2732df3cc1",
+          "import_time": 1796374621,
+          "import_time_ms": 1796374517526862,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 182000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081811,
+          "duration": 626000,
+          "enter_from": 0,
+          "extra_info": "086_팝.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #03/086_팝.mp3",
+          "height": 0,
+          "id": "8f89a15a-2e71-4911-a326-bd5c8cbae004",
+          "import_time": 1796374622,
+          "import_time_ms": 1796374517526931,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 626000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081811,
+          "duration": 3216000,
+          "enter_from": 0,
+          "extra_info": "087_카툰 스핀.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #03/087_카툰 스핀.mp3",
+          "height": 0,
+          "id": "f44ac514-1a3b-4911-85a6-09ed8e371759",
+          "import_time": 1796374623,
+          "import_time_ms": 1796374517527000,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 3216000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081811,
+          "duration": 816000,
+          "enter_from": 0,
+          "extra_info": "088_카툰 쌩쌩이 출발.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #03/088_카툰 쌩쌩이 출발.mp3",
+          "height": 0,
+          "id": "00a3c26e-1b53-49cd-93d6-ae9bee29278f",
+          "import_time": 1796374624,
+          "import_time_ms": 1796374517527074,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 816000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081811,
+          "duration": 936000,
+          "enter_from": 0,
+          "extra_info": "090_카툰 쌩쌩이.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #03/090_카툰 쌩쌩이.mp3",
+          "height": 0,
+          "id": "a879d539-689d-442a-bb42-6615711edeab",
+          "import_time": 1796374625,
+          "import_time_ms": 1796374517527148,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 936000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081811,
+          "duration": 2280000,
+          "enter_from": 0,
+          "extra_info": "091_카툰 웃음.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #03/091_카툰 웃음.mp3",
+          "height": 0,
+          "id": "25bc9512-f516-4096-a7f6-632bd2c55119",
+          "import_time": 1796374626,
+          "import_time_ms": 1796374517527220,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 2280000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081811,
+          "duration": 768000,
+          "enter_from": 0,
+          "extra_info": "092_카툰 팝.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #03/092_카툰 팝.mp3",
+          "height": 0,
+          "id": "7f7abb91-2b21-457c-b243-e63042674346",
+          "import_time": 1796374627,
+          "import_time_ms": 1796374517527300,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 768000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081811,
+          "duration": 3239000,
+          "enter_from": 0,
+          "extra_info": "092_폭발 -b묵직.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #03/092_폭발 -b묵직.mp3",
+          "height": 0,
+          "id": "0722756e-557e-44e3-ac8b-3fddd573d607",
+          "import_time": 1796374628,
+          "import_time_ms": 1796374517527372,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 3239000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081811,
+          "duration": 1854000,
+          "enter_from": 0,
+          "extra_info": "093_폭발 -c고전게임.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #03/093_폭발 -c고전게임.mp3",
+          "height": 0,
+          "id": "cade1676-816e-497e-9385-4dcbca190b75",
+          "import_time": 1796374629,
+          "import_time_ms": 1796374517527445,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 1854000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081811,
+          "duration": 666000,
+          "enter_from": 0,
+          "extra_info": "094_헉.wav",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #03/094_헉.wav",
+          "height": 0,
+          "id": "d67ec376-c08f-491f-b8ae-8cabcf655c23",
+          "import_time": 1796374630,
+          "import_time_ms": 1796374517527517,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 666000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081811,
+          "duration": 1828000,
+          "enter_from": 0,
+          "extra_info": "095_서프라이즈 머더뻐꺼.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #03/095_서프라이즈 머더뻐꺼.mp3",
+          "height": 0,
+          "id": "93f86663-91da-41a9-9903-d23b4100af71",
+          "import_time": 1796374631,
+          "import_time_ms": 1796374517527587,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 1828000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081811,
+          "duration": 371000,
+          "enter_from": 0,
+          "extra_info": "096_후욱 -a짧은2.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #03/096_후욱 -a짧은2.mp3",
+          "height": 0,
+          "id": "208fc438-5162-42e4-abf3-95455853b4aa",
+          "import_time": 1796374632,
+          "import_time_ms": 1796374517527666,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 371000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081811,
+          "duration": 580000,
+          "enter_from": 0,
+          "extra_info": "097_후욱 -b중간1.wav",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #03/097_후욱 -b중간1.wav",
+          "height": 0,
+          "id": "20851e89-6792-4fc3-aea4-d39a7351afc5",
+          "import_time": 1796374633,
+          "import_time_ms": 1796374517527736,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 580000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081811,
+          "duration": 754000,
+          "enter_from": 0,
+          "extra_info": "098_후욱 -b중간2.wav",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #03/098_후욱 -b중간2.wav",
+          "height": 0,
+          "id": "787cab7f-cbe9-4749-97c2-8fd9cf712b3d",
+          "import_time": 1796374634,
+          "import_time_ms": 1796374517527816,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 754000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081811,
+          "duration": 661000,
+          "enter_from": 0,
+          "extra_info": "099_후욱 -c중간보다긴.wav",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #03/099_후욱 -c중간보다긴.wav",
+          "height": 0,
+          "id": "bf55e0f2-46f2-428a-bb0e-7403d8970b0b",
+          "import_time": 1796374635,
+          "import_time_ms": 1796374517527892,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 661000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081811,
+          "duration": 1296000,
+          "enter_from": 0,
+          "extra_info": "100_허얽!.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #03/100_허얽!.mp3",
+          "height": 0,
+          "id": "e86582ef-ce1b-422c-a7a8-190809d91115",
+          "import_time": 1796374636,
+          "import_time_ms": 1796374517527973,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 1296000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081811,
+          "duration": 1104000,
+          "enter_from": 0,
+          "extra_info": "101_바운스1.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #03/101_바운스1.mp3",
+          "height": 0,
+          "id": "4a51c89f-4673-453b-9237-56f9db3e858e",
+          "import_time": 1796374637,
+          "import_time_ms": 1796374517528061,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 1104000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081811,
+          "duration": 2136000,
+          "enter_from": 0,
+          "extra_info": "102_바운스2.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #03/102_바운스2.mp3",
+          "height": 0,
+          "id": "24a84aba-bc81-47f8-98a4-c9b29e7d72bd",
+          "import_time": 1796374638,
+          "import_time_ms": 1796374517528142,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 2136000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081812,
+          "duration": 528000,
+          "enter_from": 0,
+          "extra_info": "103_바운스3.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #03/103_바운스3.mp3",
+          "height": 0,
+          "id": "0b6ceccc-fd10-4f36-8743-d687b1b9cb2d",
+          "import_time": 1796374639,
+          "import_time_ms": 1796374517528224,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 528000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081812,
+          "duration": 7105000,
+          "enter_from": 0,
+          "extra_info": "104_바운스4.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #03/104_바운스4.mp3",
+          "height": 0,
+          "id": "2c3b2c1b-7327-45d6-b4d7-a53067a0bbb4",
+          "import_time": 1796374640,
+          "import_time_ms": 1796374517528305,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 7105000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081812,
+          "duration": 1071000,
+          "enter_from": 0,
+          "extra_info": "105_바운스5.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #03/105_바운스5.mp3",
+          "height": 0,
+          "id": "0f84689e-3558-4a65-94e7-8c5827da1a21",
+          "import_time": 1796374641,
+          "import_time_ms": 1796374517528381,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 1071000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081812,
+          "duration": 912000,
+          "enter_from": 0,
+          "extra_info": "106_뻐꾹뻐꾹.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #03/106_뻐꾹뻐꾹.mp3",
+          "height": 0,
+          "id": "9799a736-2d36-4aaf-919a-07f46aa26c64",
+          "import_time": 1796374642,
+          "import_time_ms": 1796374517528461,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 912000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081812,
+          "duration": 3912000,
+          "enter_from": 0,
+          "extra_info": "107_왕왕왕와~~~~~.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #03/107_왕왕왕와~~~~~.mp3",
+          "height": 0,
+          "id": "27b9054f-1790-4891-a06f-671cb3c2a733",
+          "import_time": 1796374643,
+          "import_time_ms": 1796374517528545,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 3912000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081812,
+          "duration": 5040000,
+          "enter_from": 0,
+          "extra_info": "108_빰빰빠밤빠~~~~~.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #03/108_빰빰빠밤빠~~~~~.mp3",
+          "height": 0,
+          "id": "2bf20e71-6e5c-44fb-9ee5-b5b0d7ad5631",
+          "import_time": 1796374644,
+          "import_time_ms": 1796374517528629,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 5040000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081812,
+          "duration": 3048000,
+          "enter_from": 0,
+          "extra_info": "109_아윌비백.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #03/109_아윌비백.mp3",
+          "height": 0,
+          "id": "e66aaca1-7501-498c-85ed-86298e1dc12d",
+          "import_time": 1796374645,
+          "import_time_ms": 1796374517528719,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 3048000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081812,
+          "duration": 10080000,
+          "enter_from": 0,
+          "extra_info": "110_귀뚜라미.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #03/110_귀뚜라미.mp3",
+          "height": 0,
+          "id": "44005501-a994-4740-8a2f-54a1e1b0b5d6",
+          "import_time": 1796374646,
+          "import_time_ms": 1796374517528835,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 10080000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081812,
+          "duration": 912000,
+          "enter_from": 0,
+          "extra_info": "111_놀람.발견.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #03/111_놀람.발견.mp3",
+          "height": 0,
+          "id": "df6306f3-f86b-457c-960a-14d61010b3f0",
+          "import_time": 1796374647,
+          "import_time_ms": 1796374517528922,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 912000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081812,
+          "duration": 1368000,
+          "enter_from": 0,
+          "extra_info": "112_급브레이크.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #03/112_급브레이크.mp3",
+          "height": 0,
+          "id": "b78c74fc-1c37-4c5d-9bc0-6435fefed341",
+          "import_time": 1796374648,
+          "import_time_ms": 1796374517529004,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 1368000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081812,
+          "duration": 2208000,
+          "enter_from": 0,
+          "extra_info": "113_빨리감기1.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #03/113_빨리감기1.mp3",
+          "height": 0,
+          "id": "0ba295c2-18fc-4ded-b211-956f05d3913d",
+          "import_time": 1796374649,
+          "import_time_ms": 1796374517529109,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 2208000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081812,
+          "duration": 1392000,
+          "enter_from": 0,
+          "extra_info": "114_빨리감기2.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #03/114_빨리감기2.mp3",
+          "height": 0,
+          "id": "82237f97-42d8-4649-aa4e-29dd3b2a0b61",
+          "import_time": 1796374650,
+          "import_time_ms": 1796374517529195,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 1392000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081812,
+          "duration": 696000,
+          "enter_from": 0,
+          "extra_info": "115_방귀뿡1.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #03/115_방귀뿡1.mp3",
+          "height": 0,
+          "id": "28e0be8d-4e92-4103-ba00-3b3bb979e975",
+          "import_time": 1796374651,
+          "import_time_ms": 1796374517529275,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 696000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081812,
+          "duration": 600000,
+          "enter_from": 0,
+          "extra_info": "116_방귀뿡2.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #03/116_방귀뿡2.mp3",
+          "height": 0,
+          "id": "7758db45-1510-4980-99e6-1a18b96728a5",
+          "import_time": 1796374652,
+          "import_time_ms": 1796374517529356,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 600000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081813,
+          "duration": 7872000,
+          "enter_from": 0,
+          "extra_info": "117_그런데말입니다 배경음.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #03/117_그런데말입니다 배경음.mp3",
+          "height": 0,
+          "id": "104e975e-0083-494b-95d3-fadef2b65f1d",
+          "import_time": 1796374653,
+          "import_time_ms": 1796374517529439,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 7872000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081814,
+          "duration": 1944000,
+          "enter_from": 0,
+          "extra_info": "118_자동차 빵빵.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #03/118_자동차 빵빵.mp3",
+          "height": 0,
+          "id": "917e64e0-8a0b-4df3-80de-de89ed063bdf",
+          "import_time": 1796374654,
+          "import_time_ms": 1796374517529522,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 1944000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081814,
+          "duration": 18024000,
+          "enter_from": 0,
+          "extra_info": "119_축복 배경음.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #03/119_축복 배경음.mp3",
+          "height": 0,
+          "id": "313c8341-02de-4d89-8992-6a972c487873",
+          "import_time": 1796374655,
+          "import_time_ms": 1796374517529605,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 18024000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081814,
+          "duration": 2775000,
+          "enter_from": 0,
+          "extra_info": "120_폭발.wav",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/효과음 120가지 #03/120_폭발.wav",
+          "height": 0,
+          "id": "18bbb855-f20b-4c4a-acbf-6b751a594e44",
+          "import_time": 1796374656,
+          "import_time_ms": 1796374517529697,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 2775000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        }
+      ]
+    },
+    {
+      "type": 1,
+      "value": []
+    },
+    {
+      "type": 2,
+      "value": []
+    },
+    {
+      "type": 3,
+      "value": []
+    },
+    {
+      "type": 6,
+      "value": []
+    },
+    {
+      "type": 7,
+      "value": []
+    },
+    {
+      "type": 8,
+      "value": []
+    }
+  ],
+  "draft_materials_copied_info": [],
+  "draft_name": "s1_band",
+  "draft_need_rename_folder": false,
+  "draft_new_version": "",
+  "draft_removable_storage_device": "",
+  "draft_root_path": "/Users/thyun/Desktop/workspace/cele-shorts/output/2026-12-06/parkjihyun-mc/capcut_drafts",
+  "draft_segment_extra_info": [],
+  "draft_timeline_materials_size_": 64290,
+  "draft_type": "",
+  "draft_web_article_video_enter_from": "",
+  "pippit_avatar_url": "",
+  "pippit_extra_info": "",
+  "pippit_id": "",
+  "pippit_user_name": "",
+  "tm_draft_cloud_completed": "",
+  "tm_draft_cloud_entry_id": -1,
+  "tm_draft_cloud_modified": 0,
+  "tm_draft_cloud_parent_entry_id": -1,
+  "tm_draft_cloud_space_id": -1,
+  "tm_draft_cloud_user_id": -1,
+  "tm_draft_create": 1796539758787009,
+  "tm_draft_modified": 1796539758787009,
+  "tm_draft_removed": 0,
+  "tm_duration": 21116665
+}
