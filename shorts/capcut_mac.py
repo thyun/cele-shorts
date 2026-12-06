@@ -5,6 +5,7 @@ import shutil
 import subprocess
 import tempfile
 import time
+import unicodedata
 import uuid
 from pathlib import Path
 
@@ -18,6 +19,107 @@ def projects_root():
         "SHORTS_CAPCUT_PROJECTS_DIR",
         Path.home() / "Movies/CapCut/User Data/Projects/com.lveditor.draft",
     )).expanduser()
+
+
+AUDIO_SUFFIXES = {".mp3", ".wav", ".m4a", ".aac", ".flac", ".ogg"}
+
+
+def sfx_dir():
+    """Folder whose top-level audio files go into every draft's media library."""
+    return Path(os.environ.get(
+        "SHORTS_SFX_DIR",
+        Path.home() / "Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음",
+    )).expanduser()
+
+
+def _sfx_files(folder):
+    """Audio files directly in folder; subfolders are not imported (2026-12-06 request)."""
+    folder = Path(folder)
+    if not folder.is_dir():
+        return []
+    return sorted(
+        path for path in folder.iterdir()
+        if path.is_file() and path.suffix.lower() in AUDIO_SUFFIXES
+    )
+
+
+def _audio_duration_us(path):
+    output = subprocess.check_output([
+        "ffprobe", "-v", "error", "-show_entries", "format=duration",
+        "-of", "default=nw=1:nk=1", str(path),
+    ], text=True)
+    return int(round(float(output.strip()) * 1_000_000))
+
+
+def _nfc(text):
+    # macOS returns NFD Korean filenames; CapCut stores NFC paths.
+    return unicodedata.normalize("NFC", text)
+
+
+def _media_library(meta, store, sound_files, now_us):
+    """Keep only root-level media: drop media-library folders and their contents
+    (inherited from the template), then add missing sound-effect files at the root."""
+    groups = store.setdefault("draft_virtual_store", [])
+    folders_group = next((g for g in groups if g.get("type") == 0), None)
+    links_group = next((g for g in groups if g.get("type") == 1), None)
+    folder_ids = {
+        item["id"] for item in (folders_group or {}).get("value", []) if item.get("id")
+    }
+    links = (links_group or {}).get("value", [])
+    inside = {link["child_id"] for link in links if link.get("parent_id") in folder_ids}
+    removed = folder_ids | inside
+    if folders_group is not None:
+        folders_group["value"] = [
+            item for item in folders_group["value"] if not item.get("id")
+        ]
+    if links_group is not None:
+        links_group["value"] = [
+            link for link in links
+            if link.get("child_id") not in removed and link.get("parent_id") not in removed
+        ]
+
+    materials = meta.setdefault("draft_materials", [])
+    library = next((g for g in materials if g.get("type") == 0), None)
+    if library is None:
+        library = {"type": 0, "value": []}
+        materials.insert(0, library)
+    library["value"] = [
+        item for item in library["value"] if item.get("id") not in removed
+    ]
+
+    present = {_nfc(item.get("file_Path") or "") for item in library["value"]}
+    seconds = now_us // 1_000_000
+    for path in sound_files:
+        file_path = _nfc(str(path))
+        if file_path in present:
+            continue
+        duration = _audio_duration_us(path)
+        material_id = str(uuid.uuid4())
+        library["value"].append({
+            "ai_group_type": "",
+            "create_time": int(path.stat().st_mtime),
+            "duration": duration,
+            "enter_from": 0,
+            "extra_info": _nfc(path.name),
+            "file_Path": file_path,
+            "height": 0,
+            "id": material_id,
+            "import_time": seconds,
+            "import_time_ms": now_us,
+            "item_source": 1,
+            "material_color_tag": "",
+            "md5": "",
+            "metetype": "music",
+            "roughcut_time_range": {"duration": duration, "start": 0},
+            "sub_time_range": {"duration": -1, "start": -1},
+            "type": 0,
+            "width": 0,
+        })
+        if links_group is None:
+            links_group = {"type": 1, "value": []}
+            groups.append(links_group)
+        links_group["value"].append({"child_id": material_id, "parent_id": ""})
+    return meta, store
 
 
 def find_native_template(root):
@@ -238,6 +340,12 @@ def create_mac98_draft(draft_folder, rendered_video, short_id, output_root,
     meta_id = str(uuid.uuid4()).upper()
     meta = copy.deepcopy(_read_json(template / "draft_meta_info.json"))
     _copy_native_support(template, output_folder)
+    store_path = output_folder / "draft_virtual_store.json"
+    store = _read_json(store_path) if store_path.is_file() else {
+        "draft_materials": [], "draft_virtual_store": [],
+    }
+    meta, store = _media_library(meta, store, _sfx_files(sfx_dir()), now_us)
+    _write_json(store_path, store, compact=True)
     _write_project(output_folder, template, project, meta, meta_id, now_us)
     subprocess.run([
         "ffmpeg", "-v", "error", "-ss", "0.5", "-i", str(rendered_video),

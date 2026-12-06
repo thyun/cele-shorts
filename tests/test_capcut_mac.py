@@ -1,4 +1,5 @@
 import json
+import os
 import sys
 import tempfile
 import unittest
@@ -25,6 +26,10 @@ class MacCapCutTests(unittest.TestCase):
         self.source.touch()
         self.preview = self.base / "preview.mp4"
         self.preview.touch()
+        self.sfx = self.base / "sfx"
+        env = patch.dict(os.environ, {"SHORTS_SFX_DIR": str(self.sfx)})
+        env.start()
+        self.addCleanup(env.stop)
 
         native_info = {
             "id": "TEMPLATE-ID",
@@ -138,6 +143,53 @@ class MacCapCutTests(unittest.TestCase):
         out_timeline = self.draft / "Timelines" / output_info["id"]
         self.assertTrue((out_timeline / "template.tmp").is_file())
         self.assertTrue((out_timeline / "attachment_editing.json").is_file())
+
+    def test_media_library_keeps_files_only(self):
+        # Template media library: root file + an imported folder with a file inside.
+        meta = json.loads((self.template / "draft_meta_info.json").read_text())
+        meta["draft_materials"] = [{"type": 0, "value": [
+            {"id": "root-file", "file_Path": "/x/root.mp3"},
+            {"id": "nested-file", "file_Path": "/x/sub/nested.mp3"},
+        ]}]
+        (self.template / "draft_meta_info.json").write_text(json.dumps(meta))
+        (self.template / "draft_virtual_store.json").write_text(json.dumps({
+            "draft_materials": [],
+            "draft_virtual_store": [
+                {"type": 0, "value": [{"id": ""}, {"id": "folder-1", "display_name": "sub"}]},
+                {"type": 1, "value": [
+                    {"child_id": "root-file", "parent_id": ""},
+                    {"child_id": "folder-1", "parent_id": ""},
+                    {"child_id": "nested-file", "parent_id": "folder-1"},
+                ]},
+            ],
+        }))
+        (self.sfx / "pack").mkdir(parents=True)
+        (self.sfx / "ding.mp3").write_bytes(b"a")
+        (self.sfx / "notes.txt").write_text("link")
+        (self.sfx / "pack" / "inner.wav").write_bytes(b"a")
+
+        with patch("capcut_mac.subprocess.run", side_effect=self.fake_subprocess), \
+                patch("capcut_mac._audio_duration_us", return_value=500_000):
+            create_mac98_draft(
+                self.draft, self.preview, "s1", self.output_root,
+                projects_dir=self.projects,
+            )
+
+        app_folder = Path(json.loads(
+            (self.projects / "root_meta_info.json").read_text()
+        )["all_draft_store"][-1]["draft_fold_path"])
+        for folder in (self.draft, app_folder):
+            library = json.loads((folder / "draft_meta_info.json").read_text())["draft_materials"][0]["value"]
+            paths = [item["file_Path"] for item in library]
+            self.assertEqual(paths, ["/x/root.mp3", str(self.sfx / "ding.mp3")])
+            self.assertEqual(library[-1]["duration"], 500_000)
+            store = json.loads((folder / "draft_virtual_store.json").read_text())["draft_virtual_store"]
+            self.assertEqual(store[0]["value"], [{"id": ""}])
+            self.assertEqual({link["parent_id"] for link in store[1]["value"]}, {""})
+            self.assertEqual(
+                {link["child_id"] for link in store[1]["value"]},
+                {"root-file", library[-1]["id"]},
+            )
 
     def test_unsupported_version_is_rejected(self):
         info = json.loads((self.template / "draft_info.json").read_text())
