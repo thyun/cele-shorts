@@ -1,0 +1,159 @@
+{
+  "reference": "PLAYBOOK.md",
+  "recorded_on": "2026-12-04",
+  "source_url": "https://www.youtube.com/watch?v=j1UiWBz7Prk",
+  "shorts": [
+    {
+      "id": "s3_gua_sha",
+      "source_facts": [
+        {
+          "fact": "애니가 '이거는 영서가 한번 저한테 \"언니, 제가 진짜 미친 듯이 좋은 걸 알아냈어요\"'라고 말함",
+          "source_timecode": "03:24.8–03:30.7"
+        },
+        {
+          "fact": "'문어 괄사라는 친구인데' — 원본 그래픽에도 '문어 괄사' 표기",
+          "source_timecode": "03:31.0–03:32.7, 03:42"
+        },
+        {
+          "fact": "'이렇게 잡고 막 이렇게 비비면 진짜 부기가 다 빠져요. 머리랑 목이랑 진짜 얼굴 그냥 부순다고 생각하시면 됩니다'(개인 체감)",
+          "source_timecode": "03:32.8–03:41.0"
+        }
+      ],
+      "thumbnail_candidates": [
+        {
+          "title": "미친 듯이 좋은 걸\n알아냈어요",
+          "structure": "실제 발언 인용(반응과 계기)",
+          "viewer_question": "영서가 찾아낸 게 뭐길래?",
+          "source_evidence": "205.5-210.0 '언니, 제가 진짜 미친 듯이 좋은 걸 알아냈어요'",
+          "opening_visual": "주황색 문어 괄사를 꺼내 드는 장면",
+          "payoff": "문어 괄사로 머리·목·얼굴을 문지르는 시연",
+          "risk": "영서의 말을 애니가 전한 것이므로 인물 혼동 없게 자막·설명 관리",
+          "decision": "선정: 첫 화면 발언과 같은 약속, 시연으로 답"
+        },
+        {
+          "title": "멤버가 추천한\n문어 모양 도구",
+          "structure": "관계 + 대상",
+          "viewer_question": "어디에 쓰나?",
+          "source_evidence": "205.5-224",
+          "opening_visual": "문어 괄사",
+          "payoff": "사용 시연",
+          "risk": "첫 화면에서 문어 모양이 보여 약함",
+          "decision": "탈락: 약속이 약함"
+        },
+        {
+          "title": "애니가 영서에게\n추천받은 것",
+          "structure": "관계 + 대상 숨김",
+          "viewer_question": "무엇을?",
+          "source_evidence": "205.5-210.0",
+          "opening_visual": "문어 괄사",
+          "payoff": "문어 괄사",
+          "risk": "보이는 물건 숨김",
+          "decision": "탈락: 대상 숨김"
+        },
+        {
+          "title": "영서가 찾아낸\n미친 듯이 좋은 것",
+          "structure": "인용 변형",
+          "viewer_question": "무엇을?",
+          "source_evidence": "205.5-212.8",
+          "opening_visual": "문어 괄사",
+          "payoff": "시연",
+          "risk": "인용 변형 + 대상 숨김",
+          "decision": "탈락"
+        },
+        {
+          "title": "애니 가방 속\n문어의 정체",
+          "structure": "정체형",
+          "viewer_question": "정체가 뭐냐?",
+          "source_evidence": "210.0-212.8",
+          "opening_visual": "문어 괄사",
+          "payoff": "이름",
+          "risk": "'정체'만으로 후킹, 이름이 바로 나옴",
+          "decision": "탈락: 정체형"
+        },
+        {
+          "title": "얼굴을 부순다는\n애니의 문어",
+          "structure": "실제 표현 + 대상",
+          "viewer_question": "얼굴을 부순다니?",
+          "source_evidence": "220.4-224 '얼굴 그냥 부순다고 생각하시면 됩니다'",
+          "opening_visual": "문어 괄사",
+          "payoff": "시연",
+          "risk": "과격한 표현이 오해를 부를 수 있음(본인 비유)",
+          "decision": "차순위: 재미있지만 오해 위험"
+        },
+        {
+          "title": "붓기 뺄 때 쓰는\n주황색 문어",
+          "structure": "결과 약속",
+          "viewer_question": "정말 빠지나?",
+          "source_evidence": "215.8-218.2",
+          "opening_visual": "문어 괄사",
+          "payoff": "시연",
+          "risk": "'붓기'를 제목에서 효과로 약속(개인 체감)",
+          "decision": "탈락: 효능 약속"
+        },
+        {
+          "title": "멤버 추천으로\n챙기게 된 것",
+          "structure": "계기",
+          "viewer_question": "무엇을?",
+          "source_evidence": "205.5-210.0",
+          "opening_visual": "문어 괄사",
+          "payoff": "문어 괄사",
+          "risk": "대상 숨김, 인물 없음",
+          "decision": "탈락"
+        },
+        {
+          "title": "애니가 이 문어로\n하는 일은",
+          "structure": "행동 숨김",
+          "viewer_question": "문어로 뭘 하나?",
+          "source_evidence": "212.8-224",
+          "opening_visual": "문어 괄사",
+          "payoff": "문지르는 시연",
+          "risk": "약속이 약함",
+          "decision": "보류"
+        },
+        {
+          "title": "동생이 알려 준\n애니의 문어",
+          "structure": "관계 + 대상",
+          "viewer_question": "무엇을 알려 줬나?",
+          "source_evidence": "205.5-212.8",
+          "opening_visual": "문어 괄사",
+          "payoff": "시연",
+          "risk": "'동생'은 '언니' 호칭에서 추론",
+          "decision": "탈락: 추론 관계"
+        }
+      ],
+      "selected_title": "미친 듯이 좋은 걸\n알아냈어요",
+      "selected_from": [
+        "미친 듯이 좋은 걸\n알아냈어요"
+      ],
+      "selection_reason": "1단계 선정안을 사용자가 승인. 첫 1~3초 대사('이거는 영서가 저한테 / \"언니, 제가 진짜')와 같은 인용을 약속하고, 답(문어 괄사와 사용 시연)은 영상에서 보여 준다.",
+      "thumbnail_check": {
+        "status": "확인",
+        "artifact": "output/2026-12-04/annie-vogue/review/thumbnail_small.jpg",
+        "note": "출력 3.0초 프레임을 가로 180px로 축소해 두 줄이 읽히는 것을 확인. 실제 썸네일 프레임 지정은 게시 시 선택"
+      },
+      "opening_check": "0~1초는 얼굴 없이 무민 파우치에서 괄사를 꺼내는 손, 1초에 문어 괄사가 보이고 2초에 얼굴이 나온다. 제목 인용 대사는 2.75~5.0초. 청취하지 않음",
+      "upload_title": {
+        "candidates": [
+          "영서가 미친 듯이 좋다고 알려 준 애니의 문어 괄사 #올데이프로젝트",
+          "애니 가방 속 주황색 문어의 정체는 괄사",
+          "멤버 영서 추천으로 애니가 챙기는 문어 괄사",
+          "애니가 얼굴을 '부순다'고 말한 문어 괄사 사용법",
+          "올데프 애니 파우치 속 문어 모양 괄사",
+          "애니가 머리·목·얼굴에 쓰는 문어 괄사",
+          "\"언니 제가 미친 듯이 좋은 걸 알아냈어요\" 영서가 알려 준 아이템",
+          "애니 왓츠인마이백 속 귀여운 문어 괄사 이야기",
+          "문어 괄사로 머리랑 목까지 문지르는 애니",
+          "올데이 프로젝트 애니가 멤버에게 추천받은 괄사"
+        ],
+        "selected": "멤버 영서 추천으로 애니가 챙기는 문어 괄사",
+        "reason": "관계(멤버 추천)와 제품군을 함께 밝히고 시연을 기대하게 한다. '정체'형(2번)과 효과 약속을 피함"
+      },
+      "description": "영서가 애니에게 \"언니, 제가 진짜 미친 듯이 좋은 걸 알아냈어요\"라며 알려 줬다는 주황색 문어 괄사. 파우치에서 꺼내 머리·목·얼굴에 문지르는 모습과 애니가 직접 말한 사용감을 보여 줍니다. 부기 관련 표현은 애니 본인의 체감입니다. 이 영상에는 제휴 링크가 포함되어 있으며, 구매 시 수수료를 받을 수 있습니다. 제품 링크는 채널 프로필 링크에서 확인할 수 있습니다. 출처: VOGUE KOREA",
+      "tags": "#애니 #올데이프로젝트 #올데프 #ALLDAYPROJECT #영서 #문어괄사 #괄사 #셀프마사지 #왓츠인마이백 #whatsinmybag #아이돌파우치 #파우치 #보그코리아 #VOGUEKOREA #MYVOGUE",
+      "unmet_conditions": [
+        "태그의 확인된 브랜드명·제품명 1~2개: 브랜드를 식별하지 못해 제품군명('문어괄사')만 넣었다",
+        "원본 허락은 사용자 확인만 있고 문서·음악 권리는 독립 검증하지 않음"
+      ]
+    }
+  ]
+}
