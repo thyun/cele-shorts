@@ -65,9 +65,10 @@ def centre_y(transform_y, offset=0):
     return H / 2 * (1 - transform_y) + offset
 
 
-# Affiliate disclosure, left-aligned on the source line (2026-12-01 request;
-# size and left edge from the 2026-12-02 CapCut edit).
-DISCLOSURE_TEXT = "수수료 지급"
+# Optional affiliate disclosure, left-aligned on the source line (size and left
+# edge from the 2026-12-02 CapCut edit). Off by default since 2026-12-08 (user
+# request); a plan's "disclosure" string turns it on for that short.
+DISCLOSURE_TEXT = ""
 DISCLOSURE_LEFT = 42  # MP4 pixels from the left edge to the ink
 
 

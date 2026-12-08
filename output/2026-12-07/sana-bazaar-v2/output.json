@@ -1,0 +1,407 @@
+{
+  "reference": "PLAYBOOK.md",
+  "recorded_on": "2026-12-07",
+  "source_url": "https://www.youtube.com/watch?v=_soNyHcDXHs",
+  "note": "첫 렌더 output/2026-12-07/sana-bazaar 는 원본 그래픽 조각('…째 향수는?', '마', '지', '!')이 가장자리에 남아 보존만 한다. 이 폴더가 최종본.",
+  "shorts": [
+    {
+      "id": "s1_perfume",
+      "source_facts": [
+        {
+          "fact": "'저는 향수를 진짜 정말 오랫동안 너무너무 사랑하는데 소개해 주는 걸 별로 안 좋아해요. 근데 오늘은 특별하게 제가 세 개나 가져왔습니다.'",
+          "source_timecode": "02:19.7–02:28.7"
+        },
+        {
+          "fact": "1번 향수 '되게 여성스러운 향이고요', 원본 카드 9-1 입생로랑 뷰티 점프수트 오 드 빠르펭",
+          "source_timecode": "02:32.7–02:35.7"
+        },
+        {
+          "fact": "'이거는 베이비캣 달달하고 뭔가 겨울에 쓰기 좋은', 카드 9-2 베이비캣 오 드 빠르펭",
+          "source_timecode": "02:35.9–02:40.7"
+        },
+        {
+          "fact": "'마지막으로 골드 꿀 향하는 거 같으면서 꽃향하는 그런 애예요', 카드 9-3 골드 오 드 빠르펭",
+          "source_timecode": "02:41.5–02:48.0"
+        },
+        {
+          "fact": "편집자 질문 '하나만 고른다면?'(구운 자막, 음성은 배경음 수준) → '그게 안 돼서 많은 건데 지금의 기분은 골드.'",
+          "source_timecode": "02:57.5, 03:00.6–03:04.0"
+        }
+      ],
+      "thumbnail_candidates": [
+        {
+          "title": "소개 잘 안 하는\n사나의 향수 3개",
+          "structure": "기대와 실제",
+          "viewer_question": "소개 안 한다면서 가져온 세 개는?",
+          "source_evidence": "139.7–148.6",
+          "opening_visual": "'소개해 주는 걸 별로 안 좋아해요' 미디엄 샷",
+          "payoff": "출력 약 10.8~19초에 세 개 공개",
+          "risk": "'잘 안 한다'는 '별로 안 좋아해요'의 축약. 숫자 3은 발언으로 확인",
+          "decision": "선정: 첫 대사와 같은 약속, 세 개와 마지막 선택으로 답함"
+        },
+        {
+          "title": "하나만 고르라니\n사나의 대답은",
+          "structure": "반응과 계기",
+          "viewer_question": "결국 뭘 골랐나?",
+          "source_evidence": "177.5 구운 자막, 180.6–183.9",
+          "opening_visual": "훅 대사",
+          "payoff": "엔딩 '지금의 기분은 골드'",
+          "risk": "질문 장면이 마지막이라 첫 화면과 거리가 있음",
+          "decision": "차순위 1"
+        },
+        {
+          "title": "향수 소개는\n싫다던 사나",
+          "structure": "기대와 실제",
+          "viewer_question": "싫다면서 왜?",
+          "source_evidence": "144.2–145.5",
+          "opening_visual": "훅 대사",
+          "payoff": "세 개 공개",
+          "risk": "'싫다'는 '별로 안 좋아해요'보다 강함",
+          "decision": "탈락: 발언 과장"
+        },
+        {
+          "title": "사나가 오래\n사랑한 향수",
+          "structure": "관심 인물의 선별",
+          "viewer_question": "무슨 향수?",
+          "source_evidence": "139.7–143.0",
+          "opening_visual": "훅 대사",
+          "payoff": "세 개 공개",
+          "risk": "결론은 숨기지만 범용적",
+          "decision": "차순위 2"
+        },
+        {
+          "title": "겨울에 쓰기\n좋다는 향수",
+          "structure": "시청 이익",
+          "viewer_question": "어떤 향?",
+          "source_evidence": "155.9–161.0",
+          "opening_visual": "훅 대사",
+          "payoff": "베이비캣 구간",
+          "risk": "세 개 중 하나만 약속, 첫 화면과 어긋남",
+          "decision": "탈락: 첫 화면 불일치"
+        },
+        {
+          "title": "설탕 녹인 듯\n달달한 취향",
+          "structure": "결과",
+          "viewer_question": "어떤 향?",
+          "source_evidence": "169.9–173.8",
+          "opening_visual": "훅 대사",
+          "payoff": "구성에서 뺀 구간",
+          "risk": "답 장면 미포함",
+          "decision": "탈락: 답 장면 없음"
+        },
+        {
+          "title": "오늘은 특별히\n세 개나 꺼냄",
+          "structure": "행동",
+          "viewer_question": "왜 특별히?",
+          "source_evidence": "146.2–148.6",
+          "opening_visual": "훅 대사",
+          "payoff": "세 개 공개",
+          "risk": "인물 이름이 없어 약함",
+          "decision": "탈락: 약한 약속"
+        },
+        {
+          "title": "오늘의 기분은\n무슨 향일까",
+          "structure": "반응",
+          "viewer_question": "무슨 향?",
+          "source_evidence": "182.4–183.6",
+          "opening_visual": "훅 대사",
+          "payoff": "엔딩",
+          "risk": "말장난이 원본 발언과 미묘하게 다름",
+          "decision": "탈락"
+        },
+        {
+          "title": "꽁꽁 숨겨 둔\n최애 향수 셋",
+          "structure": "증거 공개",
+          "viewer_question": "무엇?",
+          "source_evidence": "원본 장식 자막 2:30 '꽁꽁 숨겨둔 최애 3종'",
+          "opening_visual": "훅 대사",
+          "payoff": "세 개 공개",
+          "risk": "'꽁꽁 숨겨 둔'은 편집자 자막이지 사나 발언이 아님, 경쟁 쇼츠와 유사",
+          "decision": "탈락: 발언 아님"
+        },
+        {
+          "title": "향수 고르다\n결국 못 고른 사나",
+          "structure": "반응",
+          "viewer_question": "못 골랐나?",
+          "source_evidence": "180.6–181.9",
+          "opening_visual": "훅 대사",
+          "payoff": "엔딩에서 '골드'를 고름",
+          "risk": "결론과 모순(결국 '골드'라고 답함)",
+          "decision": "탈락: 사실 불일치"
+        }
+      ],
+      "selected_title": "소개 잘 안 하는\n사나의 향수 3개",
+      "selected_from": [
+        "소개 잘 안 하는\n사나의 향수 3개"
+      ],
+      "selection_reason": "첫 1~5초 대사('향수를 오랫동안 사랑하는데 소개해 주는 걸 별로 안 좋아해요')와 같은 약속을 하고, 무엇인지와 하나를 고르는지는 보류해 영상 안(향수 공개 출력 7.6~19.5초, 엔딩 22.1~23.5초)에서 답한다. 숫자 3은 발언으로 확인. 강조색은 골드 병과 맞춘 호박색([1.0,0.78,0.3]).",
+      "thumbnail_check": {
+        "status": "확인(가로 180px 축소)",
+        "artifact": "output/2026-12-07/sana-bazaar-v2/review/thumbnail_small.jpg",
+        "note": "두 줄이 회색 벽 위에서 읽히고 얼굴과 겹치지 않음. 썸네일 프레임 후보는 출력 15.6초(골드 병 클로즈업)·5.0초(정면 미소). 지정은 하지 않았다."
+      },
+      "opening_check": "0~3초: 와이드 샷을 좁게 크롭해 인물을 키움, 자막 '저는 향수를 진짜' → '정말 오랫동안 너무너무 사랑하는데'. 원본 구운 자막·장식 자막은 보이지 않음(프레임 확인). 첫 3초에는 향수가 아직 안 보이고 '안 좋아해요'는 약 3.8~5.3초. 실제 청취는 하지 않음.",
+      "upload_title": {
+        "candidates": [
+          "향수 소개는 잘 안 한다는 사나가 특별히 꺼낸 입생로랑 향수 3개",
+          "사나가 오래 사랑한 향수 3가지, 하나만 고르라니까 한 말",
+          "트와이스 사나 향수 뭐 써? 겨울에 좋다는 베이비캣까지",
+          "사나가 고른 오늘의 기분 향수는 골드",
+          "달달하고 겨울에 좋은 향, 사나의 향수 취향",
+          "사나 인사이드백 향수 3종 공개",
+          "소개 잘 안 하는 사나 향수, 오늘은 세 개나",
+          "하나만 고르라니 '그게 안 돼서 많은 건데' 사나 향수",
+          "꿀 향에 꽃향, 사나가 '지금의 기분'이라 고른 향수",
+          "사나가 직접 꺼낸 입생로랑 향수 라인업"
+        ],
+        "selected": "향수 소개는 잘 안 한다는 사나가 특별히 꺼낸 입생로랑 향수 3개",
+        "reason": "화면 타이틀과 같은 약속에 검색어(사나·입생로랑 향수)를 더했다. '뭐 써?'형은 경쟁 쇼츠와 비슷하고, '골드' 공개형은 결론 선공개."
+      },
+      "description": "향수를 오래 사랑했지만 소개는 잘 안 한다는 사나가 오늘은 특별하게 세 개를 꺼냈어요. 여성스러운 향, 달달하고 겨울에 쓰기 좋은 베이비캣, 꿀 향 같으면서 꽃향이 나는 골드까지 직접 설명하고, 하나만 고르라는 질문에는 '지금의 기분은 골드'라고 답해요. 향 설명은 사나 본인의 취향 표현이에요. 출처: Harper's BAZAAR Korea 「미녀의 가방 속은 역시 뭔가 다르다 #사나 #인사이드백」. 이 영상에는 제휴 링크가 포함되어 있으며, 구매 시 수수료를 받을 수 있습니다. 제품 링크는 채널 프로필에서 확인해 주세요.",
+      "tags": "#사나 #트와이스사나 #트와이스 #사나향수 #입생로랑 #입생로랑향수 #베이비캣 #향수추천 #여자향수 #겨울향수 #달달한향수 #인사이드백 #하퍼스바자 #연예인향수 #쇼핑쇼츠",
+      "narration": {
+        "cue": "출력 19.6~20.6초 '하나만 고른다면?'(원본 질문 카드 문구 그대로, 원본 소리 0.25)",
+        "status": "MP4에는 반투명 박스 문구만 표시, 음성 없음. CapCut narration 트랙 텍스트에 TTS를 입혀 내보내야 한다. 구간 1.0초보다 TTS가 길 수 있음(렌더 경고)."
+      },
+      "product_identification": {
+        "checked_on": "2026-12-07",
+        "collection": "Yves Saint Laurent Beauty Le Vestiaire des Parfums",
+        "items": [
+          {
+            "order": 1,
+            "name": "입생로랑 뷰티 르 베스티에르 데 퍼퓸 점프수트(Jumpsuit) 오 드 빠르펭",
+            "source_evidence": "원본 카드 9-1 '점프수트 오 드 빠르펭', 출력 약 7.6~10초 '되게 여성스러운 향'",
+            "official_notes": "매그놀리아·베르가못 중심 플로럴",
+            "confidence": "카드·병 모양 기준. 병 라벨 글자는 프레임에서 읽지 못함"
+          },
+          {
+            "order": 2,
+            "name": "입생로랑 뷰티 르 베스티에르 데 퍼퓸 베이비캣(Babycat) 오 드 빠르펭",
+            "source_evidence": "원본 카드 9-2, 사나 발언 '베이비캣'",
+            "official_notes": "페퍼·올리바넘·사프란, 바닐라·스웨이드의 우디 앰버",
+            "confidence": "카드+발언 일치"
+          },
+          {
+            "order": 3,
+            "name": "입생로랑 뷰티 르 베스티에르 데 퍼퓸 골드(Gold, 일부 판매처 표기 Gold Supreme Bouquet) 오 드 빠르펭",
+            "source_evidence": "원본 카드 9-3, 병 라벨 'GOLD / SUPREME BOUQUET', 사나 발언 '골드'",
+            "official_notes": "튜베로즈·일랑일랑·자스민 삼박·앰버의 플로럴",
+            "confidence": "카드+라벨+발언 일치"
+          }
+        ],
+        "price_notes": "해외 공식(US) 골드 US$330 표기. 국내 리셀(bysuco) 베이비캣 35ml 219,000원 품절 표기. 국내 공식 판매가·용량은 미확인",
+        "unverified": [
+          "용량",
+          "국내 공식 판매·제휴 상품 존재 여부",
+          "1번 병 라벨 직접 판독"
+        ],
+        "description_check": "설명의 '꿀 향 같으면서 꽃향'(골드)·'달달하고 겨울에 좋은'(베이비캣)은 사나 본인 표현이며 공식 노트와 어긋나지 않음",
+        "sources": [
+          {
+            "url": "https://www.yslbeauty.com/int/fragrance/unisex-fragrances/gold-eau-de-parfum/WW-51384YSL.html",
+            "title": "YSL Beauty: Gold Eau de Parfum"
+          },
+          {
+            "url": "https://www.yslbeautyus.com/fragrance/le-vestiaire-des-parfums/the-signature-collection/gold---le-vestiaire-des-parfums/WW-51384YSL.html",
+            "title": "YSL Beauty US: Gold – Le Vestiaire des Parfums"
+          },
+          {
+            "url": "https://www.sephora.me/kw-en/p/le-vestiaire-des-parfums-gold-supreme-bouquet/P10062688",
+            "title": "Sephora ME: Le Vestiaire des Parfums Gold Supreme Bouquet"
+          },
+          {
+            "url": "https://www.yslbeauty.com/int/fragrance/unisex-fragrances/le-vestiaire-des-parfums/jumpsuit-%E2%80%93-le-vestiaire-des-parfums/WW-50634YSL.html",
+            "title": "YSL Beauty: Jumpsuit – Le Vestiaire Des Parfums"
+          },
+          {
+            "url": "https://www.yslbeautyus.com/fragrance/le-vestiaire-des-parfums/the-signature-collection/jumpsuit---le-vestiaire-des-parfums/3614274309300.html",
+            "title": "YSL Beauty US: Jumpsuit"
+          },
+          {
+            "url": "https://johnlewis.com/yves-saint-laurent-babycat-eau-de-parfum/p6321564",
+            "title": "John Lewis: YSL Babycat Eau de Parfum"
+          },
+          {
+            "url": "https://www.bysuco.com/product/show/3409744",
+            "title": "bysuco: 베이비캣(국내 리셀)"
+          }
+        ]
+      },
+      "unmet_conditions": [
+        "원본 이용 허락: 표준 라이선스, 하퍼스 바자 코리아 허락 여부 사용자 미확인(2026-12-07 답 없이 제작 지시). 배경음악 권리 미검증",
+        "실제 청취·연속 재생 미실행: 경계는 자동 자막 단어 시각·음량·컷으로만 확인",
+        "CapCut 앱에서 초안 열기·타자기 애니메이션 확인 미실행",
+        "독립 업로드 심사 미실행(요청 시 진행)",
+        "'제품 링크는 채널 프로필에서' 문구는 실제 링크 경로 확정 후 수정 필요",
+        "향수 용량과 국내 공식 판매·제휴 상품 미확인(라인명은 2026-12-07 르 베스티에르 데 퍼퓸 점프수트·베이비캣·골드로 확인, product_identification 참조)",
+        "자막 '특별하게'(구운 자막은 '특별히')와 '골드'(자동 자막에 없음) 청취 확인 필요"
+      ]
+    },
+    {
+      "id": "s2_food",
+      "source_facts": [
+        {
+          "fact": "'저 이제 얘 없으면 못 살 거 같은데요' 후 가방에서 컵밥을 꺼냄",
+          "source_timecode": "05:41.5–05:45.0"
+        },
+        {
+          "fact": "'먹어 봤어요? 진짜 맛있어요', 원본 카드 22 오뚜기 컵밥 얼큰 순후추 돼지국밥",
+          "source_timecode": "05:45.4–05:48.2"
+        },
+        {
+          "fact": "'집에서도 그냥 뭐 시키기 좀 애매할 때 진짜 너무 좋아요'",
+          "source_timecode": "05:48.5–05:52.9"
+        },
+        {
+          "fact": "'제가 또 너무너무 좋아하는 틈새 오모리 김치찌개 라면이거든요. 면도 진짜 쫄깃쫄깃하고 얘도 진짜 맛있고요', 카드 23 팔도",
+          "source_timecode": "05:53.4–06:02.0"
+        },
+        {
+          "fact": "'그냥 불닭 재미없잖아요. 네 가지 치즈' → '진짜 맛있어요', 카드 24 삼양 4가지치즈 불닭볶음면",
+          "source_timecode": "06:02.5–06:10.4"
+        }
+      ],
+      "thumbnail_candidates": [
+        {
+          "title": "없으면 못 산다는\n사나의 한 끼",
+          "structure": "행동과 이유",
+          "viewer_question": "가방 속 한 끼가 뭐길래?",
+          "source_evidence": "341.5–344.9",
+          "opening_visual": "'얘 없으면 못 살 거 같은데요'",
+          "payoff": "출력 2.5초 컵밥 공개, 5.6~9.4초 이유",
+          "risk": "'한 끼'로 음식임을 알리되 제품은 첫 화면에서 공개",
+          "decision": "선정: 첫 대사와 같은 약속, 답이 바로 이어짐"
+        },
+        {
+          "title": "불닭은 재미없다는\n사나의 컵라면",
+          "structure": "반응과 계기",
+          "viewer_question": "그럼 뭘 먹나?",
+          "source_evidence": "362.5–366.2",
+          "opening_visual": "훅 대사",
+          "payoff": "출력 약 17.6초",
+          "risk": "경쟁 쇼츠 제목('불닭은 재미없대요')과 겹침, 답이 늦음",
+          "decision": "차순위 1"
+        },
+        {
+          "title": "시키기 애매할 때\n사나가 꺼낸 것",
+          "structure": "상황과 선택",
+          "viewer_question": "무엇?",
+          "source_evidence": "348.5–352.9",
+          "opening_visual": "훅 대사",
+          "payoff": "출력 약 5.6초",
+          "risk": "'것'으로만 숨김, 첫 화면에 이미 컵밥 보임",
+          "decision": "탈락: 정체 숨기기"
+        },
+        {
+          "title": "사나 가방에서\n계속 나오는 것",
+          "structure": "발견",
+          "viewer_question": "무엇?",
+          "source_evidence": "345~370 연속 공개",
+          "opening_visual": "훅 대사",
+          "payoff": "라인업",
+          "risk": "'계속'은 세 개로 뒷받침되나 경쟁 제목과 유사",
+          "decision": "차순위 2"
+        },
+        {
+          "title": "이제 없으면\n못 산다는 것",
+          "structure": "인용",
+          "viewer_question": "무엇?",
+          "source_evidence": "341.5–344.9",
+          "opening_visual": "훅 대사",
+          "payoff": "컵밥",
+          "risk": "인물 없음, 정체 숨기기",
+          "decision": "탈락"
+        },
+        {
+          "title": "해외 갈 때\n챙기는 한식",
+          "structure": "상황",
+          "viewer_question": "무엇?",
+          "source_evidence": "원본 맥락",
+          "opening_visual": "훅 대사",
+          "payoff": "-",
+          "risk": "해외 휴대 발언은 이 구간에 없음",
+          "decision": "탈락: 근거 없음"
+        },
+        {
+          "title": "배달 대신\n먹는다는 것",
+          "structure": "대체 행동",
+          "viewer_question": "무엇?",
+          "source_evidence": "348.5–352.9",
+          "opening_visual": "훅 대사",
+          "payoff": "이유 구간",
+          "risk": "'배달 대신'은 '시키기 애매할 때'의 확대",
+          "decision": "탈락: 과장"
+        },
+        {
+          "title": "면도 진짜\n쫄깃쫄깃하대",
+          "structure": "감각",
+          "viewer_question": "어떤 면?",
+          "source_evidence": "359.0–360.9",
+          "opening_visual": "훅 대사",
+          "payoff": "라면 구간",
+          "risk": "핵심 약속이 약함",
+          "decision": "탈락"
+        },
+        {
+          "title": "네 가지 치즈에\n웃음 터진 사나",
+          "structure": "반응",
+          "viewer_question": "왜 웃나?",
+          "source_evidence": "364.9–368",
+          "opening_visual": "훅 대사",
+          "payoff": "출력 약 18~19초",
+          "risk": "답이 늦고 첫 화면과 어긋남",
+          "decision": "탈락: 첫 화면 불일치"
+        },
+        {
+          "title": "가방 두 개 중\n먹을 것 한가득",
+          "structure": "대비",
+          "viewer_question": "무엇?",
+          "source_evidence": "원본 설명 '가방 두 개'",
+          "opening_visual": "훅 대사",
+          "payoff": "라인업",
+          "risk": "'한가득'은 과장",
+          "decision": "탈락"
+        }
+      ],
+      "selected_title": "없으면 못 산다는\n사나의 한 끼",
+      "selected_from": [
+        "없으면 못 산다는\n사나의 한 끼"
+      ],
+      "selection_reason": "첫 대사 '얘 없으면 못 살 거 같은데요'와 같은 약속을 하고, '한 끼'로 음식임만 알린 채 무엇인지와 이유는 영상(컵밥 공개 출력 2.4초, 이유 5.8~9.5초, 라인업 12.1~20.3초)에서 답한다. 강조색은 컵라면 패키지와 맞춘 주황빛 빨강([1.0,0.45,0.2]). 1단계 선정안 '사나 가방 속 한 끼'는 둘째 줄이 11자라 '사나의 한 끼'로 고쳐 1단계 보고에 반영했다.",
+      "thumbnail_check": {
+        "status": "확인(가로 180px 축소)",
+        "artifact": "output/2026-12-07/sana-bazaar-v2/review/thumbnail_small.jpg",
+        "note": "두 줄이 읽히고 얼굴과 겹치지 않음. 썸네일 프레임 후보는 출력 3.0초(컵밥 클로즈업). 지정은 하지 않았다."
+      },
+      "opening_check": "0~3초: 미디엄 샷에서 가방에 손을 넣은 사나, 자막 '저 이제 얘 없으면 못 살 거 같은데요'(0.1~2.1초), 2.4초 컵밥 클로즈업. 원본 장식 자막 '사나의 생존 필수템이 된 주인공은 누구?'는 크롭 밖(프레임 확인). 실제 청취는 하지 않음.",
+      "upload_title": {
+        "candidates": [
+          "이제 없으면 못 산다는 사나 가방 속 컵밥, 시키기 애매할 때 먹는대요",
+          "사나가 가방에서 꺼낸 컵밥·컵라면 라인업",
+          "그냥 불닭은 재미없다는 사나의 컵라면 픽",
+          "배달 시키기 애매할 때 사나가 먹는 것",
+          "트와이스 사나 최애 컵밥 정체 공개",
+          "사나 인사이드백에서 나온 순후추 돼지국밥 컵밥",
+          "면이 쫄깃쫄깃하다는 사나의 김치찌개 컵라면",
+          "사나 가방 속 한 끼, 돼지국밥부터 4가지 치즈 불닭까지",
+          "없으면 못 산다는 사나의 K-컵밥",
+          "사나가 '진짜 맛있어요'만 세 번 한 가방 속 음식"
+        ],
+        "selected": "이제 없으면 못 산다는 사나 가방 속 컵밥, 시키기 애매할 때 먹는대요",
+        "reason": "훅 발언과 실제 사용 상황을 같이 쓰고 검색어(사나·컵밥)를 넣었다. '세 번' 후보는 횟수를 확인하지 않아 탈락, '정체 공개'는 범용적."
+      },
+      "description": "사나가 '이제 얘 없으면 못 살 것 같다'며 가방에서 꺼낸 건 컵밥이었어요. 집에서 뭐 시키기 애매할 때 진짜 너무 좋다는 순후추 돼지국밥 컵밥에, 면이 쫄깃쫄깃하다는 틈새 오모리 김치찌개라면, '그냥 불닭 재미없잖아요'라며 꺼낸 4가지 치즈 불닭볶음면까지 이어져요. 출처: Harper's BAZAAR Korea 「미녀의 가방 속은 역시 뭔가 다르다 #사나 #인사이드백」. 이 영상에는 제휴 링크가 포함되어 있으며, 구매 시 수수료를 받을 수 있습니다. 제품 링크는 채널 프로필에서 확인해 주세요.",
+      "tags": "#사나 #트와이스사나 #트와이스 #사나컵밥 #오뚜기컵밥 #순후추돼지국밥 #오모리김치찌개라면 #4가지치즈불닭 #불닭볶음면 #컵라면추천 #컵밥추천 #야식추천 #인사이드백 #하퍼스바자 #쇼핑쇼츠",
+      "unmet_conditions": [
+        "원본 이용 허락: 표준 라이선스, 하퍼스 바자 코리아 허락 여부 사용자 미확인(2026-12-07 답 없이 제작 지시). 배경음악 권리 미검증",
+        "실제 청취·연속 재생 미실행: 경계는 자동 자막 단어 시각·음량·컷으로만 확인",
+        "CapCut 앱에서 초안 열기·타자기 애니메이션 확인 미실행",
+        "독립 업로드 심사 미실행(요청 시 진행)",
+        "'제품 링크는 채널 프로필에서' 문구는 실제 링크 경로 확정 후 수정 필요",
+        "'얘'가 컵밥을 가리키는지 청취 확인 필요(꺼내는 동작·카드로는 컵밥)",
+        "제휴 상품(용량·개수 구성) 미확인",
+        "6:01 라면을 높이 든 순간(출력 약 16.5초)은 라면이 화면 오른쪽 끝에 걸림"
+      ]
+    }
+  ]
+}

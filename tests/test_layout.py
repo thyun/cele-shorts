@@ -76,8 +76,8 @@ class CapCutLayoutTests(unittest.TestCase):
         self.assertLess(layout.capcut_size(layout.CAPTION_CC, px, layout.CAPTION_SIZE), 14.0)
 
     def test_disclosure_left_of_source(self):
-        self.assertEqual(layout.disclosure(SHORT), "수수료 지급")
-        self.assertEqual(layout.disclosure(SHORT | {"disclosure": ""}), "")
+        self.assertEqual(layout.disclosure(SHORT), "")
+        self.assertEqual(layout.disclosure(SHORT | {"disclosure": "수수료 지급"}), "수수료 지급")
         with self.assertRaises(ValueError):
             layout.disclosure(SHORT | {"disclosure": "두\n줄"})
         with tempfile.TemporaryDirectory() as directory:
