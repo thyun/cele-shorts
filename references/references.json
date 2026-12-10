@@ -1,298 +1,551 @@
 {
-  "updated_on": "2026-12-09",
-  "purpose": "쇼핑 쇼츠 원본 소재 목록. 새 세션에서 다음 소재를 고를 때 이 파일을 먼저 본다.",
+  "updated_on": "2026-12-10",
+  "purpose": "쇼핑 쇼츠 원본 소재 목록. scout(.claude/agents/shorts-scout.md)가 카드를 추가하고 편집자가 상태를 갱신한다. 새 소재를 고를 때 이 파일을 먼저 본다.",
   "how_to_use": [
-    "status가 '미사용'인 원본은 아직 다운로드·장면 확인을 하지 않았다. 제목·설명·조회수만 보고 고른 후보다.",
-    "작업 전에 반드시 `python3 shorts/cli.py history --url 'URL'`로 이력 DB를 다시 조회한다. 이 파일은 2026-12-09 기준이다.",
-    "권리자 이용 허락은 사용자가 직접 확인한다. 표준 라이선스 원본은 허락 전 게시하지 않는다. CC BY도 배경음악 등 별도 권리는 따로 확인한다.",
-    "새 소재를 쓰거나 렌더하면 이 파일의 status와 used 항목도 갱신한다."
+    "상태 흐름: 발견 → 후보 → 1단계 → 사용, 또는 제외. 편집자는 '후보'부터 꺼내 쓴다.",
+    "새 카드 형식은 docs/scouting.md '소재 카드 형식'을 따른다. 2026-12-10 이전 항목은 points·note 등 이전 필드를 그대로 둔다.",
+    "작업 전에 반드시 `python3 shorts/cli.py history --url 'URL'`로 이력 DB를 다시 조회한다.",
+    "원본 이용은 AGENTS.md의 원본 선택 정책을 따른다: 지상파·재사용 금지 명시 원본 제외, 잡지·개인 채널은 허락 미확인(정책상 진행)으로 기록. 배경음악 등 별도 권리는 따로 확인한다.",
+    "같은 URL은 항목 하나로 관리하고 history에 어느 조사에서 다뤘는지 남긴다."
   ],
-  "previous_content": "2026-11-12 레퍼런스 조사 내용은 git 이력(커밋 99f6d8b 등)의 references/references.json에 남아 있다.",
   "status_values": {
-    "사용": "해당 원본으로 쇼츠를 렌더했다.",
-    "준비만": "다운로드·1단계까지 했으나 렌더하지 않았다.",
-    "미사용": "다운로드하지 않았다."
+    "발견": "제목·조회수만 보고 고른 원본. 장면·대사 미확인.",
+    "후보": "장면 시각·첫 대사·권리 확인을 마친 소재 카드. 다운로드 전.",
+    "1단계": "편집자가 다운로드·1단계 보고까지 했으나 렌더하지 않음.",
+    "사용": "해당 원본으로 쇼츠를 렌더함(게시 여부는 used·이력 DB 참고).",
+    "제외": "쓰지 않기로 함(reason·note 참고)."
   },
-  "batch1_whats_in_my_bag": {
-    "found_on": "2026-12-06",
-    "method": "vidIQ로 최근 15개월 한국어 왓츠 인 마이 백·애장품·파우치 영상 검색. 조회수·채널 평균 대비 배수는 조사 당시 값.",
-    "sources": [
-      {
-        "no": 1,
-        "celebrity": "송혜교",
-        "title": "송혜교 MY VOGUE",
-        "url": "https://www.youtube.com/watch?v=fYk0CKfPXhk",
-        "channel": "VOGUE KOREA",
-        "duration": "8:08",
-        "views": "133만 (채널 평균 6.9배)",
-        "points": "핸드크림, 컬러 립밤, 선물 받은 필름 카메라",
-        "license": "표준",
-        "sponsorship": "겔랑 광고",
-        "status": "미사용"
-      },
-      {
-        "no": 2,
-        "celebrity": "서강준·안은진",
-        "title": "서강준·안은진 인사이드 백",
-        "url": "https://www.youtube.com/watch?v=DKFbw7HSy3g",
-        "channel": "하퍼스 바자 코리아",
-        "duration": "8:58",
-        "views": "101만 (10.9배)",
-        "points": "두 사람이 서로 추천해서 선택 비교형 가능",
-        "license": "표준",
-        "status": "미사용",
-        "note": "경쟁 쇼츠 많음(최고 약 2만 회, 괄사·립밤). 두 사람 크롭이 까다로움."
-      },
-      {
-        "no": 3,
-        "celebrity": "신민아",
-        "title": "신민아 ELLE",
-        "url": "https://www.youtube.com/watch?v=BGB9dcW5214",
-        "channel": "ELLE KOREA",
-        "duration": "10:52",
-        "views": "123만 (6.4배)",
-        "points": "쿠션, 립밤, 집게핀, 민트초코는 싫어하는데 민트색 에어팟 케이스",
-        "license": "표준",
-        "sponsorship": "랑콤 협찬",
-        "status": "미사용"
-      },
-      {
-        "no": 4,
-        "celebrity": "김태리",
-        "title": "김태리 첫 가방 공개",
-        "url": "https://www.youtube.com/watch?v=Ey9ZjRDy8r4",
-        "channel": "하퍼스 바자 코리아",
-        "duration": "7:31",
-        "views": "36.9만 (4.5배)",
-        "points": "새로 산 물건, 만화책",
-        "license": "표준",
-        "status": "미사용",
-        "note": "수요는 확인됨(경쟁 쇼츠 프라다 가방 9.7만, 자주 파우치 1.9만). 10일 동안 경쟁 쇼츠 약 14개로 이미 많이 잘림. 문어 괄사는 애니 편과 겹침."
-      },
-      {
-        "no": 5,
-        "celebrity": "카리나",
-        "title": "카리나 캐리어 (장도바리바리)",
-        "url": "https://www.youtube.com/watch?v=h2kyDRDsTYM",
-        "channel": "TEO",
-        "duration": "12:08",
-        "views": "77만",
-        "points": "추천템과 다이어리, 토크쇼 같은 대화",
-        "license": "표준",
-        "status": "미사용"
-      },
-      {
-        "no": 6,
-        "celebrity": "로제",
-        "title": "로제가 가져온 애장템 속에 행크가…?! 로제의 마음을 지켜준 아이템과 셀피 카메라 공개",
-        "url": "https://www.youtube.com/watch?v=KFxC_cdgyrk",
-        "channel": "ELLE KOREA",
-        "duration": "10:55",
-        "views": "69.9만",
-        "points": "셀카 카메라, 목 관리템, 이야기 중심",
-        "license": "표준",
-        "status": "사용",
-        "used": [
-          {"date": "2026-12-08", "job": "rose-elle", "item": "Beats Pill 스피커(s1_speaker)", "output": "output/2026-12-08/rose-elle/"},
-          {"date": "2026-12-09", "job": "rose-elle-hook", "item": "스피커 도입부 수정본", "output": "output/2026-12-09/rose-elle-hook/"},
-          {"date": "2026-12-09", "job": "rose-elle-title", "item": "스피커 타이틀 수정본", "output": "output/2026-12-09/rose-elle-title/"}
-        ],
-        "remaining": "스피커 외 아이템은 미사용. 가방·핸드크림·립(YSL)은 앰배서더 협업 가능성으로 제외. 1단계 기록: work/2026-12-08/rose-elle/stage1.json"
-      },
-      {
-        "no": 7,
-        "celebrity": "사나",
-        "title": "미녀의 가방 속은 역시 뭔가 다르다 (사나 인사이드 백)",
-        "url": "https://www.youtube.com/watch?v=_soNyHcDXHs",
-        "channel": "하퍼스 바자 코리아",
-        "duration": "7:52",
-        "views": "39.2만 (5.0배)",
-        "points": "편집자 말로는 '이건 나만 알고 싶다'는 말을 가장 많이 함",
-        "license": "표준",
-        "status": "사용",
-        "used": [
-          {"date": "2026-12-07", "job": "sana-bazaar-v2", "item": "향수(s1_perfume), 컵밥·음식(s2_food)", "output": "output/2026-12-07/sana-bazaar-v2/"},
-          {"date": "2026-12-09", "job": "sana-food-title", "item": "음식 편 타이틀 수정본", "output": "output/2026-12-09/sana-food-title/"}
-        ]
-      },
-      {
-        "no": 8,
-        "celebrity": "박지현",
-        "title": "박지현 MY 10 FAVORITES",
-        "url": "https://www.youtube.com/watch?v=NDyePWmIYeM",
-        "channel": "마리끌레르 코리아",
-        "duration": "8:58",
-        "views": "6.7만",
-        "points": "붓기·자세·목 관리 실용템. 스태프들도 사고 싶어 했다고 함",
-        "license": "CC BY",
-        "sponsorship": "델보 협업",
-        "status": "사용",
-        "used": [
-          {"date": "2026-12-06", "job": "parkjihyun-band-v2", "item": "고무 루프 밴드(s1_band)", "output": "output/2026-12-06/parkjihyun-band-v2/"}
-        ],
-        "remaining": "귀 지압 패치(피어싱 했냐고 물어본다는 반응, 효능 발언 주의), 고무 귀마개, 미니 멀티툴, 핸드크림(스태프 따라 산 이야기). 귀마개·멀티툴은 12-06 1단계 추천 후보였으나 렌더하지 않음.",
-        "note": "렌더했지만 이력 DB에 기록이 비어 있다(2026-12-09 조회). 원인 미확인."
-      },
-      {
-        "no": 9,
-        "celebrity": "리노 (스트레이 키즈)",
-        "title": "‘찐으로요?’ 스트레이 키즈 리노의 애장품 대공개! MY 10 FAVORITES",
-        "url": "https://www.youtube.com/watch?v=t23gAW3hW0I",
-        "channel": "마리끌레르 코리아",
-        "duration": "5:42",
-        "views": "14.6만 (13.6배)",
-        "points": "붓기차 맛 혹평, 프로틴 소개하다 운태기 고백",
-        "license": "CC BY",
-        "status": "사용",
-        "used": [
-          {"date": "2026-12-08", "job": "leeknow-mc-v2", "item": "늘씬수 차(s1_tea), 랩노쉬 프로틴(s2_protein)", "output": "output/2026-12-08/leeknow-mc-v2/"},
-          {"date": "2026-12-09", "job": "leeknow-tea-title", "item": "차 편 타이틀 수정본", "output": "output/2026-12-09/leeknow-tea-title/"}
-        ],
-        "remaining": "충전기('아이돌의 삶 별거 아니에요')는 1단계 추천 후보였으나 렌더하지 않음. 제품 미식별. 1단계 기록: work/2026-12-08/leeknow-mc/stage1.json"
-      },
-      {
-        "no": 10,
-        "celebrity": "이수지",
-        "title": "이수지 인사이드 백",
-        "url": "https://www.youtube.com/watch?v=NeWtst_vSx0",
-        "channel": "하퍼스 바자 코리아",
-        "duration": "9:02",
-        "views": "46.5만 (5.9배)",
-        "points": "의외의 물건이 나올 때마다 웃긴 반응",
-        "license": "표준",
-        "status": "미사용",
-        "note": "경쟁 쇼츠 약 6개(최고 약 1.5만). 얼룩 제거 펜은 사나 편과 겹침."
-      },
-      {
-        "no": 11,
-        "celebrity": "지효",
-        "title": "지효 BAZAAR",
-        "url": "https://www.youtube.com/watch?v=8B4At3JPuho",
-        "views": "29만",
-        "status": "미사용",
-        "note": "예비 후보"
-      },
-      {
-        "no": 12,
-        "celebrity": "화사",
-        "title": "화사 W",
-        "url": "https://www.youtube.com/watch?v=wG1XyaiT-yU",
-        "points": "간식, 향수",
-        "status": "미사용",
-        "note": "예비 후보"
-      },
-      {
-        "no": 13,
-        "celebrity": "원희",
-        "title": "원희 W",
-        "url": "https://www.youtube.com/watch?v=BMJIaeuEq6w",
-        "views": "44.8만",
-        "points": "파우치템",
-        "status": "미사용",
-        "note": "예비 후보"
-      },
-      {
-        "no": 14,
-        "celebrity": "백예린",
-        "title": "백예린 W",
-        "url": "https://www.youtube.com/watch?v=Sd4yXj0dfKY",
-        "status": "미사용",
-        "note": "예비 후보"
-      },
-      {
-        "no": 15,
-        "celebrity": "강지영",
-        "title": "강지영 직접 산 17가지",
-        "url": "https://www.youtube.com/watch?v=D_VoEP4dLGY",
-        "views": "61.4만",
-        "status": "미사용",
-        "note": "예비 후보"
-      }
-    ]
+  "previous_content": "2026-11-12 레퍼런스 조사는 git 이력(커밋 99f6d8b 등), 2026-12-10 통합 전 batch 구조는 이 파일의 git 이력에 있다.",
+  "batches": {
+    "status_values": {
+      "사용": "해당 원본으로 쇼츠를 렌더했다.",
+      "준비만": "다운로드·1단계까지 했으나 렌더하지 않았다.",
+      "미사용": "다운로드하지 않았다."
+    },
+    "batch1_whats_in_my_bag": {
+      "found_on": "2026-12-06",
+      "method": "vidIQ로 최근 15개월 한국어 왓츠 인 마이 백·애장품·파우치 영상 검색. 조회수·채널 평균 대비 배수는 조사 당시 값."
+    },
+    "batch2_christmas_season": {
+      "found_on": "2026-12-09",
+      "method": "yt-dlp로 YouTube 검색(vidIQ 미사용). 조회수·댓글은 조사 당시 값.",
+      "season_note": "크리스마스 선물 검색은 직전 1~2주에 몰리는 경향(일반적 경향, 데이터 미확인). 12월 20일 전후까지 게시 권장.",
+      "production_tips": [
+        "첫 1초에 선물을 꺼내는 장면이나 반응을 넣는다.",
+        "타이틀 둘째 줄에서 선물 이름을 숨기고 연예인 이름을 넣는다.",
+        "TOP10 목록형은 10개를 나열하지 말고 반응이 가장 강한 선물 하나를 한 편으로 만든다."
+      ]
+    },
+    "batch3_viral_2026_12_10": {
+      "found_on": "2026-12-10",
+      "method": "yt-dlp로 매거진 채널 최근 업로드 목록·메타데이터·한국어 자동 자막 확인, 쿠팡 검색으로 상품 존재 확인(YouTube 쇼핑 태그 가능 여부는 업로드 화면에서 별도 확인). 2026-12-10 원본 선택 정책 적용: 지상파 아님, 설명란 재사용 금지 문구 없음."
+    }
   },
-  "batch2_christmas_season": {
-    "found_on": "2026-12-09",
-    "method": "yt-dlp로 YouTube 검색(vidIQ 미사용). 조회수·댓글은 조사 당시 값.",
-    "season_note": "크리스마스 선물 검색은 직전 1~2주에 몰리는 경향(일반적 경향, 데이터 미확인). 12월 20일 전후까지 게시 권장.",
-    "production_tips": [
-      "첫 1초에 선물을 꺼내는 장면이나 반응을 넣는다.",
-      "타이틀 둘째 줄에서 선물 이름을 숨기고 연예인 이름을 넣는다.",
-      "TOP10 목록형은 10개를 나열하지 말고 반응이 가장 강한 선물 하나를 한 편으로 만든다."
-    ],
-    "recommended": [
-      {
-        "rank": 1,
-        "celebrity": "고소영",
-        "title": "선물 고민 끝! 쇼핑퀸 고소영이 직접 써보고 엄선한 연말 선물 10종 싹다공개 (광고X, 내돈내산)",
-        "url": "https://www.youtube.com/watch?v=mqsvr0jCR-g",
-        "channel": "고소영",
-        "upload_date": "2026-12-08",
-        "duration": "18:43",
-        "views": "16.7만 / 댓글 1,800",
-        "license": "표준",
-        "sponsorship": "제목 '광고X, 내돈내산', 1:55 '이거 광고 아니에요. 내 돈 내 산.'",
-        "status": "사용",
-        "used": [
-          {"date": "2026-12-09", "job": "gosoyoung-gift-v2", "item": "오호라 네일 스티커(s1_nail), 스내피커들 잠옷(s2_pajama), 헬로키티 마스크(s3_mask)", "output": "output/2026-12-09/gosoyoung-gift-v2/"}
-        ],
-        "remaining": "한교동 손난로(3만원대, 사용 장면 없음), 알로 양말(착용 짧음), 크리스마스 빵('맛은 술빵' 반응, 브랜드 미확인), 바지 밑단 클립(시연 명확, 관심 낮음). 제외: 에코백, 탈취제, 립밤. 1단계 기록: work/2026-12-09/gosoyoung-gift/stage1.json",
-        "note": "이력 DB에는 role 'prepared'로만 기록돼 있다(2026-12-09 조회)."
-      },
-      {
-        "rank": 2,
-        "celebrity": "최화정",
-        "title": "1만원인데 센스 넘친다고 주변에서 극찬하는 선물 TOP10",
-        "url": "https://www.youtube.com/watch?v=52kHEE8-Cqo",
-        "channel": "안녕하세요 최화정이에요",
-        "upload_date": "2026-11-26",
-        "duration": "19:36",
-        "views": "108만 / 댓글 179",
-        "license": "표준",
-        "points": "조회수 검증됨. '1만원'이라는 숫자로 구매 부담이 낮고 타이틀 소재로 강함.",
-        "status": "미사용"
-      },
-      {
-        "rank": 3,
-        "celebrity": "ILLIT",
-        "title": "핌릿 special 연말 맞이 선물 교환식 | ILLIT",
-        "url": "https://www.youtube.com/watch?v=qwtxe6D-VqY",
-        "channel": "ILLIT",
-        "upload_date": "2026-01-10",
-        "duration": "6:44",
-        "views": "42만 / 댓글 1,100 / 좋아요 2.4만",
-        "license": "표준",
-        "points": "아이돌끼리 선물을 주고받는 반응 장면, 이야기형 가능",
-        "status": "미사용"
-      }
-    ],
-    "alternatives": [
-      {
-        "celebrity": "올데이 프로젝트",
-        "title": "올데이 프로젝트가 최근에 구매한 아이템은? 연말 맞이 '쓸없선' 교환식부터 소비템 언박싱까지!",
-        "url": "https://www.youtube.com/watch?v=6PxC80LJMDI",
-        "channel": "W KOREA",
-        "upload_date": "2025-12-30",
-        "duration": "15:46",
-        "views": "48만",
-        "status": "미사용",
-        "note": "같은 그룹 멤버 영상(애니 괄사)이 89회로 부진했음."
-      },
-      {
-        "celebrity": "더보이즈",
-        "title": "덥즈네 크리스마스 파티에 초대합니다 | 크리스마스 기념 쓸데없는 선물 전달식",
-        "url": "https://www.youtube.com/watch?v=kMAo5SFTWEI",
-        "channel": "더보이즈 (THE BOYZ)",
-        "upload_date": "2025-12-24",
-        "duration": "24:38",
-        "views": "5.5만",
-        "status": "미사용",
-        "note": "원본 반응이 약함."
-      }
-    ],
-    "excluded": [
-      {"celebrity": "안소희", "title": "찐으로 써보고 추천하는 연말 선물템 20가지", "url": "https://www.youtube.com/watch?v=BRXqST3F19o", "upload_date": "2022-12-16", "reason": "오래돼서 제품 단종 가능성"},
-      {"celebrity": "제니", "title": "제니(JENNIE)가 이번 크리스마스에 선물 주고 싶은 사람은?", "url": "https://www.youtube.com/watch?v=BL7D2Jc70BM", "upload_date": "2021-10-28", "reason": "선물 줄 사람 이야기라 제품 소재가 약함"},
-      {"celebrity": "디바걸스", "title": "일년에 한번 자매끼리 통크게 선물교환식", "url": "https://www.youtube.com/watch?v=Dtldbc-Zfsg", "upload_date": "2020-12-26", "reason": "오래된 영상"}
-    ]
-  }
+  "sources": [
+    {
+      "celebrity": "서강준·안은진",
+      "title": "서강준·안은진 인사이드 백",
+      "url": "https://www.youtube.com/watch?v=DKFbw7HSy3g",
+      "channel": "하퍼스 바자 코리아",
+      "duration": "8:58",
+      "views": "101만 (10.9배) / 101만 (2026-09-08 게시)",
+      "license": "표준",
+      "sponsorship": "설명란 협찬 표기 없음",
+      "status": "후보",
+      "points": "두 사람이 서로 추천해서 선택 비교형 가능 / 아연 10mg '추천하자면 아연 아연'·'지겨워'(5:52~6:15, 8:29~8:34), 커플 괄사(2:52~3:16)",
+      "note": "경쟁 쇼츠 많음(최고 약 2만 회, 괄사·립밤). 두 사람 크롭이 까다로움.",
+      "found_on": "2026-12-06",
+      "batch": "batch1_whats_in_my_bag",
+      "history": [
+        "batch1_whats_in_my_bag",
+        "batch3_viral_2026_12_10"
+      ]
+    },
+    {
+      "celebrity": "카리나",
+      "title": "HI CONFUSED | 카리나의 GOOD STUFF",
+      "url": "https://www.youtube.com/watch?v=2mF41cQ1vIA",
+      "channel": "DAZED KOREA",
+      "duration": "7:40",
+      "views": "10만 (2026-11-11 게시)",
+      "license": "표준",
+      "sponsorship": "설명란 협찬 표기 없음",
+      "status": "후보",
+      "points": "이상 '날개' '꼭 읽으세요. 저만 힘들 수 없으니까'(5:18~5:42). 책 화면 노출 미확인",
+      "found_on": "2026-12-10",
+      "batch": "batch3_viral_2026_12_10",
+      "history": [
+        "batch3_viral_2026_12_10"
+      ]
+    },
+    {
+      "celebrity": "ITZY 유나",
+      "title": "상품권은 그만! ITZY 유나의 연말 선물 리스트",
+      "url": "https://www.youtube.com/watch?v=DOnve3kn4Ng",
+      "channel": "W KOREA",
+      "duration": "10:44",
+      "views": "5만 (2026-12-07 게시)",
+      "license": "표준",
+      "sponsorship": "카카오톡 선물하기 협찬",
+      "status": "후보",
+      "points": "카카오톡 선물하기 협찬, 단독 상품 위주라 제휴 태그 어려움. 예지가 준 핫팩 물주머니(7:04~7:31)만 가능성",
+      "found_on": "2026-12-10",
+      "batch": "batch3_viral_2026_12_10",
+      "history": [
+        "batch3_viral_2026_12_10"
+      ]
+    },
+    {
+      "celebrity": "송혜교",
+      "title": "송혜교 MY VOGUE",
+      "url": "https://www.youtube.com/watch?v=fYk0CKfPXhk",
+      "channel": "VOGUE KOREA",
+      "duration": "8:08",
+      "views": "133만 (채널 평균 6.9배)",
+      "license": "표준",
+      "sponsorship": "겔랑 광고",
+      "status": "발견",
+      "points": "핸드크림, 컬러 립밤, 선물 받은 필름 카메라",
+      "found_on": "2026-12-06",
+      "batch": "batch1_whats_in_my_bag",
+      "history": [
+        "batch1_whats_in_my_bag"
+      ]
+    },
+    {
+      "celebrity": "신민아",
+      "title": "신민아 ELLE",
+      "url": "https://www.youtube.com/watch?v=BGB9dcW5214",
+      "channel": "ELLE KOREA",
+      "duration": "10:52",
+      "views": "123만 (6.4배)",
+      "license": "표준",
+      "sponsorship": "랑콤 협찬",
+      "status": "발견",
+      "points": "쿠션, 립밤, 집게핀, 민트초코는 싫어하는데 민트색 에어팟 케이스",
+      "found_on": "2026-12-06",
+      "batch": "batch1_whats_in_my_bag",
+      "history": [
+        "batch1_whats_in_my_bag"
+      ]
+    },
+    {
+      "celebrity": "카리나",
+      "title": "카리나 캐리어 (장도바리바리)",
+      "url": "https://www.youtube.com/watch?v=h2kyDRDsTYM",
+      "channel": "TEO",
+      "duration": "12:08",
+      "views": "77만",
+      "license": "표준",
+      "status": "발견",
+      "points": "추천템과 다이어리, 토크쇼 같은 대화",
+      "found_on": "2026-12-06",
+      "batch": "batch1_whats_in_my_bag",
+      "history": [
+        "batch1_whats_in_my_bag"
+      ]
+    },
+    {
+      "celebrity": "이수지",
+      "title": "이수지 인사이드 백",
+      "url": "https://www.youtube.com/watch?v=NeWtst_vSx0",
+      "channel": "하퍼스 바자 코리아",
+      "duration": "9:02",
+      "views": "46.5만 (5.9배)",
+      "license": "표준",
+      "status": "발견",
+      "points": "의외의 물건이 나올 때마다 웃긴 반응",
+      "note": "경쟁 쇼츠 약 6개(최고 약 1.5만). 얼룩 제거 펜은 사나 편과 겹침.",
+      "found_on": "2026-12-06",
+      "batch": "batch1_whats_in_my_bag",
+      "history": [
+        "batch1_whats_in_my_bag"
+      ]
+    },
+    {
+      "celebrity": "화사",
+      "title": "화사 W",
+      "url": "https://www.youtube.com/watch?v=wG1XyaiT-yU",
+      "status": "발견",
+      "points": "간식, 향수",
+      "note": "예비 후보",
+      "found_on": "2026-12-06",
+      "batch": "batch1_whats_in_my_bag",
+      "history": [
+        "batch1_whats_in_my_bag"
+      ]
+    },
+    {
+      "celebrity": "원희",
+      "title": "원희 W",
+      "url": "https://www.youtube.com/watch?v=BMJIaeuEq6w",
+      "views": "44.8만",
+      "status": "발견",
+      "points": "파우치템",
+      "note": "예비 후보",
+      "found_on": "2026-12-06",
+      "batch": "batch1_whats_in_my_bag",
+      "history": [
+        "batch1_whats_in_my_bag"
+      ]
+    },
+    {
+      "celebrity": "백예린",
+      "title": "백예린 W",
+      "url": "https://www.youtube.com/watch?v=Sd4yXj0dfKY",
+      "status": "발견",
+      "note": "예비 후보",
+      "found_on": "2026-12-06",
+      "batch": "batch1_whats_in_my_bag",
+      "history": [
+        "batch1_whats_in_my_bag"
+      ]
+    },
+    {
+      "celebrity": "강지영",
+      "title": "강지영 직접 산 17가지",
+      "url": "https://www.youtube.com/watch?v=D_VoEP4dLGY",
+      "views": "61.4만",
+      "status": "발견",
+      "note": "예비 후보",
+      "found_on": "2026-12-06",
+      "batch": "batch1_whats_in_my_bag",
+      "history": [
+        "batch1_whats_in_my_bag"
+      ]
+    },
+    {
+      "celebrity": "최화정",
+      "title": "1만원인데 센스 넘친다고 주변에서 극찬하는 선물 TOP10",
+      "url": "https://www.youtube.com/watch?v=52kHEE8-Cqo",
+      "channel": "안녕하세요 최화정이에요",
+      "upload_date": "2026-11-26",
+      "duration": "19:36",
+      "views": "108만 / 댓글 179",
+      "license": "표준",
+      "status": "발견",
+      "points": "조회수 검증됨. '1만원'이라는 숫자로 구매 부담이 낮고 타이틀 소재로 강함.",
+      "found_on": "2026-12-09",
+      "batch": "batch2_christmas_season",
+      "history": [
+        "batch2_christmas_season 추천 2순위"
+      ]
+    },
+    {
+      "celebrity": "ILLIT",
+      "title": "핌릿 special 연말 맞이 선물 교환식 | ILLIT",
+      "url": "https://www.youtube.com/watch?v=qwtxe6D-VqY",
+      "channel": "ILLIT",
+      "upload_date": "2026-01-10",
+      "duration": "6:44",
+      "views": "42만 / 댓글 1,100 / 좋아요 2.4만",
+      "license": "표준",
+      "status": "발견",
+      "points": "아이돌끼리 선물을 주고받는 반응 장면, 이야기형 가능",
+      "found_on": "2026-12-09",
+      "batch": "batch2_christmas_season",
+      "history": [
+        "batch2_christmas_season 추천 3순위"
+      ]
+    },
+    {
+      "celebrity": "올데이 프로젝트",
+      "title": "올데이 프로젝트가 최근에 구매한 아이템은? 연말 맞이 '쓸없선' 교환식부터 소비템 언박싱까지!",
+      "url": "https://www.youtube.com/watch?v=6PxC80LJMDI",
+      "channel": "W KOREA",
+      "upload_date": "2025-12-30",
+      "duration": "15:46",
+      "views": "48만",
+      "status": "발견",
+      "note": "같은 그룹 멤버 영상(애니 괄사)이 89회로 부진했음.",
+      "found_on": "2026-12-09",
+      "batch": "batch2_christmas_season",
+      "history": [
+        "batch2_christmas_season"
+      ]
+    },
+    {
+      "celebrity": "더보이즈",
+      "title": "덥즈네 크리스마스 파티에 초대합니다 | 크리스마스 기념 쓸데없는 선물 전달식",
+      "url": "https://www.youtube.com/watch?v=kMAo5SFTWEI",
+      "channel": "더보이즈 (THE BOYZ)",
+      "upload_date": "2025-12-24",
+      "duration": "24:38",
+      "views": "5.5만",
+      "status": "발견",
+      "note": "원본 반응이 약함.",
+      "found_on": "2026-12-09",
+      "batch": "batch2_christmas_season",
+      "history": [
+        "batch2_christmas_season"
+      ]
+    },
+    {
+      "celebrity": "김태리",
+      "title": "김태리 첫 가방 공개",
+      "url": "https://www.youtube.com/watch?v=Ey9ZjRDy8r4",
+      "channel": "하퍼스 바자 코리아",
+      "duration": "7:31",
+      "views": "36.9만 (4.5배) / 39만 (2026-11-27 게시)",
+      "license": "표준",
+      "sponsorship": "설명란 협찬 표기 없음",
+      "status": "사용",
+      "used": "output/2026-12-10/kimtaeri-bazaar-v2 s1_octopus_990 렌더(2026-12-10, 미게시)",
+      "points": "새로 산 물건, 만화책 / 990원 문어괄사(원본 그래픽 확인, 자동 자막의 안경닦이는 오인식) '여러분 추천 추천'(3:57~4:35), 알리 블루투스 페이지 넘김 리모컨 '아주 요물'(5:08~5:41), 박경혜 따라 산 DJI 오즈모 포켓(2:03~2:42)",
+      "note": "수요는 확인됨(경쟁 쇼츠 프라다 가방 9.7만, 자주 파우치 1.9만). 10일 동안 경쟁 쇼츠 약 14개로 이미 많이 잘림. 문어 괄사는 애니 편과 겹침.",
+      "found_on": "2026-12-06",
+      "batch": "batch1_whats_in_my_bag",
+      "history": [
+        "batch1_whats_in_my_bag",
+        "batch3_viral_2026_12_10"
+      ]
+    },
+    {
+      "celebrity": "로제",
+      "title": "로제가 가져온 애장템 속에 행크가…?! 로제의 마음을 지켜준 아이템과 셀피 카메라 공개",
+      "url": "https://www.youtube.com/watch?v=KFxC_cdgyrk",
+      "channel": "ELLE KOREA",
+      "duration": "10:55",
+      "views": "69.9만",
+      "license": "표준",
+      "status": "사용",
+      "used": [
+        {
+          "date": "2026-12-08",
+          "job": "rose-elle",
+          "item": "Beats Pill 스피커(s1_speaker)",
+          "output": "output/2026-12-08/rose-elle/"
+        },
+        {
+          "date": "2026-12-09",
+          "job": "rose-elle-hook",
+          "item": "스피커 도입부 수정본",
+          "output": "output/2026-12-09/rose-elle-hook/"
+        },
+        {
+          "date": "2026-12-09",
+          "job": "rose-elle-title",
+          "item": "스피커 타이틀 수정본",
+          "output": "output/2026-12-09/rose-elle-title/"
+        }
+      ],
+      "remaining": "스피커 외 아이템은 미사용. 가방·핸드크림·립(YSL)은 앰배서더 협업 가능성으로 제외. 1단계 기록: work/2026-12-08/rose-elle/stage1.json",
+      "points": "셀카 카메라, 목 관리템, 이야기 중심",
+      "found_on": "2026-12-06",
+      "batch": "batch1_whats_in_my_bag",
+      "history": [
+        "batch1_whats_in_my_bag"
+      ]
+    },
+    {
+      "celebrity": "사나",
+      "title": "미녀의 가방 속은 역시 뭔가 다르다 (사나 인사이드 백)",
+      "url": "https://www.youtube.com/watch?v=_soNyHcDXHs",
+      "channel": "하퍼스 바자 코리아",
+      "duration": "7:52",
+      "views": "39.2만 (5.0배)",
+      "license": "표준",
+      "status": "사용",
+      "used": [
+        {
+          "date": "2026-12-07",
+          "job": "sana-bazaar-v2",
+          "item": "향수(s1_perfume), 컵밥·음식(s2_food)",
+          "output": "output/2026-12-07/sana-bazaar-v2/"
+        },
+        {
+          "date": "2026-12-09",
+          "job": "sana-food-title",
+          "item": "음식 편 타이틀 수정본",
+          "output": "output/2026-12-09/sana-food-title/"
+        }
+      ],
+      "points": "편집자 말로는 '이건 나만 알고 싶다'는 말을 가장 많이 함",
+      "found_on": "2026-12-06",
+      "batch": "batch1_whats_in_my_bag",
+      "history": [
+        "batch1_whats_in_my_bag"
+      ]
+    },
+    {
+      "celebrity": "박지현",
+      "title": "박지현 MY 10 FAVORITES",
+      "url": "https://www.youtube.com/watch?v=NDyePWmIYeM",
+      "channel": "마리끌레르 코리아",
+      "duration": "8:58",
+      "views": "6.7만",
+      "license": "CC BY",
+      "sponsorship": "델보 협업",
+      "status": "사용",
+      "used": [
+        {
+          "date": "2026-12-06",
+          "job": "parkjihyun-band-v2",
+          "item": "고무 루프 밴드(s1_band)",
+          "output": "output/2026-12-06/parkjihyun-band-v2/"
+        }
+      ],
+      "remaining": "귀 지압 패치(피어싱 했냐고 물어본다는 반응, 효능 발언 주의), 고무 귀마개, 미니 멀티툴, 핸드크림(스태프 따라 산 이야기). 귀마개·멀티툴은 12-06 1단계 추천 후보였으나 렌더하지 않음.",
+      "points": "붓기·자세·목 관리 실용템. 스태프들도 사고 싶어 했다고 함",
+      "note": "렌더했지만 이력 DB에 기록이 비어 있다(2026-12-09 조회). 원인 미확인.",
+      "found_on": "2026-12-06",
+      "batch": "batch1_whats_in_my_bag",
+      "history": [
+        "batch1_whats_in_my_bag"
+      ]
+    },
+    {
+      "celebrity": "리노 (스트레이 키즈)",
+      "title": "‘찐으로요?’ 스트레이 키즈 리노의 애장품 대공개! MY 10 FAVORITES",
+      "url": "https://www.youtube.com/watch?v=t23gAW3hW0I",
+      "channel": "마리끌레르 코리아",
+      "duration": "5:42",
+      "views": "14.6만 (13.6배)",
+      "license": "CC BY",
+      "status": "사용",
+      "used": [
+        {
+          "date": "2026-12-08",
+          "job": "leeknow-mc-v2",
+          "item": "늘씬수 차(s1_tea), 랩노쉬 프로틴(s2_protein)",
+          "output": "output/2026-12-08/leeknow-mc-v2/"
+        },
+        {
+          "date": "2026-12-09",
+          "job": "leeknow-tea-title",
+          "item": "차 편 타이틀 수정본",
+          "output": "output/2026-12-09/leeknow-tea-title/"
+        }
+      ],
+      "remaining": "충전기('아이돌의 삶 별거 아니에요')는 1단계 추천 후보였으나 렌더하지 않음. 제품 미식별. 1단계 기록: work/2026-12-08/leeknow-mc/stage1.json",
+      "points": "붓기차 맛 혹평, 프로틴 소개하다 운태기 고백",
+      "found_on": "2026-12-06",
+      "batch": "batch1_whats_in_my_bag",
+      "history": [
+        "batch1_whats_in_my_bag"
+      ]
+    },
+    {
+      "celebrity": "지효",
+      "title": "지효 BAZAAR",
+      "url": "https://www.youtube.com/watch?v=8B4At3JPuho",
+      "channel": "Harper's BAZAAR Korea",
+      "duration": "7:39",
+      "views": "29만 / 29만 (2026-10-08 게시)",
+      "license": "표준",
+      "sponsorship": "설명란 협찬 표기 없음",
+      "status": "사용",
+      "used": "output/2026-12-10/jihyo-cream-v3 s1_cream 렌더(2026-12-10, 미게시, v1·v2 보존)",
+      "points": "레이어랩 S-판테놀 크림 '너 지분 있냐는 소리 들음·투자하고 싶어요'(3:29~4:06), 정연이 독일에서 산 인공눈물(의약품, 제휴 불가)",
+      "note": "예비 후보",
+      "found_on": "2026-12-06",
+      "batch": "batch1_whats_in_my_bag",
+      "history": [
+        "batch1_whats_in_my_bag",
+        "batch3_viral_2026_12_10"
+      ]
+    },
+    {
+      "celebrity": "고소영",
+      "title": "선물 고민 끝! 쇼핑퀸 고소영이 직접 써보고 엄선한 연말 선물 10종 싹다공개 (광고X, 내돈내산)",
+      "url": "https://www.youtube.com/watch?v=mqsvr0jCR-g",
+      "channel": "고소영",
+      "upload_date": "2026-12-08",
+      "duration": "18:43",
+      "views": "16.7만 / 댓글 1,800",
+      "license": "표준",
+      "sponsorship": "제목 '광고X, 내돈내산', 1:55 '이거 광고 아니에요. 내 돈 내 산.'",
+      "status": "사용",
+      "used": [
+        {
+          "date": "2026-12-09",
+          "job": "gosoyoung-gift-v2",
+          "item": "오호라 네일 스티커(s1_nail), 스내피커들 잠옷(s2_pajama), 헬로키티 마스크(s3_mask)",
+          "output": "output/2026-12-09/gosoyoung-gift-v2/"
+        }
+      ],
+      "remaining": "한교동 손난로(3만원대, 사용 장면 없음), 알로 양말(착용 짧음), 크리스마스 빵('맛은 술빵' 반응, 브랜드 미확인), 바지 밑단 클립(시연 명확, 관심 낮음). 제외: 에코백, 탈취제, 립밤. 1단계 기록: work/2026-12-09/gosoyoung-gift/stage1.json",
+      "note": "이력 DB에는 role 'prepared'로만 기록돼 있다(2026-12-09 조회).",
+      "found_on": "2026-12-09",
+      "batch": "batch2_christmas_season",
+      "history": [
+        "batch2_christmas_season 추천 1순위"
+      ]
+    },
+    {
+      "celebrity": "아사히(트레저)",
+      "title": "아사히의 잠들기 전 뷰티 루틴이 궁금하다면? #나이트루틴",
+      "url": "https://www.youtube.com/watch?v=50O7wyeAZ3M",
+      "channel": "Harper's BAZAAR Korea",
+      "duration": "7:27",
+      "views": "21만 (2026-11-25 게시)",
+      "license": "표준",
+      "sponsorship": "설명란 협찬 표기 없음",
+      "status": "사용",
+      "used": "output/2026-12-10/asahi-saltpaste s1_saltpaste 렌더(2026-12-10, 미게시)",
+      "points": "벨레다 소금치약 '바닷물이 잘못 입에 들어간 느낌'(3:41~4:09), 바세린 민트 립밤 3개씩(2:06~2:36)",
+      "found_on": "2026-12-10",
+      "batch": "batch3_viral_2026_12_10",
+      "history": [
+        "batch3_viral_2026_12_10"
+      ]
+    },
+    {
+      "celebrity": "김희애",
+      "title": "배우 김희애가 늘 챙겨 다니는 아이템은? 인마이백",
+      "url": "https://www.youtube.com/watch?v=MykElE4ot9M",
+      "channel": "W KOREA",
+      "duration": "7:13",
+      "views": "29만 (2026-11-24 게시)",
+      "license": "표준",
+      "sponsorship": "설명란 협찬 표기 없음",
+      "status": "사용",
+      "used": "output/2026-12-10/kimheeae-pencil s1_pencil 렌더(2026-12-10, 미게시)",
+      "points": "다이소 천 원 필통(3:59~4:19), 반지·귀걸이 '정이 없어 사람들이'(4:21~4:50), 올리브유 레몬 샷(5:05~5:25)",
+      "found_on": "2026-12-10",
+      "batch": "batch3_viral_2026_12_10",
+      "history": [
+        "batch3_viral_2026_12_10"
+      ]
+    },
+    {
+      "celebrity": "안소희",
+      "title": "찐으로 써보고 추천하는 연말 선물템 20가지",
+      "url": "https://www.youtube.com/watch?v=BRXqST3F19o",
+      "upload_date": "2022-12-16",
+      "status": "제외",
+      "reason": "오래돼서 제품 단종 가능성",
+      "found_on": "2026-12-09",
+      "batch": "batch2_christmas_season",
+      "history": [
+        "batch2_christmas_season"
+      ]
+    },
+    {
+      "celebrity": "제니",
+      "title": "제니(JENNIE)가 이번 크리스마스에 선물 주고 싶은 사람은?",
+      "url": "https://www.youtube.com/watch?v=BL7D2Jc70BM",
+      "upload_date": "2021-10-28",
+      "status": "제외",
+      "reason": "선물 줄 사람 이야기라 제품 소재가 약함",
+      "found_on": "2026-12-09",
+      "batch": "batch2_christmas_season",
+      "history": [
+        "batch2_christmas_season"
+      ]
+    },
+    {
+      "celebrity": "디바걸스",
+      "title": "일년에 한번 자매끼리 통크게 선물교환식",
+      "url": "https://www.youtube.com/watch?v=Dtldbc-Zfsg",
+      "upload_date": "2020-12-26",
+      "status": "제외",
+      "reason": "오래된 영상",
+      "found_on": "2026-12-09",
+      "batch": "batch2_christmas_season",
+      "history": [
+        "batch2_christmas_season"
+      ]
+    }
+  ]
 }
