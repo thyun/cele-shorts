@@ -137,7 +137,7 @@
 
 ```json
 {
-  "reference": "PLAYBOOK.md",
+  "reference": "docs/playbook.md",
   "recorded_on": "YYYY-MM-DD",
   "source_url": "원본 URL",
   "shorts": [
