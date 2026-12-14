@@ -8,7 +8,7 @@ from types import SimpleNamespace
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "shorts"))
-from capcut_mac import create_mac98_draft
+from capcut_mac import app_project_name, create_mac98_draft
 
 
 class MacCapCutTests(unittest.TestCase):
@@ -115,6 +115,26 @@ class MacCapCutTests(unittest.TestCase):
         self.assertEqual(app_info["name"], "2026-11-19-job-s1-mac98")
         self.assertEqual(app_meta["draft_fold_path"], str(app_folder))
         self.assertTrue((app_folder / "draft_cover.jpg").is_file())
+
+    def test_app_project_is_named_after_upload_title(self):
+        title = "설거지해도 안 떨어졌다는 고소영 크리스마스 네일, 사실 스티커였음"
+        with patch("capcut_mac.subprocess.run", side_effect=self.fake_subprocess):
+            create_mac98_draft(self.draft, self.preview, "s1", self.output_root,
+                               projects_dir=self.projects, upload_title=title)
+            create_mac98_draft(self.draft, self.preview, "s1", self.output_root,
+                               projects_dir=self.projects, upload_title=title)
+
+        registry = json.loads((self.projects / "root_meta_info.json").read_text())
+        names = [entry["draft_name"] for entry in registry["all_draft_store"][-2:]]
+        self.assertEqual(names, [f"2026-11-19-{title}", f"2026-11-19-{title} (2)"])
+        app_info = json.loads((self.projects / names[0] / "draft_info.json").read_text())
+        self.assertEqual(app_info["name"], names[0])
+
+    def test_project_name_cleans_unsafe_characters(self):
+        self.assertEqual(app_project_name("2026-12-14", "job", "s1", " 1/2 가격:\n대박 "),
+                         "2026-12-14-1／2 가격： 대박")
+        self.assertEqual(app_project_name("2026-12-14", "job", "s1", None),
+                         "2026-12-14-job-s1-mac98")
 
     def test_accepts_capcut_99_template_layout(self):
         # 9.9.0 keeps template.tmp and attachment_editing.json only in the timeline folder.

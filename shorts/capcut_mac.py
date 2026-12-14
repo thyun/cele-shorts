@@ -14,6 +14,28 @@ from pathlib import Path
 SUPPORTED_VERSIONS = {"9.8.0": "193.0.0", "9.9.0": "195.0.0"}
 
 
+def app_project_name(date, job, short_id, upload_title=None):
+    """CapCut project name: "<date>-<upload title>" (2026-12-14 request).
+
+    Without an upload title the old "<date>-<job>-<id>-mac98" name is kept.
+    Characters a folder name cannot hold are replaced, whitespace collapsed."""
+    if not upload_title or not upload_title.strip():
+        return f"{date}-{job}-{short_id}-mac98"
+    title = unicodedata.normalize("NFC", upload_title)
+    title = "".join(" " if unicodedata.category(c).startswith("C") else c for c in title)
+    title = title.replace("/", "／").replace(":", "：")
+    title = " ".join(title.split()).strip(" .")
+    return f"{date}-{title}"
+
+
+def _unique_folder(root, name):
+    """root/name, or root/"name (2)"… when an earlier render used the same name."""
+    folder, number = root / name, 2
+    while folder.exists():
+        folder, number = root / f"{name} ({number})", number + 1
+    return folder
+
+
 def projects_root():
     return Path(os.environ.get(
         "SHORTS_CAPCUT_PROJECTS_DIR",
@@ -295,7 +317,7 @@ def _write_registry(root, registry):
 
 
 def create_mac98_draft(draft_folder, rendered_video, short_id, output_root,
-                       projects_dir=None):
+                       projects_dir=None, upload_title=None):
     output_folder = Path(draft_folder)
     rendered_video = Path(rendered_video)
     root = Path(projects_dir) if projects_dir else projects_root()
@@ -355,10 +377,8 @@ def create_mac98_draft(draft_folder, rendered_video, short_id, output_root,
 
     output_root = Path(output_root)
     date, job = output_root.parent.parent.name, output_root.parent.name
-    app_name = f"{date}-{job}-{short_id}-mac98"
-    app_folder = root / app_name
-    if app_folder.exists():
-        raise FileExistsError(f"CapCut project already exists: {app_folder}")
+    app_folder = _unique_folder(root, app_project_name(date, job, short_id, upload_title))
+    app_name = app_folder.name
     shutil.copytree(output_folder, app_folder)
 
     installed = _read_json(app_folder / "draft_info.json")

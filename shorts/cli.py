@@ -121,6 +121,10 @@ def main():
             raise ValueError(f"중복 쇼츠 ID: {name}")
         seen.add(name)
         title_parts(short)
+        upload_title = short.get("upload_title")
+        if upload_title is not None and (not isinstance(upload_title, str)
+                                         or not upload_title.strip() or "\n" in upload_title):
+            raise ValueError(f"{name}: upload_title은 줄바꿈 없는 한 줄 문자열이어야 합니다")
         highlight_color(short)
         if not short["segments"]:
             raise ValueError(f"{name}: 영상 구간이 없습니다")

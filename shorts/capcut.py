@@ -265,5 +265,6 @@ for s in SHORTS:
             os.path.join(os.environ["SHORTS_OUTPUT"], f"{s['id']}.mp4"),
             s["id"],
             ROOT,
+            upload_title=s.get("upload_title"),
         )
     print("saved", s["id"], f"{total:.1f}s")
