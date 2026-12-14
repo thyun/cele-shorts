@@ -5,7 +5,7 @@ from layout import W, H, font, CAPTION_SIZE, CAPTION_STROKE, CAPTION_Y
 import captions as caption_fx
 from title_style import highlight_color, title_parts
 from narration import narration_clips, narration_cues
-from crop import segment_crop, source_dimensions
+from crop import frame_height, segment_crop, source_dimensions
 with open(os.environ["SHORTS_PLAN"], encoding="utf-8") as plan_file:
     plan = json.load(plan_file)
 SHORTS, SRC = plan["shorts"], os.environ["SHORTS_SOURCE"]
@@ -209,6 +209,10 @@ def build(s):
         raise ValueError(t)
 
     inputs, fc = [], []
+    fill = frame_height(s)
+    # Legacy layout: width-fitted footage 40px above centre. frame_height: centred.
+    fg_scale = "1080:-2" if fill is None else f"1080:{fill}"
+    fg_y = "(H-h)/2-40" if fill is None else "(H-h)/2"
     for i, (a, b, cx) in enumerate(segs):
         crop_width, crop_height, crop_top = segment_crop(s, i, SOURCE_SIZE)
         inputs += ["-ss", f"{a}", "-t", f"{b-a}", "-i", SRC]
@@ -216,8 +220,8 @@ def build(s):
         fc.append(
             f"[{i}:v]trim=duration={b-a:.6f},split[bg{i}][fg{i}];"
             f"[bg{i}]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,gblur=sigma=40,eq=brightness=-0.15[b{i}];"
-            f"[fg{i}]crop=iw*{crop_width}:ih*{crop_height}:iw*{x:.6f}:ih*{crop_top},scale=1080:-2[f{i}];"
-            f"[b{i}][f{i}]overlay=0:(H-h)/2-40,setsar=1,setpts=(PTS-STARTPTS)/{SPEED},fps=30,format=yuv420p[v{i}];"
+            f"[fg{i}]crop=iw*{crop_width}:ih*{crop_height}:iw*{x:.6f}:ih*{crop_top},scale={fg_scale}[f{i}];"
+            f"[b{i}][f{i}]overlay=0:{fg_y},setsar=1,setpts=(PTS-STARTPTS)/{SPEED},fps=30,format=yuv420p[v{i}];"
             f"[{i}:a]atrim=duration={b-a:.6f},asetpts=PTS-STARTPTS,afade=t=in:d=0.04,afade=t=out:st={b-a-0.04:.3f}:d=0.04,atempo={SPEED}[a{i}]"
         )
     n = len(segs)

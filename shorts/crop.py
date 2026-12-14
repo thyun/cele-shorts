@@ -16,6 +16,24 @@ def source_dimensions(path):
     return streams[0]["width"], streams[0]["height"]
 
 
+OUTPUT_WIDTH = 1080
+OUTPUT_HEIGHT = 1920
+
+
+def frame_height(short):
+    """Output pixel height of the footage, or None for the legacy width-first layout.
+
+    With ``frame_height`` (2026-12-15) the crop width follows from the crop height
+    so the footage fills OUTPUT_WIDTH x frame_height; 1920 fills the whole screen.
+    """
+    value = short.get("frame_height")
+    if value is None:
+        return None
+    if not isinstance(value, int) or isinstance(value, bool) or not 960 <= value <= OUTPUT_HEIGHT:
+        raise ValueError(f"{short['id']}: frame_height는 960~1920 사이 정수여야 합니다")
+    return value
+
+
 def segment_crop(short, index, source_size=None):
     crops = short.get("segment_crops")
     override = crops[index] if crops is not None else {}
@@ -25,14 +43,18 @@ def segment_crop(short, index, source_size=None):
     square_height = min(1.0, aspect)
     square_top = (1 - square_height) / 2
     has_crop_override = "crop_width" in short or "crop_height" in short
-    return (
-        override.get("width", short.get("crop_width", square_width)),
-        override.get("height", short.get("crop_height", square_height)),
-        override.get("top", 0.0 if has_crop_override else square_top),
-    )
+    height = override.get("height", short.get("crop_height", square_height))
+    top = override.get("top", 0.0 if has_crop_override else square_top)
+    fill = frame_height(short)
+    if fill is not None and "width" not in override and isinstance(height, (int, float)):
+        # Same aspect as the output frame, so nothing is letterboxed.
+        width = min(1.0, height / aspect * OUTPUT_WIDTH / fill)
+        return width, height, top
+    return override.get("width", short.get("crop_width", square_width)), height, top
 
 
 def validate_crops(short):
+    frame_height(short)
     for key, default in (("crop_width", 0.4), ("crop_height", 0.75)):
         value = short.get(key, default)
         if not isinstance(value, (int, float)) or not 0 < value <= 1:

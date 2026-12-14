@@ -63,6 +63,20 @@ class VisualOptionsTests(unittest.TestCase):
             with self.subTest(crops=crops), self.assertRaises(ValueError):
                 validate_visual_options(short | {"segment_crops": crops})
 
+    def test_frame_height_derives_width_from_height(self):
+        short = {"id": "test", "segments": [[10, 15, 0.5], [20, 25, 0.5]], "frame_height": 1920,
+                 "segment_crops": [{"height": 0.7, "top": 0.0}, {"width": 0.5, "height": 0.7}]}
+        validate_visual_options(short)
+        width, height, top = segment_crop(short, 0, (1920, 1080))
+        self.assertAlmostEqual(width / height * 1920 / 1080, 1080 / 1920)
+        self.assertEqual((height, top), (0.7, 0.0))
+        self.assertEqual(segment_crop(short, 1, (1920, 1080))[0], 0.5)
+        half = short | {"frame_height": 1440}
+        self.assertAlmostEqual(segment_crop(half, 0, (1920, 1080))[0], 0.7 * 1080 / 1920 * 1080 / 1440)
+        for bad in (959, 1921, 1500.0, "full", True):
+            with self.subTest(frame_height=bad), self.assertRaises(ValueError):
+                validate_visual_options(short | {"frame_height": bad})
+
     def test_note_must_fit_one_selected_segment(self):
         for note in ([12, 21, "구간을 넘는 해설"], [10, 10, "빈 구간"],
                      [9, 12, "범위 밖"], [10, 12, " "], [10, 12, "두\n줄"]):
