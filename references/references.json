@@ -76,7 +76,21 @@
           "job": "seokangjun-fullframe-v3",
           "item": "아연(s1_zinc), 고체 비누 세면 파우치(s3_soap) 새 형식(꽉 찬 화면·15~18초)",
           "output": "output/2026-12-15/seokangjun-fullframe-v3",
-          "note": "12-14 seokangjun-bazaar-v2의 재편집. fullframe·fullframe-v2는 중간본. 미게시"
+          "note": "12-14 seokangjun-bazaar-v2의 재편집. fullframe·fullframe-v2는 중간본. 미게시 / s1은 seokangjun-zinc-title(타이틀 변경본)을 게시본으로 사용"
+        },
+        {
+          "date": "2026-12-15",
+          "job": "seokangjun-zinc-hook",
+          "item": "아연(s1_zinc) 도입 변경본: '10년 전과 똑같아요'로 시작",
+          "output": "output/2026-12-15/seokangjun-zinc-hook",
+          "note": "fullframe-v3 s1의 대안. 사용자 판단으로 미사용(2026-12-15, 대답을 질문 앞에 둔 흐름이 어색함). 게시는 fullframe-v3 사용"
+        },
+        {
+          "date": "2026-12-15",
+          "job": "seokangjun-zinc-title",
+          "item": "아연(s1_zinc) 상단 타이틀 변경본: '서강준 한 말에 / 안은진 반응이 '지겨워'?'",
+          "output": "output/2026-12-15/seokangjun-zinc-title",
+          "note": "영상은 fullframe-v3 s1과 같음. 아연 편 게시본. 미게시"
         }
       ],
       "remaining": "커플 괄사(2:54~3:15, 1단계 추천 2번·미렌더), 보조배터리 추천 '할아버지'(8:15~8:28), 한교동 '규동'(7:08~7:25)"
