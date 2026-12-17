@@ -20,15 +20,37 @@ OUTPUT_WIDTH = 1080
 OUTPUT_HEIGHT = 1920
 
 
-def frame_height(short):
-    """Output pixel height of the footage, or None for the legacy width-first layout.
+LAYOUTS = ("full", "center")
 
-    With ``frame_height`` (2026-12-15) the crop width follows from the crop height
-    so the footage fills OUTPUT_WIDTH x frame_height; 1920 fills the whole screen.
-    """
-    value = short.get("frame_height")
+
+def layout_mode(short):
+    """"full" (footage fills the screen) or "center" (1:1 footage centred on a blurred
+    background, title and source in the margins). Chosen per short (2026-12-17).
+
+    Plans written before the ``layout`` key count as "full" when they set
+    ``frame_height``; a plan with neither key is rejected so the choice is explicit."""
+    value = short.get("layout")
     if value is None:
+        if "frame_height" in short:
+            return "full"
+        raise ValueError(f"{short['id']}: layout을 full 또는 center로 지정해야 합니다")
+    if value not in LAYOUTS:
+        raise ValueError(f"{short['id']}: layout은 full 또는 center여야 합니다")
+    if value == "center" and "frame_height" in short:
+        raise ValueError(f"{short['id']}: layout이 center이면 frame_height를 쓰지 않습니다")
+    return value
+
+
+def frame_height(short):
+    """Output pixel height of the footage, or None for the centre (width-first) layout.
+
+    In the full layout the crop width follows from the crop height so the footage
+    fills OUTPUT_WIDTH x frame_height; frame_height defaults to 1920 (whole screen)
+    and may be lowered to 960~1919 when enlarging the source loses too much detail.
+    """
+    if layout_mode(short) == "center":
         return None
+    value = short.get("frame_height", OUTPUT_HEIGHT)
     if not isinstance(value, int) or isinstance(value, bool) or not 960 <= value <= OUTPUT_HEIGHT:
         raise ValueError(f"{short['id']}: frame_height는 960~1920 사이 정수여야 합니다")
     return value

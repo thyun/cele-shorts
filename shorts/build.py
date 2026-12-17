@@ -210,7 +210,7 @@ def build(s):
 
     inputs, fc = [], []
     fill = frame_height(s)
-    # Legacy layout: width-fitted footage 40px above centre. frame_height: centred.
+    # layout "center": width-fitted footage 40px above centre. "full": frame_height tall, centred.
     fg_scale = "1080:-2" if fill is None else f"1080:{fill}"
     fg_y = "(H-h)/2-40" if fill is None else "(H-h)/2"
     for i, (a, b, cx) in enumerate(segs):

@@ -28,7 +28,7 @@ class RenderBoundaryTests(unittest.TestCase):
                 "-c:v", "libx264", "-c:a", "aac", "-shortest", str(source),
             ], check=True)
             short = {
-                "id": "boundary", "title": "First line\nSecond line",
+                "id": "boundary", "layout": "center", "title": "First line\nSecond line",
                 "title_highlights": ["First"], "source": "Channel",
                 "segments": [[0, 0.49, 0.5], [1.05, 1.4, 0.5]],
                 "captions": [],

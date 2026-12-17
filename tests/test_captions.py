@@ -14,6 +14,7 @@ from cli import validate_visual_options
 
 SHORT = {
     "id": "test",
+    "layout": "center",
     "segments": [[10, 15, 0.5]],
     "captions": [[10, 12, "립밤 중 세계 최고"], [12.01, 14, "이게 진짜"]],
     "highlight_color": [0.0, 1.0, 0.0],
