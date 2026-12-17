@@ -137,126 +137,533 @@
       "url": "https://www.youtube.com/watch?v=fYk0CKfPXhk",
       "channel": "VOGUE KOREA",
       "duration": "8:08",
-      "views": "133만 (채널 평균 6.9배)",
-      "license": "표준",
-      "sponsorship": "겔랑 광고",
-      "status": "발견",
+      "views": "134.9만 / 댓글 1,700(2026-12-15 확인)",
+      "license": "표준(yt-dlp license 필드 비어 있음, CC BY 표기 없음)",
+      "sponsorship": "설명란 '본 영상은 겔랑(Guerlain) 광고를 포함' 표기. 송혜교가 겔랑 모델이라 핸드크림(4:38~5:25)은 광고 제품",
+      "status": "후보",
       "points": "핸드크림, 컬러 립밤, 선물 받은 필름 카메라",
       "found_on": "2026-12-06",
-      "batch": "batch1_whats_in_my_bag",
+      "batch": "scout_2026_12_15_discovery_review",
       "history": [
-        "batch1_whats_in_my_bag"
+        "batch1_whats_in_my_bag",
+        "scout_2026_12_15_discovery_review 후보"
       ],
-      "upload_date": "2025-09-26"
+      "upload_date": "2025-09-26",
+      "channel_type": "잡지",
+      "reuse_ban_check": "설명란에 재사용·재업로드 금지 문구 없음(2026-12-15 확인). 화면 문구는 미확인",
+      "history_check": "history 조회 결과 사용·생성 이력 없음(2026-12-15)",
+      "found_by": "shorts-scout",
+      "scenes": [
+        {
+          "time": "0:32~0:52",
+          "item": "가방에 단 크라이베이비 키링",
+          "first_line": "저도 너무 갖고 싶어 가지고 친한 친구한테 부탁해 가지고 사 달라고 해서 받은 건데 갖고 다니니까 자꾸 뺏으려고 하는 분들이 많아서 빼고 다닐까 고민 중이에요",
+          "first_line_elements": [
+            "관계",
+            "의외의 감정"
+          ],
+          "transcript_basis": "자동 자막(ko-orig), 음성 미청취",
+          "product_identified": "설명란 '크라이베이비 키 링'(팝마트 크라이베이비 계열로 추정, 모델 미확인)",
+          "affiliate": "쿠팡 등 판매 여부 미확인. 정확한 모델을 화면으로 먼저 식별해야 함",
+          "risks": [
+            "정품·리셀가 차이",
+            "모델 미식별"
+          ]
+        },
+        {
+          "time": "4:05~4:28",
+          "item": "컬러 립밤",
+          "first_line": "스타일리스트가 쓰는 거 보고 저도 따라 샀어요 (앞부분: 이건 제가 모델이 되기 전부터 갖고 있던 거거든요 … 그냥 제 입술 색깔 같더라고요)",
+          "first_line_elements": [
+            "관계",
+            "구체적 행동"
+          ],
+          "transcript_basis": "자동 자막(ko-orig), 음성 미청취",
+          "product_identified": "미식별(겔랑 제품인지 타 브랜드인지 자막만으로 불명확)",
+          "affiliate": "미확인",
+          "risks": [
+            "겔랑 광고 영상 안의 제품이라 광고 관계 확인 필요",
+            "제품 미식별"
+          ]
+        },
+        {
+          "time": "2:55~3:45",
+          "item": "선물 받은 필름 카메라(목정욱 포토그래퍼 선물)",
+          "first_line": "이걸 제가 찍어서 주면 이걸로 본인 전시를 하겠다는 거예요? 저한테 다시 돌려 준다는 게 아니고요",
+          "first_line_elements": [
+            "관계",
+            "의외의 감정"
+          ],
+          "transcript_basis": "자동 자막(ko-orig), 음성 미청취",
+          "product_identified": "미식별(필름 카메라)",
+          "affiliate": "제휴 어려움(제품 미식별)",
+          "risks": [
+            "제휴 상품 연결 어려움"
+          ]
+        }
+      ],
+      "demand_signal": "원본 134.9만(채널 평균 6.9배, 기존 기록). 같은 인물·키링 쇼츠는 yt-dlp 검색에서 찾지 못함(2026-12-15)",
+      "competition": "같은 원본 쇼츠 검색 결과 없음(2026-12-15, yt-dlp 검색 기준. 쇼츠 검색 한계 있음)",
+      "note": "첫 대사 강한 장면은 0:32 키링(친구에게 부탁해 받음, 뺏으려는 사람 많음). 대사 직전 '요즘 유행하고 있죠'는 잘라야 함. 겔랑 광고 영상이므로 핸드크림은 피함. 게시 1년 이상 지남(2025-09).",
+      "reviewed_on": "2026-12-15"
     },
     {
       "celebrity": "신민아",
       "title": "신민아 ELLE",
       "url": "https://www.youtube.com/watch?v=BGB9dcW5214",
-      "channel": "ELLE KOREA",
+      "channel": "엘르 코리아_ELLE KOREA",
       "duration": "10:52",
-      "views": "123만 (6.4배)",
-      "license": "표준",
-      "sponsorship": "랑콤 협찬",
-      "status": "발견",
+      "views": "123.4만(2026-12-15 확인)",
+      "license": "표준(yt-dlp license 필드 비어 있음, CC BY 표기 없음)",
+      "sponsorship": "설명란 'Sponsored by @lancomeofficial'. 쿠션·립밤은 랑콤 광고 제품",
+      "status": "제외",
       "points": "쿠션, 립밤, 집게핀, 민트초코는 싫어하는데 민트색 에어팟 케이스",
       "found_on": "2026-12-06",
-      "batch": "batch1_whats_in_my_bag",
+      "batch": "scout_2026_12_15_discovery_review",
       "history": [
-        "batch1_whats_in_my_bag"
+        "batch1_whats_in_my_bag",
+        "scout_2026_12_15_discovery_review 제외"
       ],
-      "upload_date": "2025-10-16"
+      "upload_date": "2025-10-16",
+      "channel_type": "잡지",
+      "reuse_ban_check": "설명란에 재사용·재업로드 금지 문구 없음(2026-12-15 확인). 화면 문구는 미확인",
+      "history_check": "history 조회 결과 사용·생성 이력 없음(2026-12-15)",
+      "found_by": "shorts-scout",
+      "exclude_reason": "쿠션·립밤은 랑콤 협찬 제품이고 나머지(마사지 볼, 여행 중 산 민트 에어팟 케이스, 선물 받은 소품)는 '너무 귀엽잖아요' 같은 막연한 칭찬뿐. '반민초파인데 민초 케이스'는 약한 반전이고 제품 식별·제휴가 어려워 첫 대사 테스트 통과 장면 없음",
+      "reviewed_on": "2026-12-15"
     },
     {
       "celebrity": "카리나",
       "title": "카리나 캐리어 (장도바리바리)",
       "url": "https://www.youtube.com/watch?v=h2kyDRDsTYM",
-      "channel": "TEO",
+      "channel": "TEO 테오",
       "duration": "12:08",
-      "views": "77만",
-      "license": "표준",
-      "status": "발견",
+      "views": "78.7만 / 댓글 508(2026-12-15 확인)",
+      "license": "표준(yt-dlp license 필드 비어 있음, CC BY 표기 없음)",
+      "status": "후보",
       "points": "추천템과 다이어리, 토크쇼 같은 대화",
       "found_on": "2026-12-06",
-      "batch": "batch1_whats_in_my_bag",
+      "batch": "scout_2026_12_15_discovery_review",
       "history": [
-        "batch1_whats_in_my_bag"
+        "batch1_whats_in_my_bag",
+        "scout_2026_12_15_discovery_review 후보"
       ],
-      "upload_date": "2025-12-28"
+      "upload_date": "2025-12-28",
+      "channel_type": "비지상파 방송",
+      "reuse_ban_check": "설명란에 재사용·재업로드 금지 문구 없음(2026-12-15 확인). 화면 문구는 미확인",
+      "sponsorship": "설명란 협찬·광고 표기 없음",
+      "history_check": "history 조회 결과 사용·생성 이력 없음(2026-12-15)",
+      "found_by": "shorts-scout",
+      "scenes": [
+        {
+          "time": "6:47~7:09",
+          "item": "2m 충전 케이블",
+          "first_line": "제가 1m 1.5m 2m 2.5m 3m까지 써 봤는데 2m가 제일 좋아요, 여러분. 믿고 2m 쓰세요 … 진짜 제가 다 써서 하는 얘긴데",
+          "first_line_elements": [
+            "숫자",
+            "구체적 행동"
+          ],
+          "transcript_basis": "자동 자막(ko-orig), 음성 미청취",
+          "product_identified": "미식별(2m 충전 케이블, 브랜드 미확인)",
+          "affiliate": "2m 충전 케이블은 쿠팡에 일반 상품 다수(특정 모델 미확인)",
+          "risks": [
+            "카리나 소지 모델과 다른 제품을 같은 것처럼 안내하지 않기"
+          ]
+        },
+        {
+          "time": "2:35~3:25",
+          "item": "일본에서 산 볼펜(장도연 선물용)",
+          "first_line": "사실 이거 도연 언니 선물 주려고 갖고 온 거거든요 … 그래서 이거는 사실 도연은 못 주고 … 제가 너무 좋아하는 거라서",
+          "first_line_elements": [
+            "관계",
+            "의외의 감정"
+          ],
+          "transcript_basis": "자동 자막(ko-orig), 음성 미청취",
+          "product_identified": "미식별(일본 문구점 구매 볼펜, 자동 자막 '이토양 몽고'는 오인식 가능)",
+          "affiliate": "미확인",
+          "risks": [
+            "제품 미식별"
+          ]
+        },
+        {
+          "time": "10:06~10:20",
+          "item": "아이패드(큰 화면)",
+          "first_line": "팬분들 중에 이거 안 무겁냐고 물어본 사람이 있는데 진짜 무거우니까 … 화면 큰 거에 집착하지 않는 이상 작은 거 사세요",
+          "first_line_elements": [
+            "의외의 감정",
+            "돈"
+          ],
+          "transcript_basis": "자동 자막(ko-orig), 음성 미청취",
+          "product_identified": "애플 아이패드(모델·크기 미확인)",
+          "affiliate": "쿠팡 판매 일반적(모델 미확인)",
+          "risks": []
+        },
+        {
+          "time": "7:42~8:10",
+          "item": "언니가 버린 자석 병따개",
+          "first_line": "저희 숙소에 있는 건데 저희 언니가 저한테 버린 거거든요. 근데 잘 쓰고 있어요",
+          "first_line_elements": [
+            "관계"
+          ],
+          "transcript_basis": "자동 자막(ko-orig), 음성 미청취",
+          "product_identified": "미식별",
+          "affiliate": "미확인",
+          "risks": [
+            "제품 미식별"
+          ]
+        }
+      ],
+      "demand_signal": "원본 78.7만. 카리나 W 인마이백 180만, GQ 30만(같은 인물 수요 큼, 2026-12-15 yt-dlp 검색)",
+      "competition": "같은 원본 쇼츠는 검색에서 찾지 못함(2026-12-15). 팬 채널 '카리나사우르스' 충전기 관련 쇼츠 8,757회는 다른 장면",
+      "note": "TEO 장도연 진행 '장도바리바리' 미방분. 장도연과 주고받는 장면 있음. 2m 충전기는 저가 범용 상품이라 제휴 연결 쉬움. #2 카리나(DAZED) 후보와 인물 겹침.",
+      "reviewed_on": "2026-12-15"
     },
     {
       "celebrity": "이수지",
       "title": "이수지 인사이드 백",
       "url": "https://www.youtube.com/watch?v=NeWtst_vSx0",
-      "channel": "하퍼스 바자 코리아",
+      "channel": "Harper's BAZAAR Korea",
       "duration": "9:02",
-      "views": "46.5만 (5.9배)",
-      "license": "표준",
-      "status": "발견",
+      "views": "46.5만 / 댓글 326(2026-12-15 확인)",
+      "license": "표준(yt-dlp license 필드 비어 있음, CC BY 표기 없음)",
+      "status": "후보",
       "points": "의외의 물건이 나올 때마다 웃긴 반응",
-      "note": "경쟁 쇼츠 약 6개(최고 약 1.5만). 얼룩 제거 펜은 사나 편과 겹침.",
+      "note": "코미디 톤이라 반응은 좋지만 제품 소개가 짧고 빠름. 0:32 '샤넬에서 구입하면 주시는 가방 … 브라저와 팬티'는 웃기지만 제품 소재 아님. 게시 1년 이상.",
       "found_on": "2026-12-06",
-      "batch": "batch1_whats_in_my_bag",
+      "batch": "scout_2026_12_15_discovery_review",
       "history": [
-        "batch1_whats_in_my_bag"
+        "batch1_whats_in_my_bag",
+        "scout_2026_12_15_discovery_review 후보"
       ],
-      "upload_date": "2025-10-01"
+      "upload_date": "2025-10-01",
+      "channel_type": "잡지",
+      "reuse_ban_check": "설명란에 재사용·재업로드 금지 문구 없음(2026-12-15 확인). 화면 문구는 미확인",
+      "sponsorship": "설명란 협찬 표기 없음",
+      "history_check": "history 조회 결과 사용·생성 이력 없음(2026-12-15)",
+      "found_by": "shorts-scout",
+      "scenes": [
+        {
+          "time": "4:44~5:00",
+          "item": "얼룩 제거 펜(남편이 가방에 넣어 줌)",
+          "first_line": "뭘 많이 묻히고 먹어요. 그래서 남편이 이걸 가방에 넣어 줬어요 … 너 아직 한 번도 안 써 봤어",
+          "first_line_elements": [
+            "관계",
+            "의외의 감정"
+          ],
+          "transcript_basis": "자동 자막(ko-orig), 음성 미청취",
+          "product_identified": "미식별(얼룩 제거 펜, 브랜드 화면 확인 필요)",
+          "affiliate": "얼룩 제거 펜류는 쿠팡에 다수(모델 미확인)",
+          "risks": [
+            "사나 편 얼룩 제거 펜과 소재 겹침"
+          ]
+        },
+        {
+          "time": "3:25~3:45",
+          "item": "부부 커플 선글라스(젠틀몬스터, 매니저·상무님 선물)",
+          "first_line": "부부 커플 선글라스 젠틀 몬스터 근데 이거 받고 나서부터 부부가 합이 안 좋아",
+          "first_line_elements": [
+            "관계",
+            "의외의 감정"
+          ],
+          "transcript_basis": "자동 자막(ko-orig), 음성 미청취",
+          "product_identified": "젠틀몬스터(모델 미확인)",
+          "affiliate": "젠틀몬스터 공식 쿠팡 판매 여부 미확인",
+          "risks": [
+            "부부 관계 농담을 사실처럼 확대하지 않기"
+          ]
+        },
+        {
+          "time": "3:57~4:10",
+          "item": "모기 스프레이",
+          "first_line": "제가 모기 진짜 잘 물려요. 그래서 제가 항상 이거를 가지고 다닙니다",
+          "first_line_elements": [
+            "구체적 행동"
+          ],
+          "transcript_basis": "자동 자막(ko-orig), 음성 미청취",
+          "product_identified": "자동 자막 '모키토'(오인식 가능, 미확정)",
+          "affiliate": "미확인",
+          "risks": [
+            "기피제 효능 발언 주의",
+            "약사법·의약외품 표시"
+          ]
+        }
+      ],
+      "demand_signal": "기존 기록: 경쟁 쇼츠 약 6개(최고 약 1.5만). 이수지 다른 왓츠인마이백(브알라) 21.2만",
+      "competition": "약 6개(최고 약 1.5만, 2026-12-06 기록). 이번 검색에서 추가 확인은 못함",
+      "reviewed_on": "2026-12-15"
     },
     {
       "celebrity": "화사",
       "title": "화사 W",
       "url": "https://www.youtube.com/watch?v=wG1XyaiT-yU",
-      "status": "발견",
+      "status": "후보",
       "points": "간식, 향수",
-      "note": "예비 후보",
+      "note": "향수·과자 모두 자막만으로는 제품 미식별. 편집자가 화면에서 브랜드를 확인하지 못하면 이 원본은 버릴 것.",
       "found_on": "2026-12-06",
-      "batch": "batch1_whats_in_my_bag",
+      "batch": "scout_2026_12_15_discovery_review",
       "history": [
-        "batch1_whats_in_my_bag"
+        "batch1_whats_in_my_bag",
+        "scout_2026_12_15_discovery_review 후보"
       ],
-      "upload_date": "2026-01-14"
+      "upload_date": "2026-01-14",
+      "channel": "W KOREA",
+      "channel_type": "잡지",
+      "duration": "11:12",
+      "views": "21.0만 / 댓글 185(2026-12-15 확인)",
+      "license": "표준(yt-dlp license 필드 비어 있음, CC BY 표기 없음)",
+      "reuse_ban_check": "설명란에 재사용·재업로드 금지 문구 없음(2026-12-15 확인). 화면 문구는 미확인",
+      "sponsorship": "설명란 협찬 표기 없음. 호박팥차는 본인이 '광고 같은 거 절대 아니고요'라고 말함",
+      "history_check": "history 조회 결과 사용·생성 이력 없음(2026-12-15)",
+      "found_by": "shorts-scout",
+      "scenes": [
+        {
+          "time": "8:16~8:39",
+          "item": "오래 쓴 향수(소분 용기)",
+          "first_line": "이 향수를 정말 오래 썼어요. 거의 열 분 중에 여덟 분이 항상 제 향수를 물어보시는 거 같아요. 좀 비싸요. 향수가",
+          "first_line_elements": [
+            "숫자",
+            "관계",
+            "돈"
+          ],
+          "transcript_basis": "자동 자막(ko-orig), 음성 미청취",
+          "product_identified": "미식별(자막에 브랜드 없음, 화면 확인 필요)",
+          "affiliate": "미확인",
+          "risks": [
+            "제품 미식별 시 쓸 수 없음"
+          ]
+        },
+        {
+          "time": "9:12~10:16",
+          "item": "서브웨이 주문 때 같이 온 과자(누룽지 맛으로 추정)",
+          "first_line": "스텝분들 나눠 드리려고 30개를 지금 주문해 놨어요 … 두바이 쫀득 쿠키도 맛있어요. 맛있는데 구하기도 어렵고 … 근데 누룽지는 배신은 안 한다",
+          "first_line_elements": [
+            "숫자",
+            "관계",
+            "의외의 감정"
+          ],
+          "transcript_basis": "자동 자막(ko-orig), 음성 미청취",
+          "product_identified": "미식별(자동 자막 '누룽지파', 서브웨이 사이드 과자로 보임)",
+          "affiliate": "미확인(서브웨이 판매품이면 쿠팡 제휴 어려움)",
+          "risks": [
+            "제품 미식별"
+          ]
+        },
+        {
+          "time": "5:01~5:47",
+          "item": "호박팥차 티백",
+          "first_line": "광고 같은 거 절대 아니고요 … 너무 많이 마셔서 이게 내가 붓기가 빠지고 있는 건가 모르겠어요",
+          "first_line_elements": [
+            "의외의 감정"
+          ],
+          "transcript_basis": "자동 자막(ko-orig), 음성 미청취",
+          "product_identified": "미식별",
+          "affiliate": "미확인",
+          "risks": [
+            "붓기 효능 발언"
+          ]
+        }
+      ],
+      "demand_signal": "화사 마이보그 인마이백 525만, 마리끌레르 31만(같은 인물 수요). 같은 원본 쇼츠는 못 찾음(2026-12-15)",
+      "competition": "같은 원본 쇼츠 검색 결과 없음(2026-12-15)",
+      "reviewed_on": "2026-12-15"
     },
     {
       "celebrity": "원희",
       "title": "원희 W",
       "url": "https://www.youtube.com/watch?v=BMJIaeuEq6w",
-      "views": "44.8만",
-      "status": "발견",
+      "views": "46.4만 / 댓글 311(2026-12-15 확인)",
+      "status": "후보",
       "points": "파우치템",
-      "note": "예비 후보",
+      "note": "뷰티 파우치 위주라 혼자 말하는 칭찬이 많음. 7:16 Q&A 구간의 '학생 때 용돈' 대사가 가장 구체적. ILLIT(#13)와 인물 겹침.",
       "found_on": "2026-12-06",
-      "batch": "batch1_whats_in_my_bag",
+      "batch": "scout_2026_12_15_discovery_review",
       "history": [
-        "batch1_whats_in_my_bag"
+        "batch1_whats_in_my_bag",
+        "scout_2026_12_15_discovery_review 후보"
       ],
-      "upload_date": "2026-01-17"
+      "upload_date": "2026-01-17",
+      "channel": "W KOREA",
+      "channel_type": "잡지",
+      "duration": "8:38",
+      "license": "표준(yt-dlp license 필드 비어 있음, CC BY 표기 없음)",
+      "reuse_ban_check": "설명란에 재사용·재업로드 금지 문구 없음(2026-12-15 확인). 화면 문구는 미확인",
+      "sponsorship": "설명란 협찬 표기 없음. 롬앤 '핑크 오피스'에서 원희가 만든 글로스라는 언급이 있어 브랜드 협업 관계 확인 필요",
+      "history_check": "history 조회 결과 사용·생성 이력 없음(2026-12-15)",
+      "found_by": "shorts-scout",
+      "scenes": [
+        {
+          "time": "7:16~7:38",
+          "item": "롬앤 틴트 '캐니언'",
+          "first_line": "옛날에 학생 때 용돈이 너무 적었을 때는 … 사실 이 롬앤 캐니언도 학생 때 산 거거든요. 출시하자마자 샀어요 … 지금 거의 두 통째",
+          "first_line_elements": [
+            "돈",
+            "숫자",
+            "구체적 행동"
+          ],
+          "transcript_basis": "자동 자막(ko-orig), 음성 미청취",
+          "product_identified": "롬앤 틴트 '캐니언'(라인명 미확인, 자동 자막 '듀블 워터 틴트')",
+          "affiliate": "롬앤은 쿠팡 판매 일반적(색상 페이지 미확인)",
+          "risks": []
+        },
+        {
+          "time": "3:30~4:05",
+          "item": "일본에서 산 하이라이터",
+          "first_line": "살 생각이 없었는데 샀는데 메이크업 쌤이 똑같은 걸 가지고 있는 거예요 … 쌤도 발색을 해보고 너무 예뻐서 사게 됐다는",
+          "first_line_elements": [
+            "관계",
+            "구체적 행동"
+          ],
+          "transcript_basis": "자동 자막(ko-orig), 음성 미청취",
+          "product_identified": "미식별",
+          "affiliate": "미확인",
+          "risks": [
+            "제품 미식별",
+            "일본 구매품"
+          ]
+        },
+        {
+          "time": "0:46~1:00",
+          "item": "롬앤 데일리 글로스(원희 참여 제품으로 보임)",
+          "first_line": "제품명이 한 24글자인 걸로 알아요. 누가 만들었는지 되게 잘 만들었더라고요",
+          "first_line_elements": [
+            "숫자",
+            "의외의 감정"
+          ],
+          "transcript_basis": "자동 자막(ko-orig), 음성 미청취",
+          "product_identified": "롬앤 글로스(정확한 제품명 미확인)",
+          "affiliate": "미확인",
+          "risks": [
+            "본인 참여 제품이면 광고성 관계 표시 필요"
+          ]
+        }
+      ],
+      "demand_signal": "원희 본인 채널 뷰티 ASMR 382만(같은 인물 수요). 원희 추천템 따라 써본 영상 8.4천(2026-12-15 검색)",
+      "competition": "같은 원본 쇼츠 검색 결과 없음(2026-12-15)",
+      "reviewed_on": "2026-12-15"
     },
     {
       "celebrity": "백예린",
       "title": "백예린 W",
       "url": "https://www.youtube.com/watch?v=Sd4yXj0dfKY",
-      "status": "발견",
+      "status": "제외",
       "note": "예비 후보",
       "found_on": "2026-12-06",
-      "batch": "batch1_whats_in_my_bag",
+      "batch": "scout_2026_12_15_discovery_review",
       "history": [
-        "batch1_whats_in_my_bag"
+        "batch1_whats_in_my_bag",
+        "scout_2026_12_15_discovery_review 제외"
       ],
-      "upload_date": "2026-05-23"
+      "upload_date": "2026-05-23",
+      "channel": "W KOREA",
+      "channel_type": "잡지",
+      "duration": "12:20",
+      "views": "41.5만(2026-12-15 확인)",
+      "license": "표준(yt-dlp license 필드 비어 있음, CC BY 표기 없음)",
+      "reuse_ban_check": "설명란에 재사용·재업로드 금지 문구 없음(2026-12-15 확인). 화면 문구는 미확인",
+      "sponsorship": "설명란 협찬 표기 없음. 촬영은 컨버스와 함께한 화보(11:18 언급)",
+      "history_check": "history 조회 결과 사용·생성 이력 없음(2026-12-15)",
+      "found_by": "shorts-scout",
+      "exclude_reason": "가장 강한 대사 '없으면 안 되는'(7:39)은 처방 인공눈물(의약품)이라 사용 불가. 나머지(쿠션·선크림 '좋아요', 단종 필름 카메라, 선물 받은 향수, 파차 붓기 발언)는 막연한 칭찬이거나 효능·제휴 문제로 첫 대사 테스트 통과 장면 없음",
+      "reviewed_on": "2026-12-15"
     },
     {
       "celebrity": "강지영",
       "title": "강지영 직접 산 17가지",
       "url": "https://www.youtube.com/watch?v=D_VoEP4dLGY",
-      "views": "61.4만",
-      "status": "발견",
-      "note": "예비 후보",
+      "views": "63.2만 / 댓글 154(2026-12-15 확인)",
+      "status": "후보",
+      "note": "PD와 주고받는 장면이 많음. 9:01 향수 '알려주지 않을 거예요'가 가장 강한 도입이지만 제품 식별·제휴가 막힘. 쇼핑 연결은 다크 초콜릿·팩트가 현실적. 알레르기 약봉지 구간(6:49~)은 의약품이라 사용 금지.",
       "found_on": "2026-12-06",
-      "batch": "batch1_whats_in_my_bag",
+      "batch": "scout_2026_12_15_discovery_review",
       "history": [
-        "batch1_whats_in_my_bag"
+        "batch1_whats_in_my_bag",
+        "scout_2026_12_15_discovery_review 후보"
       ],
-      "upload_date": "2026-08-04"
+      "upload_date": "2026-08-04",
+      "channel": "강지영의 동그라미",
+      "channel_type": "개인",
+      "duration": "15:35",
+      "license": "표준(yt-dlp license 필드 비어 있음, CC BY 표기 없음)",
+      "reuse_ban_check": "설명란에 재사용·재업로드 금지 문구 없음(2026-12-15 확인). 화면 문구는 미확인",
+      "sponsorship": "설명란 협찬 표기 없음. 본인이 '여기 있는 거 다 내돈내산'(6:38), 머니그라피 텀블러는 받은 것",
+      "history_check": "history 조회 결과 사용·생성 이력 없음(2026-12-15)",
+      "found_by": "shorts-scout",
+      "scenes": [
+        {
+          "time": "9:01~10:29",
+          "item": "최애 향수(이름 비공개)",
+          "first_line": "알려주지 않을 거예요 … 예전에는 다 공유했었는데 이 향만큼은 … 저의 애착 향인 거 같아요",
+          "first_line_elements": [
+            "의외의 감정"
+          ],
+          "transcript_basis": "자동 자막(ko-orig), 음성 미청취",
+          "product_identified": "미식별(본인이 이름을 밝히지 않음, 병 화면 확인 필요)",
+          "affiliate": "미확인(제품 식별 전에는 제휴 불가)",
+          "risks": [
+            "본인이 숨긴 제품을 추정해 단정하지 않기"
+          ]
+        },
+        {
+          "time": "12:39~13:40",
+          "item": "마켓컬리 100% 유기농 다크 초콜릿",
+          "first_line": "이거 그냥 맛이 전혀 없어. 약간 써. 약간 분필 씹는 맛 … 이거 맛으로 먹는 건 아니에요",
+          "first_line_elements": [
+            "의외의 감정",
+            "시연 결과"
+          ],
+          "transcript_basis": "자동 자막(ko-orig), 음성 미청취",
+          "product_identified": "미식별(마켓컬리 구매 100% 다크, 브랜드 미확인)",
+          "affiliate": "마켓컬리 구매품, 쿠팡 동일 상품 미확인",
+          "risks": [
+            "카카오 효능·다이어트 발언 주의"
+          ]
+        },
+        {
+          "time": "2:23~2:54",
+          "item": "알 없는 뿔테 안경(올리버 피플스)",
+          "first_line": "이거는 밖에서 나 아닌 척 하고 싶을 때 쓰고 다니는 거예요 … 심지어 알이 없는데",
+          "first_line_elements": [
+            "의외의 감정",
+            "구체적 행동"
+          ],
+          "transcript_basis": "자동 자막(ko-orig), 음성 미청취",
+          "product_identified": "올리버 피플스(모델 미확인)",
+          "affiliate": "고가 브랜드, 쿠팡 정품 판매 미확인",
+          "risks": []
+        },
+        {
+          "time": "5:57~6:20",
+          "item": "올리브영 팩트",
+          "first_line": "우연치 않게 올리브영에 들어가서 맨 앞에 있어서 샀는데 메이크업 쌤이 되게 잘 맞는 거 사셨다고",
+          "first_line_elements": [
+            "관계",
+            "구체적 행동"
+          ],
+          "transcript_basis": "자동 자막(ko-orig), 음성 미청취",
+          "product_identified": "미식별",
+          "affiliate": "미확인",
+          "risks": [
+            "제품 미식별"
+          ]
+        },
+        {
+          "time": "11:23~12:18",
+          "item": "페퍼민트 향 스프레이(명상용)",
+          "first_line": "화가 날 때 분노가 막 갑자기 생길 때 … 컴다운하려고",
+          "first_line_elements": [
+            "의외의 감정"
+          ],
+          "transcript_basis": "자동 자막(ko-orig), 음성 미청취",
+          "product_identified": "미식별",
+          "affiliate": "미확인",
+          "risks": [
+            "진정 효능으로 확대 금지"
+          ]
+        }
+      ],
+      "demand_signal": "원본 63.2만(구독자 17.7만 채널). 같은 채널 셔츠 영상 60.2만. 같은 원본 쇼츠는 못 찾음(2026-12-15)",
+      "competition": "같은 원본 쇼츠 검색 결과 없음(2026-12-15)",
+      "reviewed_on": "2026-12-15"
     },
     {
       "celebrity": "최화정",
@@ -265,14 +672,124 @@
       "channel": "안녕하세요 최화정이에요",
       "upload_date": "2026-11-26",
       "duration": "19:36",
-      "views": "108만 / 댓글 179",
-      "license": "표준",
-      "status": "발견",
+      "views": "122.2만 / 댓글 188(2026-12-15 확인)",
+      "license": "표준(yt-dlp license 필드 비어 있음, CC BY 표기 없음)",
+      "status": "사용",
       "points": "조회수 검증됨. '1만원'이라는 숫자로 구매 부담이 낮고 타이틀 소재로 강함.",
       "found_on": "2026-12-09",
-      "batch": "batch2_christmas_season",
+      "batch": "scout_2026_12_15_discovery_review",
       "history": [
-        "batch2_christmas_season 추천 2순위"
+        "batch2_christmas_season 추천 2순위",
+        "scout_2026_12_15_discovery_review 후보"
+      ],
+      "channel_type": "개인",
+      "reuse_ban_check": "설명란에 재사용·재업로드 금지 문구 없음(2026-12-15 확인). 화면 문구는 미확인",
+      "sponsorship": "설명란 협찬 표기 없음. 7:07 '피빌(PPL) 아닙니다' 발언",
+      "history_check": "history 조회 결과 사용·생성 이력 없음(2026-12-15)",
+      "found_by": "shorts-scout",
+      "scenes": [
+        {
+          "time": "11:01~11:45",
+          "item": "'전 여친 감자칼'(제작진 현수가 준비)",
+          "first_line": "SNS에서 최근 화제가 되는 전 여친 감자칼이에요. 러시아 살 때 사귀었던 러시아 여자친구가 … 헤어진 지 5년 … 이 감자칼을 좀 보내줄 수 있냐 … 하나에 1,150원",
+          "first_line_elements": [
+            "관계",
+            "돈",
+            "숫자",
+            "의외의 감정"
+          ],
+          "transcript_basis": "자동 자막(ko-orig), 음성 미청취",
+          "product_identified": "미식별(한글 표기 국산 감자칼, 브랜드 화면 확인 필요)",
+          "affiliate": "쿠팡에 국산 감자칼 다수(2,900원대 등, 동일 모델 미확인, 2026-12-15 웹 검색)",
+          "risks": [
+            "말하는 사람이 최화정이 아니라 제작진",
+            "'메이드 인 코리아' 등 제조 정보는 화면 확인 후 사용"
+          ]
+        },
+        {
+          "time": "13:41~14:05",
+          "item": "세면대 물기 스퀴지",
+          "first_line": "손 씻고 나서 세면대 물 한 번씩 … 나 너무 필요해. 나 맨날 이거 하잖아 … 이게 얼마예요? 8,600원",
+          "first_line_elements": [
+            "돈",
+            "의외의 감정",
+            "구체적 행동"
+          ],
+          "transcript_basis": "자동 자막(ko-orig), 음성 미청취",
+          "product_identified": "미식별",
+          "affiliate": "미확인(스퀴지류 쿠팡 다수)",
+          "risks": [
+            "제품 미식별"
+          ]
+        },
+        {
+          "time": "17:04~17:37",
+          "item": "남대문 스카프(매니저가 오전에 사 옴)",
+          "first_line": "우리 매니저님이 아침 10시 반에 갔다 왔어. 인증샷도 찍었어 … 만 원에 여섯 장이니까",
+          "first_line_elements": [
+            "관계",
+            "돈",
+            "숫자"
+          ],
+          "transcript_basis": "자동 자막(ko-orig), 음성 미청취",
+          "product_identified": "남대문 시장 스카프(브랜드 없음)",
+          "affiliate": "제휴 어려움",
+          "risks": [
+            "제휴 상품 연결 어려움"
+          ]
+        },
+        {
+          "time": "15:26~16:22",
+          "item": "최화정이 준비한 핸드타월·투명 파우치·덧버선",
+          "first_line": "이게 약간 샤넬 같이 … 핸드 타월 요거? 한 9,800원? 세 개 … 요것도 한 9,500원 정도",
+          "first_line_elements": [
+            "돈",
+            "숫자"
+          ],
+          "transcript_basis": "자동 자막(ko-orig), 음성 미청취",
+          "product_identified": "미식별",
+          "affiliate": "미확인",
+          "risks": [
+            "타 브랜드(샤넬) 비교 표현"
+          ]
+        },
+        {
+          "time": "1:30~2:47",
+          "item": "반쪽 크리스마스 트리",
+          "first_line": "반쪽 트리가 뭐냐면 우리가 사실 앞에만 보이잖아. 그 둥그럴 필요가 없고 반쪽 자른 거야 … 얼마나 공간이 세이브가 돼",
+          "first_line_elements": [
+            "구체적 행동",
+            "시연 결과"
+          ],
+          "transcript_basis": "자동 자막(ko-orig), 음성 미청취",
+          "product_identified": "미식별(블랙 반쪽 트리)",
+          "affiliate": "미확인",
+          "risks": [
+            "시즌 소재라 12월 안에 게시해야 의미"
+          ]
+        }
+      ],
+      "demand_signal": "원본 19일 만에 122.2만. 'SNS 난리난 전여친 감자칼 솔직히 말씀 드립니다'(흑백리뷰, https://www.youtube.com/watch?v=La46pnJPArk) 41.4만(2026-12-15 확인)",
+      "competition": "같은 원본 쇼츠는 yt-dlp 검색에서 찾지 못함(2026-12-15)",
+      "note": "여러 명이 돌아가며 선물을 소개하는 구성이라 화자 표시 필요. 감자칼은 제작진 사연이고 최화정의 반응은 '아이디어가 좋습니다' 정도. 연말 시즌 소재라 빨리 써야 함. 앞부분 1~10분은 트리·포트럭 음식 위주.",
+      "reviewed_on": "2026-12-15",
+      "stage1": "work/2026-12-15/choihwajung-gift/stage1.json (2026-12-15)",
+      "correction": "2026-12-15 편집자 확인: 감자칼 화자는 제작진 현수(추정), 브랜드 미식별. 스퀴지 선물자는 현준PD, 13:58 최화정 세면대 사용 장면 삽입. 카드에 없던 14:42~15:22 CD 키링(최화정 '내가 가져야겠다') 추가",
+      "used": [
+        {
+          "date": "2026-12-16",
+          "job": "choihwajung-gift-v2",
+          "item": "전 여친 감자칼(s1_peeler)",
+          "output": "output/2026-12-15/choihwajung-gift-v2",
+          "note": "stage1 3후보 중 감자칼만 승인. choihwajung-gift(첫 렌더)는 크롭 수정 전 비교본. 미게시. 스퀴지·CD 키링은 미진행(stage1에 기록)"
+        },
+        {
+          "date": "2026-12-16",
+          "job": "choihwajung-gift-v3-2",
+          "item": "전 여친 감자칼 썰쇼츠형(s1_peeler, 스레드 사연 배송비 문구 추가)",
+          "output": "output/2026-12-16/choihwajung-gift-v3-2/s1_peeler.mp4",
+          "note": "v3는 첫 렌더(그래픽 조각), 게시 후보는 v3-2. 사연 확인 work/2026-12-16/choihwajung-gift-v3-2/peeler_story.md"
+        }
       ]
     },
     {
@@ -282,15 +799,23 @@
       "channel": "ILLIT",
       "upload_date": "2026-01-10",
       "duration": "6:44",
-      "views": "42만 / 댓글 1,100 / 좋아요 2.4만",
-      "license": "표준",
-      "status": "발견",
+      "views": "42.3만 / 댓글 1,100(2026-12-15 확인)",
+      "license": "표준(yt-dlp license 필드 비어 있음, CC BY 표기 없음)",
+      "status": "제외",
       "points": "아이돌끼리 선물을 주고받는 반응 장면, 이야기형 가능",
       "found_on": "2026-12-09",
-      "batch": "batch2_christmas_season",
+      "batch": "scout_2026_12_15_discovery_review",
       "history": [
-        "batch2_christmas_season 추천 3순위"
-      ]
+        "batch2_christmas_season 추천 3순위",
+        "scout_2026_12_15_discovery_review 제외"
+      ],
+      "channel_type": "개인",
+      "reuse_ban_check": "설명란에 재사용·재업로드 금지 문구 없음(2026-12-15 확인). 화면 문구는 미확인",
+      "sponsorship": "설명란 협찬 표기 없음",
+      "history_check": "history 조회 결과 사용·생성 이력 없음(2026-12-15)",
+      "found_by": "shorts-scout",
+      "exclude_reason": "자동 자막 대부분이 '귀여워'·'대박'·박수 같은 막연한 반응이고 선물(향수, 위버스 옷, 고양이 핀 등) 소개 대사가 거의 없어 첫 대사 테스트 통과 장면 없음. 제품도 식별할 수 없음",
+      "reviewed_on": "2026-12-15"
     },
     {
       "celebrity": "올데이 프로젝트",
@@ -299,14 +824,72 @@
       "channel": "W KOREA",
       "upload_date": "2025-12-30",
       "duration": "15:46",
-      "views": "48만",
-      "status": "발견",
-      "note": "같은 그룹 멤버 영상(애니 괄사)이 89회로 부진했음.",
+      "views": "48.4만 / 댓글 470(2026-12-15 확인)",
+      "status": "후보",
+      "note": "3~4명이 함께 나와 크롭 판단 필요. 말랑이 장면이 대화형으로 가장 강함. 마사지 바·괄사 반지는 애니 괄사 소재와 겹침. 마지막 '쓸없선' 교환식(12:54~)은 반응 위주로 약함. 게시 약 1년.",
       "found_on": "2026-12-09",
-      "batch": "batch2_christmas_season",
+      "batch": "scout_2026_12_15_discovery_review",
       "history": [
-        "batch2_christmas_season"
-      ]
+        "batch2_christmas_season",
+        "scout_2026_12_15_discovery_review 후보"
+      ],
+      "channel_type": "잡지",
+      "license": "표준(yt-dlp license 필드 비어 있음, CC BY 표기 없음)",
+      "reuse_ban_check": "설명란에 재사용·재업로드 금지 문구 없음(2026-12-15 확인). 화면 문구는 미확인",
+      "sponsorship": "설명란 협찬 표기 없음. 마무리 멘트에서 까르띠에 화보와 함께 촬영했다고 언급(15:04)",
+      "history_check": "history 조회 결과 사용·생성 이력 없음(2026-12-15)",
+      "found_by": "shorts-scout",
+      "scenes": [
+        {
+          "time": "11:41~12:33",
+          "item": "말랑이(스퀴시, 영서가 애니 것을 보고 삼)",
+          "first_line": "애니 언니가 … 이 말랑이 너무 좋다 하면서 그랬는데 너무 부러운 거예요 … 며칠 동안 매일 계속 생각을 했어요 … 3일 이상 생각이 나면 사야 된다",
+          "first_line_elements": [
+            "관계",
+            "의외의 감정",
+            "구체적 행동"
+          ],
+          "transcript_basis": "자동 자막(ko-orig), 음성 미청취",
+          "product_identified": "미식별(스포티파이 기념품과 같은 종류로 언급)",
+          "affiliate": "미확인",
+          "risks": [
+            "제품 미식별"
+          ]
+        },
+        {
+          "time": "5:33~6:17",
+          "item": "체온에 녹는 장미향 마사지 바",
+          "first_line": "영서가 언니 이거 꼭 사야 돼요. 이게 오일이 필요 없는 마사지 바라고 … 재구매를 해서 지금 세 상태",
+          "first_line_elements": [
+            "관계",
+            "숫자"
+          ],
+          "transcript_basis": "자동 자막(ko-orig), 음성 미청취",
+          "product_identified": "미식별(러쉬 계열 마사지 바로 추정, 미확정)",
+          "affiliate": "미확인",
+          "risks": [
+            "'붓기가 빠지고'(6:57) 효능 발언",
+            "애니 괄사 소재와 겹침"
+          ]
+        },
+        {
+          "time": "10:41~11:30",
+          "item": "향수 소분 공병",
+          "first_line": "근데 맨날 너 이렇게 지나가면 나는 냄새야 (앞: 알고리즘에 … 이 향수 공병을 너무 예쁘다고 추천을 하더라고요)",
+          "first_line_elements": [
+            "관계"
+          ],
+          "transcript_basis": "자동 자막(ko-orig), 음성 미청취",
+          "product_identified": "미식별",
+          "affiliate": "미확인",
+          "risks": [
+            "제품 미식별"
+          ]
+        }
+      ],
+      "demand_signal": "같은 그룹 애니 반지괄사 쇼츠 1,003만(경쟁 채널, 2026-12-10 리서치). 우리 채널 올데프 영서 쇼츠(12-06)는 92회였으나 채널 노출 초기라 소재 탓으로 단정 못함",
+      "competition": "같은 원본 쇼츠 검색 결과 없음(2026-12-15)",
+      "reviewed_on": "2026-12-15"
     },
     {
       "celebrity": "더보이즈",
@@ -315,14 +898,23 @@
       "channel": "더보이즈 (THE BOYZ)",
       "upload_date": "2025-12-24",
       "duration": "24:38",
-      "views": "5.5만",
-      "status": "발견",
+      "views": "5.6만(2026-12-15 확인)",
+      "status": "제외",
       "note": "원본 반응이 약함.",
       "found_on": "2026-12-09",
-      "batch": "batch2_christmas_season",
+      "batch": "scout_2026_12_15_discovery_review",
       "history": [
-        "batch2_christmas_season"
-      ]
+        "batch2_christmas_season",
+        "scout_2026_12_15_discovery_review 제외"
+      ],
+      "channel_type": "개인",
+      "license": "표준(yt-dlp license 필드 비어 있음, CC BY 표기 없음)",
+      "reuse_ban_check": "설명란에 재사용·재업로드 금지 문구 없음(2026-12-15 확인). 화면 문구는 미확인",
+      "sponsorship": "설명란 협찬 표기 없음",
+      "history_check": "history 조회 결과 사용·생성 이력 없음(2026-12-15)",
+      "found_by": "shorts-scout",
+      "exclude_reason": "여러 멤버가 동시에 말하는 장면이 대부분이라 자막상 선물 소개 대사가 불분명하고, 선물(머리에 쓰는 우산, 결정의 신 책, 오메가3, 부적 등)도 반응 위주라 첫 대사 테스트 통과 장면 없음. 오메가3는 건강기능식품이라 위험. 원본 조회수도 5.6만으로 약함",
+      "reviewed_on": "2026-12-15"
     },
     {
       "celebrity": "김태리",
@@ -612,7 +1204,7 @@
       "reuse_ban_check": "설명란에 재사용·재업로드 금지 문구 없음(2026-12-14 확인). 화면 문구는 미확인",
       "sponsorship": "설명란 협찬·유료광고 표기 없음. 16:50 노스페이스 패딩은 본인이 광고 모델이라고 언급(광고 관계 있음)",
       "history_check": "history 조회 결과 사용·생성 이력 없음(2026-12-14)",
-      "status": "후보",
+      "status": "1단계",
       "found_on": "2026-12-14",
       "found_by": "shorts-scout",
       "scenes": [
@@ -682,7 +1274,9 @@
       "batch": "scout_2026_12_14_gift_talk",
       "history": [
         "scout_2026_12_14_gift_talk"
-      ]
+      ],
+      "stage1": "work/2026-12-17/kimnayoung-winter/stage1.json (2026-12-17)",
+      "correction": "2026-12-17 편집자 확인: 애착인형은 워미스(Warmies) 골든 독·닥스훈트(0:26 제품 카드). 9:18~10:12는 크라운구스 룸슈즈(선물), 발온열기는 10:13~10:56 보이러(beurer) 제품으로 별개. 안경 세정제는 설명란 '싹싹', 화면 브랜드 미확인. 조회수 31.9만(2026-12-17)"
     },
     {
       "celebrity": "최화정, 김호영",
