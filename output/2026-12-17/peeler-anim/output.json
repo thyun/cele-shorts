@@ -1,0 +1,42 @@
+{
+  "recorded_on": "2026-12-17",
+  "job": "peeler-anim",
+  "format": "자체 제작 2D 애니메이션(원본 영상 미사용)",
+  "files": {
+    "video": "output/2026-12-17/peeler-anim/peeler_anim.mp4 (1080x1920, 30fps, 32.7초)",
+    "srt": "peeler_anim.srt",
+    "audio": "narration_mix.wav",
+    "review": [
+      "review/model_sheet.png",
+      "review/preview.jpg"
+    ]
+  },
+  "how_made": {
+    "renderer": "work/2026-12-17/peeler-anim/anim.py (pycairo 도형 + Pillow 글자, ffmpeg 인코딩)",
+    "characters": "work/2026-12-17/peeler-anim/characters.py: 두 캐릭터·소품의 형태·색을 한 곳에 고정(남자: 검은 머리·남색 후드 / 여자: 적갈색 단발·초록 니트 모자·크림 코트)",
+    "voice": "macOS say Yuna, 속도 225 (임시 음성)",
+    "sfx": "코드로 합성한 짧은 효과음, 외부 음원·배경음악 없음",
+    "script": "work/2026-12-17/peeler-anim/script.json"
+  },
+  "fact_sources": [
+    {
+      "url": "https://m.cafe.daum.net/subdued20club/ReHf/5766807?svc=topRank",
+      "note": "스레드 원글 캡처 모음(2026-12-16 확인). 6년, 20년 전 사할린, 1,100원, 배송비 58,000원, 10개, 오늘 643명 구매·품절, 전 여친 계정으로 보이는 러시아어 댓글"
+    }
+  ],
+  "title": "러시아 전 여친이\n6년 만에 연락한 이유",
+  "upload_title_candidates": [
+    "러시아 전 여친이 6년 만에 연락한 이유",
+    "배송비만 58,000원, 러시아 전 여친이 찾던 한국 감자칼",
+    "전 여친이 6년 만에 보낸 메시지: 감자칼 좀 보내줄래?"
+  ],
+  "unmet_conditions": [
+    "음성은 macOS 기본 TTS(Yuna)라 억양이 딱딱함. 실제 청취 미확인",
+    "길이 32.7초로 채널 목표(15~18초) 초과",
+    "스레드 원글 주소·작성자 미확인(카페 모음글 캡처로만 확인). 실명·계정명은 넣지 않음",
+    "제품 브랜드 로고는 그리지 않음. 제휴 상품 미선정(한성 양면 감자칼 현재 판매처 미확인)",
+    "원본 영상을 쓰지 않아 이력 DB(YouTube ID 기준)에 기록되지 않음",
+    "CapCut 초안 미생성",
+    "독립 업로드 심사 미실행"
+  ]
+}
