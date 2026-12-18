@@ -223,7 +223,9 @@
     "핫팩 대신 인형? 김나영 겨울 잠자리템",
     "김나영 노필터티비 겨울템 중 가장 웃긴 애착인형"
    ],
-   "selected_upload_title": "남편과 따로 자고 싶으면 이거 하라는 김나영의 겨울 애착인형"
+   "selected_upload_title": "남편과 따로 자고 싶으면 이거 하라는 김나영의 겨울 애착인형",
+   "layout": "center",
+   "layout_reason": "2026-12-17 2단계 중 사용자 요청. 얼굴과 인형 두 마리를 한 화면에 두고, full에서 마지막 구간 원본 그래픽이 타이틀과 겹치는 문제 해소"
   },
   {
    "id": "s2_footwarmer",
@@ -636,5 +638,6 @@
   "review/contact_doll.jpg",
   "review/contact_warmer.jpg",
   "review/contact_glasses.jpg"
- ]
+ ],
+ "approval": "2026-12-17 사용자 s1_doll만 승인(s2·s3 렌더 안 함)"
 }

@@ -1,0 +1,132 @@
+{
+  "reference": "docs/playbook.md",
+  "recorded_on": "2026-12-17",
+  "source_url": "https://www.youtube.com/watch?v=kJoyULMviXc",
+  "job": "choihwajung-goodbuys-v2",
+  "layout": "center",
+  "shorts": [
+    {
+      "id": "s2_handset",
+      "source_facts": [
+        {
+          "fact": "이걸로 하면 뭐 세 네 시간 막 떠들어",
+          "source_timecode": "5:40.5~5:41.8"
+        },
+        {
+          "fact": "아, 나 전화기 하나 샀는데 보여 줄게",
+          "source_timecode": "5:16.3~5:18.2"
+        },
+        {
+          "fact": "내가 전화할 때 … 이게 힘들어. 이렇게 하면서 하면 너무 좋단 말이야",
+          "source_timecode": "5:23.3~5:29.0"
+        },
+        {
+          "fact": "여기 볼륨도 다 있어. 볼륨도 높이고 다 되는 거야",
+          "source_timecode": "5:29.9~5:33.9"
+        },
+        {
+          "fact": "다음 주 화요일 촬영하자고? 난 먹으러 가면 좋지",
+          "source_timecode": "5:44.1~5:46.8"
+        }
+      ],
+      "thumbnail_candidates": [
+        {
+          "title": "최화정이 통화할 때\n꼭 쓰는 것",
+          "structure": "행동+물건 보류",
+          "has_name": true,
+          "decision": "탈락. 첫 대사 직후 바로 보여 줘 약속이 짧음"
+        },
+        {
+          "title": "최화정이 서너 시간\n수다 떠는 비결",
+          "structure": "숫자+비결 보류",
+          "has_name": true,
+          "decision": "선정. 이름 포함, 첫 대사의 숫자(세 네 시간)를 받아 '비결'을 보류. 답은 실제 통화 시연"
+        },
+        {
+          "title": "최화정 집에\n전화기가 생겼다",
+          "structure": "의외",
+          "has_name": true,
+          "decision": "차선. 귀엽지만 물건을 먼저 공개"
+        },
+        {
+          "title": "최화정이 폰을\n귀에 안 대는 이유",
+          "structure": "행동+이유 보류",
+          "has_name": true,
+          "decision": "탈락. 화면에서 수화기를 귀에 대고 있어 헷갈림"
+        },
+        {
+          "title": "최화정이 실제 통화로\n보여 준 것",
+          "structure": "시연 보류",
+          "has_name": true,
+          "decision": "탈락. 단서 약함"
+        },
+        {
+          "title": "폰 들고 통화하기\n힘든 사람 주목",
+          "structure": "대상 지목",
+          "has_name": false,
+          "decision": "탈락. 이름 없음"
+        },
+        {
+          "title": "핸드폰에 꽂는\n추억의 전화기",
+          "structure": "물건",
+          "has_name": false,
+          "decision": "탈락. 이름 없음, 둘째 줄이 물건 이름"
+        },
+        {
+          "title": "통화가 3~4시간\n가능해진 이유",
+          "structure": "숫자+이유",
+          "has_name": false,
+          "decision": "탈락. 이름 없음"
+        },
+        {
+          "title": "목 안 아프게\n통화하는 법",
+          "structure": "정보",
+          "has_name": false,
+          "decision": "탈락. 이름 없음, 원본에 '목' 언급 없음"
+        },
+        {
+          "title": "요즘 이걸로\n전화 받아요",
+          "structure": "물건 보류",
+          "has_name": false,
+          "decision": "탈락. 이름 없음, 단서 약함"
+        }
+      ],
+      "selected_title": "최화정이 서너 시간\n수다 떠는 비결",
+      "selected_from": [
+        "최화정이 서너 시간\n수다 떠는 비결"
+      ],
+      "selection_reason": "이름 포함, 첫 대사 숫자(세 네 시간)를 받아 비결을 보류. 답은 실제 통화 시연",
+      "thumbnail_check": {
+        "status": "확인",
+        "artifact": "output/2026-12-17/choihwajung-goodbuys-v2/review/thumb_160_s2_handset.png",
+        "note": "160px 축소에서 두 줄과 강조어 '서너' 읽힘"
+      },
+      "opening_check": "첫 프레임 의자에 앉아 분홍 수화기로 통화하는 와이드, 첫 자막 '이걸로 하면 뭐 3~4시간 막 떠들어'. 3초 무렵 핸드폰에 연결된 수화기 클로즈업",
+      "upload_title": {
+        "candidates": [
+          "핸드폰에 꽂아 쓰는 최화정의 분홍 레트로 수화기",
+          "최화정이 3~4시간 통화해도 편하다는 이유",
+          "폰 들고 통화하기 힘들어서 최화정이 산 것",
+          "최화정 집에 생긴 옛날 전화기의 정체",
+          "최화정 잘산템, 레트로 수화기로 실제 통화",
+          "최화정이 요즘 전화 받는 방법",
+          "통화 많은 사람이라면 보세요, 최화정 수화기",
+          "최화정 거실의 분홍 전화기",
+          "최화정이 볼륨까지 된다고 자랑한 것",
+          "최화정 하반기 잘산템 수화기 편"
+        ],
+        "selected": "핸드폰에 꽂아 쓰는 최화정의 분홍 레트로 수화기"
+      },
+      "description": "핸드폰에 연결해 옛날 전화기처럼 쓰는 분홍 레트로 수화기. 최화정은 폰을 들고 통화하기 힘들었는데 이걸로 하면 서너 시간도 떠든다고 해요. 볼륨 조절도 되고, 영상에서 실제 통화까지 보여 줬어요.\n\n쓰는 폰의 단자(USB-C·3.5mm 등)와 호환 여부를 먼저 확인하세요.\n\n원본: 안녕하세요 최화정이에요 '최화정 돈 값 제대로 하는 2026년 잘산템 대공개(+한우 수육 비법)' https://www.youtube.com/watch?v=kJoyULMviXc\n\n이 영상에는 제휴 링크가 포함되어 있으며, 구매 시 수수료를 받을 수 있습니다.",
+      "tags": "#최화정 #레트로수화기 #핸드폰수화기 #분홍전화기 #통화템 #최화정잘산템 #잘산템 #연예인추천템 #집순이템 #레트로감성 #인테리어소품 #안녕하세요최화정이에요 #전화기 #수다템 #선물추천",
+      "unmet_conditions": [
+        "음성 미청취: 첫 마디·말끝, 통화 상대 목소리 섞임, 배경 음악 미확인",
+        "쿠팡 판매·호환 단자 미확인(원본 카드 'UB 레트로 수화기')",
+        "'3~4시간 떠든다'는 본인 사용 표현 — 배터리·성능처럼 안내하지 않기",
+        "캡컷 초안은 앱에서 열어 보지 않음",
+        "독립 업로드 심사 미실행"
+      ]
+    }
+  ],
+  "supersedes": "choihwajung-goodbuys/s2_handset.mp4(크롭 오류, 보존)"
+}
