@@ -12,6 +12,7 @@ from title_style import highlight_color, title_parts
 from narration import check_cue_lengths, narration_clips, narration_cues
 from history import connect, import_json, lookup, record_generation, record_uses, video_id
 from crop import validate_crops
+from silence import snap_plan
 import captions as caption_fx
 import layout
 
@@ -138,12 +139,29 @@ def main():
         narration_clips(short, work)
         narration_cues(short)
         check_cue_lengths(short, float(os.environ.get("SHORTS_SPEED", "1.2")))
+        if short.get("boundary_snap", True) not in (True, False):
+            raise ValueError(f"{name}: boundary_snap은 true 또는 false여야 합니다")
+
+    # Cut edges come from auto-caption times; move them onto the real pauses.
+    plan, snap_reports = snap_plan(plan, source)
+    for name, report in snap_reports.items():
+        for item in report:
+            edge = "시작" if item["edge"] == "start" else "끝"
+            if item["status"] == "moved":
+                print(f"[무음 보정] {name} 구간 {item['segment']} {edge}: {item['from']:.2f} → {item['to']:.2f}")
+            else:
+                print(f"[무음 경고] {name} 구간 {item['segment']} {edge} {item['from']:.2f}: {item['reason']}",
+                      file=sys.stderr)
 
     output.mkdir(parents=True, exist_ok=False)
     png = work / "renders" / args.job
     png.mkdir(parents=True, exist_ok=False)
+    snapped_plan = png / "plan.snapped.json"
+    snapped_plan.write_text(json.dumps(plan, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    (output / "boundary_snap.json").write_text(
+        json.dumps(snap_reports, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     env = os.environ | {
-        "SHORTS_PLAN": str(plan_path), "SHORTS_SOURCE": str(source),
+        "SHORTS_PLAN": str(snapped_plan), "SHORTS_SOURCE": str(source),
         "SHORTS_WORK": str(work), "SHORTS_OUTPUT": str(output),
         "SHORTS_PNG": str(png), "SHORTS_DRAFTS": str(output / "capcut_drafts"),
     }
