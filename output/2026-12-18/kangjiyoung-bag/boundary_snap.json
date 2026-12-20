@@ -1,0 +1,147 @@
+{
+  "s1_glasses": [
+    {
+      "segment": 0,
+      "edge": "start",
+      "from": 152.38,
+      "to": 152.349,
+      "status": "moved"
+    },
+    {
+      "segment": 0,
+      "edge": "end",
+      "from": 155.64,
+      "to": 155.5,
+      "status": "moved"
+    },
+    {
+      "segment": 1,
+      "edge": "start",
+      "from": 155.7,
+      "to": 155.691,
+      "status": "moved"
+    },
+    {
+      "segment": 1,
+      "edge": "end",
+      "from": 160.65,
+      "to": 160.592,
+      "status": "moved"
+    },
+    {
+      "segment": 2,
+      "edge": "start",
+      "from": 167.62,
+      "to": 167.64,
+      "status": "moved"
+    },
+    {
+      "segment": 2,
+      "edge": "end",
+      "from": 169.52,
+      "to": 169.542,
+      "status": "moved"
+    },
+    {
+      "segment": 3,
+      "edge": "start",
+      "from": 171.75,
+      "to": 171.814,
+      "status": "moved"
+    },
+    {
+      "segment": 3,
+      "edge": "end",
+      "from": 175.45,
+      "to": 175.69,
+      "status": "moved"
+    },
+    {
+      "segment": 4,
+      "edge": "start",
+      "from": 179.45,
+      "to": 179.47,
+      "status": "moved"
+    },
+    {
+      "segment": 5,
+      "edge": "end",
+      "from": 184.2,
+      "to": 184.273,
+      "status": "moved"
+    }
+  ],
+  "s2_choco": [
+    {
+      "segment": 0,
+      "edge": "start",
+      "from": 789.08,
+      "to": 789.12,
+      "status": "moved"
+    },
+    {
+      "segment": 0,
+      "edge": "end",
+      "from": 795.85,
+      "to": 795.93,
+      "status": "moved"
+    },
+    {
+      "segment": 1,
+      "edge": "start",
+      "from": 770.3,
+      "to": 770.291,
+      "status": "moved"
+    },
+    {
+      "segment": 1,
+      "edge": "end",
+      "from": 773.2,
+      "to": 773.353,
+      "status": "moved"
+    },
+    {
+      "segment": 2,
+      "edge": "start",
+      "from": 775.45,
+      "to": 775.6,
+      "status": "moved"
+    },
+    {
+      "segment": 2,
+      "edge": "end",
+      "from": 780.02,
+      "to": 780.057,
+      "status": "moved"
+    },
+    {
+      "segment": 3,
+      "edge": "start",
+      "from": 783.38,
+      "to": 783.219,
+      "status": "moved"
+    },
+    {
+      "segment": 4,
+      "edge": "end",
+      "from": 786.4,
+      "to": 786.4,
+      "status": "warning",
+      "reason": "가까운 무음을 찾지 못함(배경음·빠른 말일 수 있음)"
+    },
+    {
+      "segment": 5,
+      "edge": "start",
+      "from": 803.33,
+      "to": 803.336,
+      "status": "moved"
+    },
+    {
+      "segment": 7,
+      "edge": "end",
+      "from": 808.25,
+      "to": 808.2,
+      "status": "moved"
+    }
+  ]
+}

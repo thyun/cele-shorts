@@ -1,0 +1,46 @@
+{
+  "s1_squishy": [
+    {
+      "segment": 0,
+      "edge": "start",
+      "from": 730.02,
+      "to": 730.047,
+      "status": "moved"
+    },
+    {
+      "segment": 1,
+      "edge": "end",
+      "from": 737.75,
+      "to": 737.721,
+      "status": "moved"
+    },
+    {
+      "segment": 2,
+      "edge": "start",
+      "from": 719.47,
+      "to": 719.5,
+      "status": "moved"
+    },
+    {
+      "segment": 2,
+      "edge": "end",
+      "from": 728.1,
+      "to": 728.18,
+      "status": "moved"
+    },
+    {
+      "segment": 3,
+      "edge": "start",
+      "from": 739.16,
+      "to": 738.658,
+      "status": "moved"
+    },
+    {
+      "segment": 4,
+      "edge": "end",
+      "from": 747.75,
+      "to": 748.302,
+      "status": "moved"
+    }
+  ]
+}

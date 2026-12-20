@@ -1,0 +1,531 @@
+{
+  "cloud_draft_cover": false,
+  "cloud_draft_sync": false,
+  "cloud_package_completed_time": "",
+  "draft_cloud_capcut_purchase_info": "",
+  "draft_cloud_last_action_download": false,
+  "draft_cloud_package_type": "",
+  "draft_cloud_purchase_info": "",
+  "draft_cloud_template_id": "",
+  "draft_cloud_tutorial_info": "",
+  "draft_cloud_videocut_purchase_info": "",
+  "draft_cover": "draft_cover.jpg",
+  "draft_deeplink_url": "",
+  "draft_enterprise_info": {
+    "draft_enterprise_extra": "",
+    "draft_enterprise_id": "",
+    "draft_enterprise_name": "",
+    "enterprise_material": []
+  },
+  "draft_fold_path": "/Users/thyun/Desktop/workspace/cele-shorts/output/2026-12-18/alldayproject-w/capcut_drafts/s1_squishy",
+  "draft_has_unfinished_aigc_video_effect": false,
+  "draft_id": "7AEBEB70-4FE6-420B-B678-4AFC9D5B4B0D",
+  "draft_is_ae_produce": false,
+  "draft_is_ai_packaging_used": false,
+  "draft_is_ai_shorts": false,
+  "draft_is_ai_translate": false,
+  "draft_is_article_video_draft": false,
+  "draft_is_cloud_temp_draft": false,
+  "draft_is_from_deeplink": "false",
+  "draft_is_infinite_canvas_draft": false,
+  "draft_is_invisible": false,
+  "draft_is_pippit_draft": false,
+  "draft_is_web_article_video": false,
+  "draft_materials": [
+    {
+      "type": 0,
+      "value": [
+        {
+          "ai_group_type": "",
+          "create_time": 1795721949,
+          "duration": 5125000,
+          "enter_from": 0,
+          "extra_info": "example.mp4",
+          "file_Path": "/Applications/CapCut.app/Contents/MacOS/../Resources/oobe/example.mp4",
+          "height": 432,
+          "id": "d01d772f-7e9e-4d69-900f-d01d7a46190a",
+          "import_time": 1796043446,
+          "import_time_ms": 1796043445958437,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "video",
+          "roughcut_time_range": {
+            "duration": 5125000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 818
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081794,
+          "duration": 948000,
+          "enter_from": 0,
+          "extra_info": "015_띠링.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/015_띠링.mp3",
+          "height": 0,
+          "id": "b391a12a-429c-4fd2-b642-a9301f3cb09c",
+          "import_time": 1796374519,
+          "import_time_ms": 1796374517507346,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 948000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081794,
+          "duration": 1306000,
+          "enter_from": 0,
+          "extra_info": "026_띠딩2.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/026_띠딩2.mp3",
+          "height": 0,
+          "id": "9716c3b6-46ab-4cb9-896c-13efa3925f53",
+          "import_time": 1796374520,
+          "import_time_ms": 1796374517512180,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 1306000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081794,
+          "duration": 1814000,
+          "enter_from": 0,
+          "extra_info": "033_와우.wav",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/033_와우.wav",
+          "height": 0,
+          "id": "78f9f40f-8b3e-4c95-839d-8226918add7d",
+          "import_time": 1796374521,
+          "import_time_ms": 1796374517512815,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 1814000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081794,
+          "duration": 2429000,
+          "enter_from": 0,
+          "extra_info": "036_뾰로롱.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/036_뾰로롱.mp3",
+          "height": 0,
+          "id": "5f3f65c5-4763-4584-984e-da757f05776a",
+          "import_time": 1796374522,
+          "import_time_ms": 1796374517513130,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 2429000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081794,
+          "duration": 1131000,
+          "enter_from": 0,
+          "extra_info": "055_뜨헉.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/055_뜨헉.mp3",
+          "height": 0,
+          "id": "4f7adfa1-2809-4c13-905c-6206f6601002",
+          "import_time": 1796374523,
+          "import_time_ms": 1796374517513538,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 1131000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081794,
+          "duration": 2011000,
+          "enter_from": 0,
+          "extra_info": "056_띠동띠동(물음표).mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/056_띠동띠동(물음표).mp3",
+          "height": 0,
+          "id": "b105aca0-46bd-414d-85bc-a7b2981c9a64",
+          "import_time": 1796374524,
+          "import_time_ms": 1796374517514052,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 2011000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081794,
+          "duration": 3375000,
+          "enter_from": 0,
+          "extra_info": "061_뾰로로롱 (하프).mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/061_뾰로로롱 (하프).mp3",
+          "height": 0,
+          "id": "f5135bf6-5fd8-48db-afa7-f5f332f13abd",
+          "import_time": 1796374525,
+          "import_time_ms": 1796374517514336,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 3375000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081794,
+          "duration": 1651000,
+          "enter_from": 0,
+          "extra_info": "065_삐처리할때 (욕가리는).mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/065_삐처리할때 (욕가리는).mp3",
+          "height": 0,
+          "id": "3b93f91b-4135-4bb5-b6b0-06370f98edd2",
+          "import_time": 1796374526,
+          "import_time_ms": 1796374517514582,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 1651000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081794,
+          "duration": 9560000,
+          "enter_from": 0,
+          "extra_info": "068_슬픈음악배경.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/068_슬픈음악배경.mp3",
+          "height": 0,
+          "id": "72eaffd3-5134-44ec-9f7e-7433b7df60c1",
+          "import_time": 1796374527,
+          "import_time_ms": 1796374517514785,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 9560000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081794,
+          "duration": 9120000,
+          "enter_from": 0,
+          "extra_info": "069_슬픈음악배경2.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/069_슬픈음악배경2.mp3",
+          "height": 0,
+          "id": "53b06f0b-279a-4b83-91cf-375c0f786720",
+          "import_time": 1796374528,
+          "import_time_ms": 1796374517515025,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 9120000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081794,
+          "duration": 1080000,
+          "enter_from": 0,
+          "extra_info": "070_휘익.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/070_휘익.mp3",
+          "height": 0,
+          "id": "2fc65fab-66a7-451d-8c29-a7a085b6eacb",
+          "import_time": 1796374529,
+          "import_time_ms": 1796374517515729,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 1080000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081794,
+          "duration": 1253000,
+          "enter_from": 0,
+          "extra_info": "071_쉭.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/071_쉭.mp3",
+          "height": 0,
+          "id": "f7384ab1-adb2-4716-90ea-a65854334dad",
+          "import_time": 1796374530,
+          "import_time_ms": 1796374517516251,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 1253000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081795,
+          "duration": 666000,
+          "enter_from": 0,
+          "extra_info": "094_헉.wav",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/094_헉.wav",
+          "height": 0,
+          "id": "380a13fd-ffb1-4958-8dc0-4d0e4d0642b7",
+          "import_time": 1796374531,
+          "import_time_ms": 1796374517516621,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 666000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081795,
+          "duration": 1296000,
+          "enter_from": 0,
+          "extra_info": "100_허얽!.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/100_허얽!.mp3",
+          "height": 0,
+          "id": "db1f30d4-0f26-4ccb-8c07-c6828168510e",
+          "import_time": 1796374532,
+          "import_time_ms": 1796374517516893,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 1296000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796081795,
+          "duration": 18024000,
+          "enter_from": 0,
+          "extra_info": "119_축복 배경음.mp3",
+          "file_Path": "/Users/thyun/Desktop/쇼핑쇼츠/01 연예인 쇼핑쇼츠-승리샘/효과음/119_축복 배경음.mp3",
+          "height": 0,
+          "id": "d0169d65-1c6e-4fb5-a55c-af4b1057329a",
+          "import_time": 1796374533,
+          "import_time_ms": 1796374517517128,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "music",
+          "roughcut_time_range": {
+            "duration": 18024000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 0
+        },
+        {
+          "ai_group_type": "",
+          "create_time": 1796538451,
+          "duration": 538246000,
+          "enter_from": 0,
+          "extra_info": "long.mp4",
+          "file_Path": "/Users/thyun/Desktop/workspace/cele-shorts/work/2026-12-06/parkjihyun-mc/long.mp4",
+          "height": 1080,
+          "id": "ee3da089-c100-4b0c-82fd-bd5c352e3d8c",
+          "import_time": 1796565346,
+          "import_time_ms": 1796565345771433,
+          "item_source": 1,
+          "material_color_tag": "",
+          "md5": "",
+          "metetype": "video",
+          "roughcut_time_range": {
+            "duration": 538246000,
+            "start": 0
+          },
+          "sub_time_range": {
+            "duration": -1,
+            "start": -1
+          },
+          "type": 0,
+          "width": 1920
+        }
+      ]
+    },
+    {
+      "type": 1,
+      "value": []
+    },
+    {
+      "type": 2,
+      "value": []
+    },
+    {
+      "type": 3,
+      "value": []
+    },
+    {
+      "type": 6,
+      "value": []
+    },
+    {
+      "type": 7,
+      "value": []
+    },
+    {
+      "type": 8,
+      "value": []
+    }
+  ],
+  "draft_materials_copied_info": [],
+  "draft_name": "s1_squishy",
+  "draft_need_rename_folder": false,
+  "draft_new_version": "",
+  "draft_removable_storage_device": "",
+  "draft_root_path": "/Users/thyun/Desktop/workspace/cele-shorts/output/2026-12-18/alldayproject-w/capcut_drafts",
+  "draft_segment_extra_info": [],
+  "draft_timeline_materials_size_": 54578,
+  "draft_type": "",
+  "draft_web_article_video_enter_from": "",
+  "pippit_avatar_url": "",
+  "pippit_extra_info": "",
+  "pippit_id": "",
+  "pippit_user_name": "",
+  "tm_draft_cloud_completed": "",
+  "tm_draft_cloud_entry_id": -1,
+  "tm_draft_cloud_modified": 0,
+  "tm_draft_cloud_parent_entry_id": -1,
+  "tm_draft_cloud_space_id": -1,
+  "tm_draft_cloud_user_id": -1,
+  "tm_draft_create": 1797592010727396,
+  "tm_draft_modified": 1797592010727396,
+  "tm_draft_removed": 0,
+  "tm_duration": 21665000
+}

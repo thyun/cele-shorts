@@ -1,0 +1,46 @@
+{
+  "s1_book": [
+    {
+      "segment": 0,
+      "edge": "start",
+      "from": 113.25,
+      "to": 113.3,
+      "status": "moved"
+    },
+    {
+      "segment": 0,
+      "edge": "end",
+      "from": 115.15,
+      "to": 115.209,
+      "status": "moved"
+    },
+    {
+      "segment": 1,
+      "edge": "start",
+      "from": 118.45,
+      "to": 118.5,
+      "status": "moved"
+    },
+    {
+      "segment": 1,
+      "edge": "end",
+      "from": 121.97,
+      "to": 121.999,
+      "status": "moved"
+    },
+    {
+      "segment": 2,
+      "edge": "start",
+      "from": 127.12,
+      "to": 127.15,
+      "status": "moved"
+    },
+    {
+      "segment": 3,
+      "edge": "end",
+      "from": 135.65,
+      "to": 135.6,
+      "status": "moved"
+    }
+  ]
+}

@@ -93,7 +93,16 @@
           "note": "영상은 fullframe-v3 s1과 같음. 아연 편 게시본. 미게시"
         }
       ],
-      "remaining": "커플 괄사(2:54~3:15, 1단계 추천 2번·미렌더), 보조배터리 추천 '할아버지'(8:15~8:28), 한교동 '규동'(7:08~7:25)"
+      "remaining": "커플 괄사(2:54~3:15, 1단계 추천 2번·미렌더), 보조배터리 추천 '할아버지'(8:15~8:28), 한교동 '규동'(7:08~7:25)",
+      "outlier": {
+        "ratio": 11.59,
+        "views": 1013935,
+        "neighbor_median": 87500.0,
+        "checked_on": "2026-12-18",
+        "method": "같은 채널 롱폼 업로드 목록(videos 탭)에서 원본 앞뒤 15개 영상 조회수 중앙값 대비",
+        "provisional": false,
+        "age_days": 101
+      }
     },
     {
       "celebrity": "카리나",
@@ -111,7 +120,16 @@
       "history": [
         "batch3_viral_2026_12_10"
       ],
-      "upload_date": "2026-11-11"
+      "upload_date": "2026-11-11",
+      "outlier": {
+        "ratio": 37.36,
+        "views": 100863,
+        "neighbor_median": 2700,
+        "checked_on": "2026-12-18",
+        "method": "같은 채널 롱폼 업로드 목록(videos 탭)에서 원본 앞뒤 15개 영상 조회수 중앙값 대비",
+        "provisional": false,
+        "age_days": 37
+      }
     },
     {
       "celebrity": "ITZY 유나",
@@ -122,14 +140,24 @@
       "views": "5만 (2026-12-07 게시)",
       "license": "표준",
       "sponsorship": "카카오톡 선물하기 협찬",
-      "status": "후보",
+      "status": "발견",
       "points": "카카오톡 선물하기 협찬, 단독 상품 위주라 제휴 태그 어려움. 예지가 준 핫팩 물주머니(7:04~7:31)만 가능성",
       "found_on": "2026-12-10",
       "batch": "batch3_viral_2026_12_10",
       "history": [
         "batch3_viral_2026_12_10"
       ],
-      "upload_date": "2026-12-07"
+      "upload_date": "2026-12-07",
+      "outlier": {
+        "ratio": 0.21,
+        "views": 59462,
+        "neighbor_median": 278000.0,
+        "checked_on": "2026-12-18",
+        "method": "같은 채널 롱폼 업로드 목록(videos 탭)에서 원본 앞뒤 15개 영상 조회수 중앙값 대비",
+        "provisional": true,
+        "age_days": 11
+      },
+      "status_note": "2026-12-18 사용자 결정: outlier 배수 0.2(게시 11일, 잠정)라 발견으로 내림. 2027-01-06 이후 다시 재서 판단"
     },
     {
       "celebrity": "송혜교",
@@ -331,7 +359,16 @@
           "published": false
         }
       ],
-      "remaining": "2026-12-17 1단계 미승인: 줄 이어폰 정리법(10:24~10:48), 고릴라 자석 병따개(7:45~8:13). 대안: 일본 볼펜(도연 선물), 헤어밴드, 아이패드"
+      "remaining": "2026-12-17 1단계 미승인: 줄 이어폰 정리법(10:24~10:48), 고릴라 자석 병따개(7:45~8:13). 대안: 일본 볼펜(도연 선물), 헤어밴드, 아이패드",
+      "outlier": {
+        "ratio": 5.58,
+        "views": 789424,
+        "neighbor_median": 141500.0,
+        "checked_on": "2026-12-18",
+        "method": "같은 채널 롱폼 업로드 목록(videos 탭)에서 원본 앞뒤 15개 영상 조회수 중앙값 대비",
+        "provisional": false,
+        "age_days": 355
+      }
     },
     {
       "celebrity": "이수지",
@@ -341,7 +378,7 @@
       "duration": "9:02",
       "views": "46.5만 / 댓글 326(2026-12-15 확인)",
       "license": "표준(yt-dlp license 필드 비어 있음, CC BY 표기 없음)",
-      "status": "후보",
+      "status": "사용",
       "points": "의외의 물건이 나올 때마다 웃긴 반응",
       "note": "코미디 톤이라 반응은 좋지만 제품 소개가 짧고 빠름. 0:32 '샤넬에서 구입하면 주시는 가방 … 브라저와 팬티'는 웃기지만 제품 소재 아님. 게시 1년 이상.",
       "found_on": "2026-12-06",
@@ -405,7 +442,18 @@
       ],
       "demand_signal": "기존 기록: 경쟁 쇼츠 약 6개(최고 약 1.5만). 이수지 다른 왓츠인마이백(브알라) 21.2만",
       "competition": "약 6개(최고 약 1.5만, 2026-12-06 기록). 이번 검색에서 추가 확인은 못함",
-      "reviewed_on": "2026-12-15"
+      "reviewed_on": "2026-12-15",
+      "stage1": "work/2026-12-18/leesuji-bazaar/stage1.json (2026-12-18): 추천 s1_book(삶으로 다시 떠오르기·매니저 반응). 펜·선글라스 조건부 대안",
+      "used": "output/2026-12-18/leesuji-bazaar s1_book 렌더(2026-12-18, 미게시). 남은 장면: 얼룩 제거 펜(제품 미식별), 커플 선글라스(조건부 대안)",
+      "outlier": {
+        "ratio": 4.85,
+        "views": 465180,
+        "neighbor_median": 96000.0,
+        "checked_on": "2026-12-18",
+        "method": "같은 채널 롱폼 업로드 목록(videos 탭)에서 원본 앞뒤 15개 영상 조회수 중앙값 대비",
+        "provisional": false,
+        "age_days": 443
+      }
     },
     {
       "celebrity": "화사",
@@ -480,7 +528,16 @@
       ],
       "demand_signal": "화사 마이보그 인마이백 525만, 마리끌레르 31만(같은 인물 수요). 같은 원본 쇼츠는 못 찾음(2026-12-15)",
       "competition": "같은 원본 쇼츠 검색 결과 없음(2026-12-15)",
-      "reviewed_on": "2026-12-15"
+      "reviewed_on": "2026-12-15",
+      "outlier": {
+        "ratio": 1.87,
+        "views": 210789,
+        "neighbor_median": 112500.0,
+        "checked_on": "2026-12-18",
+        "method": "같은 채널 롱폼 업로드 목록(videos 탭)에서 원본 앞뒤 15개 영상 조회수 중앙값 대비",
+        "provisional": false,
+        "age_days": 338
+      }
     },
     {
       "celebrity": "원희",
@@ -554,7 +611,16 @@
       ],
       "demand_signal": "원희 본인 채널 뷰티 ASMR 382만(같은 인물 수요). 원희 추천템 따라 써본 영상 8.4천(2026-12-15 검색)",
       "competition": "같은 원본 쇼츠 검색 결과 없음(2026-12-15)",
-      "reviewed_on": "2026-12-15"
+      "reviewed_on": "2026-12-15",
+      "outlier": {
+        "ratio": 4.16,
+        "views": 468171,
+        "neighbor_median": 112500.0,
+        "checked_on": "2026-12-18",
+        "method": "같은 채널 롱폼 업로드 목록(videos 탭)에서 원본 앞뒤 15개 영상 조회수 중앙값 대비",
+        "provisional": false,
+        "age_days": 335
+      }
     },
     {
       "celebrity": "백예린",
@@ -586,7 +652,7 @@
       "title": "강지영 직접 산 17가지",
       "url": "https://www.youtube.com/watch?v=D_VoEP4dLGY",
       "views": "63.2만 / 댓글 154(2026-12-15 확인)",
-      "status": "후보",
+      "status": "사용",
       "note": "PD와 주고받는 장면이 많음. 9:01 향수 '알려주지 않을 거예요'가 가장 강한 도입이지만 제품 식별·제휴가 막힘. 쇼핑 연결은 다크 초콜릿·팩트가 현실적. 알레르기 약봉지 구간(6:49~)은 의약품이라 사용 금지.",
       "found_on": "2026-12-06",
       "batch": "scout_2026_12_15_discovery_review",
@@ -678,7 +744,18 @@
       ],
       "demand_signal": "원본 63.2만(구독자 17.7만 채널). 같은 채널 셔츠 영상 60.2만. 같은 원본 쇼츠는 못 찾음(2026-12-15)",
       "competition": "같은 원본 쇼츠 검색 결과 없음(2026-12-15)",
-      "reviewed_on": "2026-12-15"
+      "reviewed_on": "2026-12-15",
+      "stage1": "work/2026-12-18/kangjiyoung-bag/stage1.json (2026-12-18): 추천 s1_glasses(알 없는 안경), s2_choco(비바니 100% 다크). 아로마 오일·향수·팩트 제외",
+      "used": "output/2026-12-18/kangjiyoung-bag s1_glasses·s2_choco 렌더(2026-12-18, 미게시)",
+      "outlier": {
+        "ratio": 1.32,
+        "views": 635751,
+        "neighbor_median": 483000.0,
+        "checked_on": "2026-12-18",
+        "method": "같은 채널 롱폼 업로드 목록(videos 탭)에서 원본 앞뒤 15개 영상 조회수 중앙값 대비",
+        "provisional": false,
+        "age_days": 136
+      }
     },
     {
       "celebrity": "최화정",
@@ -805,7 +882,16 @@
           "output": "output/2026-12-16/choihwajung-gift-v3-2/s1_peeler.mp4",
           "note": "v3는 첫 렌더(그래픽 조각), 게시 후보는 v3-2. 사연 확인 work/2026-12-16/choihwajung-gift-v3-2/peeler_story.md"
         }
-      ]
+      ],
+      "outlier": {
+        "ratio": 1.77,
+        "views": 1254028,
+        "neighbor_median": 708500.0,
+        "checked_on": "2026-12-18",
+        "method": "같은 채널 롱폼 업로드 목록(videos 탭)에서 원본 앞뒤 15개 영상 조회수 중앙값 대비",
+        "provisional": true,
+        "age_days": 22
+      }
     },
     {
       "celebrity": "ILLIT",
@@ -840,7 +926,7 @@
       "upload_date": "2025-12-30",
       "duration": "15:46",
       "views": "48.4만 / 댓글 470(2026-12-15 확인)",
-      "status": "후보",
+      "status": "사용",
       "note": "3~4명이 함께 나와 크롭 판단 필요. 말랑이 장면이 대화형으로 가장 강함. 마사지 바·괄사 반지는 애니 괄사 소재와 겹침. 마지막 '쓸없선' 교환식(12:54~)은 반응 위주로 약함. 게시 약 1년.",
       "found_on": "2026-12-09",
       "batch": "scout_2026_12_15_discovery_review",
@@ -904,7 +990,18 @@
       ],
       "demand_signal": "같은 그룹 애니 반지괄사 쇼츠 1,003만(경쟁 채널, 2026-12-10 리서치). 우리 채널 올데프 영서 쇼츠(12-06)는 92회였으나 채널 노출 초기라 소재 탓으로 단정 못함",
       "competition": "같은 원본 쇼츠 검색 결과 없음(2026-12-15)",
-      "reviewed_on": "2026-12-15"
+      "reviewed_on": "2026-12-15",
+      "outlier": {
+        "ratio": 4.31,
+        "views": 484793,
+        "neighbor_median": 112500.0,
+        "checked_on": "2026-12-18",
+        "method": "같은 채널 롱폼 업로드 목록(videos 탭)에서 원본 앞뒤 15개 영상 조회수 중앙값 대비",
+        "provisional": false,
+        "age_days": 353
+      },
+      "stage1": "work/2026-12-18/alldayproject-w/stage1.json (2026-12-18): 추천 s1_squishy(애니가 영서 말랑이를 부러워해 산 이야기), s2_gua(화보 전날 스팸→반지 괄사, 경쟁 1,003만과 같은 장면 가능성)",
+      "used": "output/2026-12-18/alldayproject-w s1_squishy 렌더(2026-12-18, 미게시). 남은 장면: s2_gua 반지 괄사(경쟁 1,003만과 같은 장면 가능성으로 보류), 키링 카메라(조건부 대안)"
     },
     {
       "celebrity": "더보이즈",
@@ -950,7 +1047,17 @@
         "batch1_whats_in_my_bag",
         "batch3_viral_2026_12_10"
       ],
-      "upload_date": "2026-11-27"
+      "upload_date": "2026-11-27",
+      "discarded": "2026-12-18 사용자 결정: 렌더 결과가 약하다고 보고 게시하지 않고 폐기",
+      "outlier": {
+        "ratio": 4.22,
+        "views": 417367,
+        "neighbor_median": 99000,
+        "checked_on": "2026-12-18",
+        "method": "같은 채널 롱폼 업로드 목록(videos 탭)에서 원본 앞뒤 15개 영상 조회수 중앙값 대비",
+        "provisional": true,
+        "age_days": 21
+      }
     },
     {
       "celebrity": "로제",
@@ -988,7 +1095,16 @@
       "history": [
         "batch1_whats_in_my_bag"
       ],
-      "upload_date": "2026-09-02"
+      "upload_date": "2026-09-02",
+      "outlier": {
+        "ratio": 4.84,
+        "views": 702248,
+        "neighbor_median": 145000.0,
+        "checked_on": "2026-12-18",
+        "method": "같은 채널 롱폼 업로드 목록(videos 탭)에서 원본 앞뒤 15개 영상 조회수 중앙값 대비",
+        "provisional": false,
+        "age_days": 107
+      }
     },
     {
       "celebrity": "사나",
@@ -1019,7 +1135,16 @@
       "history": [
         "batch1_whats_in_my_bag"
       ],
-      "upload_date": "2026-07-14"
+      "upload_date": "2026-07-14",
+      "outlier": {
+        "ratio": 4.33,
+        "views": 395983,
+        "neighbor_median": 91500.0,
+        "checked_on": "2026-12-18",
+        "method": "같은 채널 롱폼 업로드 목록(videos 탭)에서 원본 앞뒤 15개 영상 조회수 중앙값 대비",
+        "provisional": false,
+        "age_days": 157
+      }
     },
     {
       "celebrity": "박지현",
@@ -1047,7 +1172,16 @@
       "history": [
         "batch1_whats_in_my_bag"
       ],
-      "upload_date": "2026-10-08"
+      "upload_date": "2026-10-08",
+      "outlier": {
+        "ratio": 4.09,
+        "views": 69571,
+        "neighbor_median": 17000.0,
+        "checked_on": "2026-12-18",
+        "method": "같은 채널 롱폼 업로드 목록(videos 탭)에서 원본 앞뒤 15개 영상 조회수 중앙값 대비",
+        "provisional": false,
+        "age_days": 71
+      }
     },
     {
       "celebrity": "리노 (스트레이 키즈)",
@@ -1079,7 +1213,16 @@
       "history": [
         "batch1_whats_in_my_bag"
       ],
-      "upload_date": "2026-04-20"
+      "upload_date": "2026-04-20",
+      "outlier": {
+        "ratio": 36.83,
+        "views": 147316,
+        "neighbor_median": 4000.0,
+        "checked_on": "2026-12-18",
+        "method": "같은 채널 롱폼 업로드 목록(videos 탭)에서 원본 앞뒤 15개 영상 조회수 중앙값 대비",
+        "provisional": false,
+        "age_days": 242
+      }
     },
     {
       "celebrity": "지효",
@@ -1100,7 +1243,16 @@
         "batch1_whats_in_my_bag",
         "batch3_viral_2026_12_10"
       ],
-      "upload_date": "2026-10-08"
+      "upload_date": "2026-10-08",
+      "outlier": {
+        "ratio": 3.0,
+        "views": 297260,
+        "neighbor_median": 99000.0,
+        "checked_on": "2026-12-18",
+        "method": "같은 채널 롱폼 업로드 목록(videos 탭)에서 원본 앞뒤 15개 영상 조회수 중앙값 대비",
+        "provisional": false,
+        "age_days": 71
+      }
     },
     {
       "celebrity": "고소영",
@@ -1127,7 +1279,16 @@
       "batch": "batch2_christmas_season",
       "history": [
         "batch2_christmas_season 추천 1순위"
-      ]
+      ],
+      "outlier": {
+        "ratio": 0.68,
+        "views": 408019,
+        "neighbor_median": 601000.0,
+        "checked_on": "2026-12-18",
+        "method": "같은 채널 롱폼 업로드 목록(videos 탭)에서 원본 앞뒤 15개 영상 조회수 중앙값 대비",
+        "provisional": true,
+        "age_days": 10
+      }
     },
     {
       "celebrity": "아사히(트레저)",
@@ -1146,7 +1307,17 @@
       "history": [
         "batch3_viral_2026_12_10"
       ],
-      "upload_date": "2026-11-25"
+      "upload_date": "2026-11-25",
+      "discarded": "2026-12-18 사용자 결정: 렌더 결과가 약하다고 보고 게시하지 않고 폐기",
+      "outlier": {
+        "ratio": 2.31,
+        "views": 228685,
+        "neighbor_median": 99000.0,
+        "checked_on": "2026-12-18",
+        "method": "같은 채널 롱폼 업로드 목록(videos 탭)에서 원본 앞뒤 15개 영상 조회수 중앙값 대비",
+        "provisional": true,
+        "age_days": 23
+      }
     },
     {
       "celebrity": "김희애",
@@ -1165,7 +1336,17 @@
       "history": [
         "batch3_viral_2026_12_10"
       ],
-      "upload_date": "2026-11-24"
+      "upload_date": "2026-11-24",
+      "discarded": "2026-12-18 사용자 결정: 렌더 결과가 약하다고 보고 게시하지 않고 폐기",
+      "outlier": {
+        "ratio": 1.7,
+        "views": 310576,
+        "neighbor_median": 183000.0,
+        "checked_on": "2026-12-18",
+        "method": "같은 채널 롱폼 업로드 목록(videos 탭)에서 원본 앞뒤 15개 영상 조회수 중앙값 대비",
+        "provisional": true,
+        "age_days": 24
+      }
     },
     {
       "celebrity": "안소희",
@@ -1301,7 +1482,16 @@
           "note": "v1~v3(kimnayoung-winter, -v2, -v3)은 마지막 구간 원본 그래픽이 타이틀과 겹친 전체 화면 비교본, 미게시. v4도 미게시"
         }
       ],
-      "remaining": "발 온열기(10:13~10:56, 1단계 추천 2번·미렌더), 안경 세정제 시연(20:03~21:01, 추천 3번·미렌더), 선물 받은 대목(0:29~0:33)"
+      "remaining": "발 온열기(10:13~10:56, 1단계 추천 2번·미렌더), 안경 세정제 시연(20:03~21:01, 추천 3번·미렌더), 선물 받은 대목(0:29~0:33)",
+      "outlier": {
+        "ratio": 1.1,
+        "views": 321099,
+        "neighbor_median": 292000.0,
+        "checked_on": "2026-12-18",
+        "method": "같은 채널 롱폼 업로드 목록(videos 탭)에서 원본 앞뒤 15개 영상 조회수 중앙값 대비",
+        "provisional": true,
+        "age_days": 12
+      }
     },
     {
       "celebrity": "최화정, 김호영",
@@ -1373,7 +1563,16 @@
       "batch": "scout_2026_12_14_gift_talk",
       "history": [
         "scout_2026_12_14_gift_talk"
-      ]
+      ],
+      "outlier": {
+        "ratio": 1.98,
+        "views": 1339374,
+        "neighbor_median": 677000,
+        "checked_on": "2026-12-18",
+        "method": "같은 채널 롱폼 업로드 목록(videos 탭)에서 원본 앞뒤 15개 영상 조회수 중앙값 대비",
+        "provisional": true,
+        "age_days": 15
+      }
     },
     {
       "celebrity": "최화정",
@@ -1459,7 +1658,16 @@
           "published": false
         }
       ],
-      "remaining": "2026-12-17 1단계 미승인: 자라 아이보리 슬링백(8:00~8:28). 예비: 지스튜디오 바라클라바(14:20~14:50)"
+      "remaining": "2026-12-17 1단계 미승인: 자라 아이보리 슬링백(8:00~8:28). 예비: 지스튜디오 바라클라바(14:20~14:50)",
+      "outlier": {
+        "ratio": 1.32,
+        "views": 872063,
+        "neighbor_median": 661000.0,
+        "checked_on": "2026-12-18",
+        "method": "같은 채널 롱폼 업로드 목록(videos 탭)에서 원본 앞뒤 15개 영상 조회수 중앙값 대비",
+        "provisional": false,
+        "age_days": 36
+      }
     },
     {
       "celebrity": "이민정",
@@ -1474,7 +1682,7 @@
       "reuse_ban_check": "설명란에 'Copyright ⓒ 2025 Studio Episode - All Rights Reserved' 저작권 표기만 있고 재사용·재업로드 금지 문구는 없음(2026-12-14 확인)",
       "sponsorship": "설명란 협찬 표기 없음",
       "history_check": "history 조회 결과 사용·생성 이력 없음(2026-12-14)",
-      "status": "후보",
+      "status": "제외",
       "found_on": "2026-12-14",
       "found_by": "shorts-scout",
       "scenes": [
@@ -1514,7 +1722,17 @@
       "batch": "scout_2026_12_14_gift_talk",
       "history": [
         "scout_2026_12_14_gift_talk"
-      ]
+      ],
+      "outlier": {
+        "ratio": 0.26,
+        "views": 99583,
+        "neighbor_median": 380000.0,
+        "checked_on": "2026-12-18",
+        "method": "같은 채널 롱폼 업로드 목록(videos 탭)에서 원본 앞뒤 15개 영상 조회수 중앙값 대비",
+        "provisional": false,
+        "age_days": 122
+      },
+      "status_note": "2026-12-18 사용자 결정: outlier 배수 0.3(채널 이웃 중앙값 대비 1배 미만)이라 후보에서 제외"
     },
     {
       "celebrity": "서은광(BTOB)",
@@ -1529,7 +1747,7 @@
       "reuse_ban_check": "설명란에 재사용·재업로드 금지 문구 없음(2026-12-14 확인)",
       "sponsorship": "설명란 'NO 광고, NO 협찬' 명시",
       "history_check": "history 조회 결과 사용·생성 이력 없음(2026-12-14)",
-      "status": "후보",
+      "status": "제외",
       "found_on": "2026-12-14",
       "found_by": "shorts-scout",
       "scenes": [
@@ -1572,7 +1790,17 @@
       "batch": "scout_2026_12_14_gift_talk",
       "history": [
         "scout_2026_12_14_gift_talk"
-      ]
+      ],
+      "outlier": {
+        "ratio": 0.56,
+        "views": 48275,
+        "neighbor_median": 86000.0,
+        "checked_on": "2026-12-18",
+        "method": "같은 채널 롱폼 업로드 목록(videos 탭)에서 원본 앞뒤 15개 영상 조회수 중앙값 대비",
+        "provisional": false,
+        "age_days": 44
+      },
+      "status_note": "2026-12-18 사용자 결정: outlier 배수 0.6(채널 이웃 중앙값 대비 1배 미만)이라 후보에서 제외"
     },
     {
       "celebrity": "박명수",
