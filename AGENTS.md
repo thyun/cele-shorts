@@ -47,7 +47,7 @@
 
 - 중앙 레퍼런스·사용 이력은 `.env`의 MySQL(`shorts_source_uses`, `shorts_generations` 테이블)에 YouTube 영상 ID 기준으로 누적한다. 테이블은 `shorts/history.py`의 `connect()`가 없으면 생성한다. 작업 전 `python3 shorts/cli.py history --url '유튜브 URL'`로 기존 사용을 조회한다. 기존 `references/history.json`은 2026-11-24에 `history --import-json`으로 DB에 가져온 뒤 삭제했다. 조사·준비·제목 참고와 실제 제작 이력은 구분하며, 미게시를 게시 완료로 추정하지 않는다.
 - 찾아 둔 원본 소재 목록은 `references/references.json`의 `sources` 한 목록에 둔다(2026-12-09 요청, 2026-12-10 통합). 상태는 `발견`(제목·조회수만 확인) → `후보`(소재 카드 완료) → `1단계`(편집자가 다운로드·1단계 보고) → `사용`(렌더) 또는 `제외`다. 새 소재를 고를 때 먼저 읽고, 상태가 바뀌면 해당 항목의 `status`·`used`를 갱신한다. 사용 여부는 이력 DB로 다시 확인한다.
-- 소재 목록을 사용자에게 보여줄 때(2026-12-10·11 요청): 상태별(`후보` → `1단계` → `발견` → `사용` → `제외`)로 나눈 표에 `#`·인물·원본·채널·게시일·조회수(`사용`은 사용 내역)를 넣는다. 원본 제목에는 원본 영상 URL을 마크다운 링크로 단다. 게시일은 `upload_date`(YYYY-MM-DD)를 쓰고, 비어 있으면 `yt-dlp --skip-download --print upload_date`로 확인해 `references.json`에 채운 뒤 표시한다. 파일에 없는 채널명 등은 추정해 넣지 않는다.
+- 소재 목록을 사용자에게 보여줄 때(2026-12-10·11 요청): 상태별(`후보` → `1단계` → `발견` → `사용` → `제외`)로 나눈 표에 `#`·인물·원본·채널·게시일·조회수(`사용`은 사용 내역)·outlier 배수를 넣는다. 배수는 `outlier.ratio`를 `4.2배`처럼 소수 첫째 자리까지 쓰고, `provisional: true`면 `(잠정)`을 붙이며, 값이 없으면 `미측정`으로 둔다(2026-12-20 요청). 원본 제목에는 원본 영상 URL을 마크다운 링크로 단다. 게시일은 `upload_date`(YYYY-MM-DD)를 쓰고, 비어 있으면 `yt-dlp --skip-download --print upload_date`로 확인해 `references.json`에 채운 뒤 표시한다. 파일에 없는 채널명 등은 추정해 넣지 않는다.
 - 리서치 보고서는 `references/research/`에 둔다.
 - 새 편집안에는 `source_url`, `source_title`, 작업에 실제 참고한 영상 목록 `references`(url·title·channel·format)를 기록한다. 렌더 성공 후 CLI가 사용 구간·작업명·결과 경로를 자동 기록한다. 같은 원본의 다른 구간이나 수정본도 별도 작업으로 남긴다. 독립 심사를 요청받아 실행한 경우에만 `shorts/history.py`의 `record_generation`으로 심사 상태를 갱신한다.
 - 각 작업은 `work/YYYY-MM-DD/작업명/`과 `output/YYYY-MM-DD/작업명/`에 둔다. 같은 날짜에도 다른 작업명을 사용해 덮어쓰지 않는다.
