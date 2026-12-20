@@ -5,7 +5,7 @@ import sys
 import uuid
 import pycapcut as cc
 from pycapcut import trange, tim
-from title_style import highlight_color, title_ranges
+from title_style import title_ranges
 import captions as caption_fx
 import layout
 from narration import narration_clips, narration_cues, volume_pieces
@@ -170,7 +170,7 @@ for s in SHORTS:
     script.add_segment(title, "title")
     layout.capcut_font(script.materials.texts[-1], italic=True)
     color_ranges(script, len(s["title"]),
-                 [(a, b, highlight_color(s)) for a, b in title_ranges(s)])
+                 title_ranges(s))
 
     source = cc.TextSegment(
         f"출처: {s['source']}", trange(tim(f"{base_start}s"), tim(f"{base_total-base_start}s")),

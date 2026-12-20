@@ -3,7 +3,7 @@ from PIL import Image, ImageDraw
 import layout
 from layout import W, H, font, CAPTION_SIZE, CAPTION_STROKE, CAPTION_Y
 import captions as caption_fx
-from title_style import highlight_color, title_parts
+from title_style import title_parts
 from narration import narration_clips, narration_cues
 from crop import frame_height, segment_crop, source_dimensions
 with open(os.environ["SHORTS_PLAN"], encoding="utf-8") as plan_file:
@@ -71,10 +71,10 @@ def title_png(path, short):
         x = (W - sd.textlength(line, font=f)) / 2
         sd.text((x, band / 2), line, font=f, fill="white", stroke_width=stroke,
                 stroke_fill="black", anchor="lm")
-        for start, end in spans:
+        for start, end, color in spans:
             pos = x + sd.textlength(line[:start], font=f)
             sd.text((pos, band / 2), line[start:end], font=f,
-                    fill=tuple(round(c * 255) for c in highlight_color(short)),
+                    fill=tuple(round(c * 255) for c in color),
                     stroke_width=stroke, stroke_fill="black", anchor="lm")
         # CapCut's italic: lean right about the line's centre.
         t = layout.TITLE_ITALIC
