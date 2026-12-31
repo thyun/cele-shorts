@@ -1,0 +1,291 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  }, {
+    "mhModeHint": 2,
+    "juJustifCode": 0,
+    "sdScrollDir": 3
+  } ],
+  "wpWinPositions": [ {
+  
+  }, {
+    "apPoint": 6,
+    "ahHorPos": 20,
+    "avVerPos": 100,
+    "rcRows": 2,
+    "ccCols": 40
+  } ],
+  "events": [ {
+    "tStartMs": 0,
+    "dDurationMs": 24945,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 39,
+    "dDurationMs": 4321,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "같은"
+    }, {
+      "utf8": " 노래라도",
+      "tOffsetMs": 161
+    }, {
+      "utf8": " 여러",
+      "tOffsetMs": 720
+    }, {
+      "utf8": " 언어로",
+      "tOffsetMs": 961
+    }, {
+      "utf8": " 불러야",
+      "tOffsetMs": 1280
+    } ]
+  }, {
+    "tStartMs": 1670,
+    "dDurationMs": 2690,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1680,
+    "dDurationMs": 3399,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "하는"
+    }, {
+      "utf8": " 아이돌들은",
+      "tOffsetMs": 159
+    }, {
+      "utf8": " 순간이",
+      "tOffsetMs": 839
+    }, {
+      "utf8": " 유구리데",
+      "tOffsetMs": 1560
+    }, {
+      "utf8": " 이",
+      "tOffsetMs": 2280
+    } ]
+  }, {
+    "tStartMs": 4350,
+    "dDurationMs": 729,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 4360,
+    "dDurationMs": 2239,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "할뻔."
+    } ]
+  }, {
+    "tStartMs": 5069,
+    "dDurationMs": 1530,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 5079,
+    "dDurationMs": 3841,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "\u003e\u003e 라리",
+      "isSpeakerChange": 1
+    }, {
+      "utf8": " 유구리데",
+      "tOffsetMs": 427
+    }, {
+      "utf8": " [음악]",
+      "tOffsetMs": 815
+    }, {
+      "utf8": " 이.",
+      "tOffsetMs": 1281
+    } ]
+  }, {
+    "tStartMs": 6589,
+    "dDurationMs": 2331,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 6599,
+    "dDurationMs": 4281,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "\u003e\u003e 순간적으로",
+      "isSpeakerChange": 1
+    } ]
+  }, {
+    "tStartMs": 8910,
+    "dDurationMs": 1970,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 8920,
+    "dDurationMs": 3519,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "익숙한"
+    }, {
+      "utf8": " 언어로",
+      "tOffsetMs": 399
+    }, {
+      "utf8": " 나와",
+      "tOffsetMs": 720
+    }, {
+      "utf8": " 이틀",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " 연속",
+      "tOffsetMs": 1279
+    }, {
+      "utf8": " 일본어",
+      "tOffsetMs": 1559
+    } ]
+  }, {
+    "tStartMs": 10870,
+    "dDurationMs": 1569,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 10880,
+    "dDurationMs": 2875,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "버전으로"
+    }, {
+      "utf8": " 무대를",
+      "tOffsetMs": 319
+    }, {
+      "utf8": " 했던",
+      "tOffsetMs": 640
+    }, {
+      "utf8": " 하트와",
+      "tOffsetMs": 880
+    }, {
+      "utf8": " 유아",
+      "tOffsetMs": 1279
+    } ]
+  }, {
+    "tStartMs": 12429,
+    "dDurationMs": 1326,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 12439,
+    "dDurationMs": 2626,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "역시."
+    } ]
+  }, {
+    "tStartMs": 13745,
+    "dDurationMs": 1320,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 13755,
+    "dDurationMs": 3330,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[노래]"
+    } ]
+  }, {
+    "tStartMs": 15055,
+    "dDurationMs": 2030,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 15065,
+    "dDurationMs": 2020,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[음악]"
+    } ]
+  }, {
+    "tStartMs": 17990,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 18000,
+    "dDurationMs": 4719,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "반대로"
+    }, {
+      "utf8": " 엠믹스",
+      "tOffsetMs": 319
+    }, {
+      "utf8": " 릴리는",
+      "tOffsetMs": 719
+    }, {
+      "utf8": " 일본",
+      "tOffsetMs": 1200
+    } ]
+  }, {
+    "tStartMs": 19430,
+    "dDurationMs": 3289,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 19440,
+    "dDurationMs": 3279,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "쇼케이스에서"
+    }, {
+      "utf8": " 당황한",
+      "tOffsetMs": 680
+    }, {
+      "utf8": " 나머지.",
+      "tOffsetMs": 1039
+    } ]
+  }, {
+    "tStartMs": 22915,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 22925,
+    "dDurationMs": 2020,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[음악]"
+    } ]
+  } ]
+}

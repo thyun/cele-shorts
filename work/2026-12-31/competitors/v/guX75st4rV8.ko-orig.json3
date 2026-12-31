@@ -1,0 +1,383 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  }, {
+    "mhModeHint": 2,
+    "juJustifCode": 0,
+    "sdScrollDir": 3
+  } ],
+  "wpWinPositions": [ {
+  
+  }, {
+    "apPoint": 6,
+    "ahHorPos": 20,
+    "avVerPos": 100,
+    "rcRows": 2,
+    "ccCols": 40
+  } ],
+  "events": [ {
+    "tStartMs": 0,
+    "dDurationMs": 23360,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 240,
+    "dDurationMs": 2600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "신발을"
+    }, {
+      "utf8": " 먼저",
+      "tOffsetMs": 240
+    }, {
+      "utf8": " 볼까요?",
+      "tOffsetMs": 440
+    }, {
+      "utf8": " 이렇게",
+      "tOffsetMs": 1280
+    } ]
+  }, {
+    "tStartMs": 1910,
+    "dDurationMs": 930,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1920,
+    "dDurationMs": 3320,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "신발장에."
+    } ]
+  }, {
+    "tStartMs": 2830,
+    "dDurationMs": 2410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2840,
+    "dDurationMs": 2800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "\u003e\u003e 우와,",
+      "isSpeakerChange": 1
+    }, {
+      "utf8": " 이거",
+      "tOffsetMs": 320
+    }, {
+      "utf8": " 언제",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " 신으시는",
+      "tOffsetMs": 1040
+    }, {
+      "utf8": " 거예요?",
+      "tOffsetMs": 1480
+    } ]
+  }, {
+    "tStartMs": 5230,
+    "dDurationMs": 410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 5240,
+    "dDurationMs": 2200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "\u003e\u003e 파리",
+      "isSpeakerChange": 1
+    }, {
+      "utf8": " 갈",
+      "tOffsetMs": 200
+    } ]
+  }, {
+    "tStartMs": 5630,
+    "dDurationMs": 1810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 5640,
+    "dDurationMs": 3480,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "\u003e\u003e 정재형이",
+      "isSpeakerChange": 1
+    }, {
+      "utf8": " 불안함을",
+      "tOffsetMs": 480
+    }, {
+      "utf8": " 감추지",
+      "tOffsetMs": 880
+    }, {
+      "utf8": " 못하는데요.",
+      "tOffsetMs": 1200
+    } ]
+  }, {
+    "tStartMs": 7430,
+    "dDurationMs": 1690,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 7440,
+    "dDurationMs": 3120,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "\u003e\u003e 이런",
+      "isSpeakerChange": 1
+    }, {
+      "utf8": " 화려한",
+      "tOffsetMs": 240
+    }, {
+      "utf8": " 신발이",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " 있네요.",
+      "tOffsetMs": 1240
+    } ]
+  }, {
+    "tStartMs": 9110,
+    "dDurationMs": 1450,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 9120,
+    "dDurationMs": 2760,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "\u003e\u003e 아무래도",
+      "isSpeakerChange": 1
+    }, {
+      "utf8": " 사이즈가",
+      "tOffsetMs": 280
+    }, {
+      "utf8": " 좀",
+      "tOffsetMs": 760
+    }, {
+      "utf8": " 작게",
+      "tOffsetMs": 880
+    }, {
+      "utf8": " 나와서.",
+      "tOffsetMs": 1120
+    } ]
+  }, {
+    "tStartMs": 10550,
+    "dDurationMs": 1330,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 10560,
+    "dDurationMs": 1920,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "\u003e\u003e 작게",
+      "isSpeakerChange": 1
+    }, {
+      "utf8": " 나왔어요?",
+      "tOffsetMs": 280
+    }, {
+      "utf8": " 이거",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " 이거",
+      "tOffsetMs": 960
+    }, {
+      "utf8": " 지금",
+      "tOffsetMs": 1160
+    } ]
+  }, {
+    "tStartMs": 11870,
+    "dDurationMs": 610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 11880,
+    "dDurationMs": 1360,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "몇이에요,"
+    }, {
+      "utf8": " 사이즈가?",
+      "tOffsetMs": 520
+    } ]
+  }, {
+    "tStartMs": 12470,
+    "dDurationMs": 770,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 12480,
+    "dDurationMs": 2520,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "\u003e\u003e 41인데.",
+      "isSpeakerChange": 1
+    } ]
+  }, {
+    "tStartMs": 13230,
+    "dDurationMs": 1770,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 13240,
+    "dDurationMs": 3200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "\u003e\u003e 41요?",
+      "isSpeakerChange": 1
+    }, {
+      "utf8": " 아,",
+      "tOffsetMs": 760
+    }, {
+      "utf8": " 작은",
+      "tOffsetMs": 880
+    }, {
+      "utf8": " 신발",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " 신으면",
+      "tOffsetMs": 1440
+    } ]
+  }, {
+    "tStartMs": 14990,
+    "dDurationMs": 1450,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 15000,
+    "dDurationMs": 3040,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "건강이"
+    }, {
+      "utf8": " 안",
+      "tOffsetMs": 360
+    }, {
+      "utf8": " 좋거든요.",
+      "tOffsetMs": 440
+    }, {
+      "utf8": " [웃음]",
+      "tOffsetMs": 720
+    } ]
+  }, {
+    "tStartMs": 16430,
+    "dDurationMs": 1610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 16440,
+    "dDurationMs": 3240,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "제가"
+    }, {
+      "utf8": " 신으면",
+      "tOffsetMs": 360
+    }, {
+      "utf8": " 될",
+      "tOffsetMs": 640
+    }, {
+      "utf8": " 거",
+      "tOffsetMs": 760
+    }, {
+      "utf8": " 같은데요.",
+      "tOffsetMs": 840
+    }, {
+      "utf8": " 아니,",
+      "tOffsetMs": 1360
+    } ]
+  }, {
+    "tStartMs": 18030,
+    "dDurationMs": 1650,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 18040,
+    "dDurationMs": 5320,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "딱"
+    }, {
+      "utf8": " 맞네.",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " 딱",
+      "tOffsetMs": 680
+    }, {
+      "utf8": " 맞는다,",
+      "tOffsetMs": 920
+    }, {
+      "utf8": " 오빠.",
+      "tOffsetMs": 1280
+    }, {
+      "utf8": " 이건",
+      "tOffsetMs": 1520
+    } ]
+  }, {
+    "tStartMs": 19670,
+    "dDurationMs": 3690,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 19680,
+    "dDurationMs": 3680,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "내"
+    }, {
+      "utf8": " 거네.",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " 나한테",
+      "tOffsetMs": 760
+    }, {
+      "utf8": " 딱인데.",
+      "tOffsetMs": 1160
+    } ]
+  } ]
+}

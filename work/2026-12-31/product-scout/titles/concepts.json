@@ -1,0 +1,42 @@
+[
+ {
+  "id": "A_names",
+  "clip": "t_cha.mp4",
+  "time": 8.5,
+  "crop": [
+   0.2,
+   0,
+   0.6275,
+   0.76
+  ],
+  "title": "차예련 이지혜 신다은이\n똑같이 고른 이 한 장",
+  "title_highlights": [
+   "이 한 장"
+  ],
+  "title_names": [
+   "차예련",
+   "이지혜",
+   "신다은"
+  ],
+  "caption": "내 얼굴만 하잖아요",
+  "source": "차장금 차예련"
+ },
+ {
+  "id": "B_group",
+  "clip": "t_cha.mp4",
+  "time": 8.5,
+  "crop": [
+   0.2,
+   0,
+   0.6275,
+   0.76
+  ],
+  "title": "연예인들이 유독 쟁여 두는\n얼굴만 한 이 한 장",
+  "title_highlights": [
+   "얼굴만 한 이 한 장"
+  ],
+  "title_names": [],
+  "caption": "내 얼굴만 하잖아요",
+  "source": "차장금 차예련"
+ }
+]

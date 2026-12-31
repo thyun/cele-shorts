@@ -1,0 +1,27 @@
+{
+  "channel_id": "UCA-pu2gKCfA5551Y7zWk0Kg",
+  "file": "output/2026-12-25/cupnoodle/s1_cupnoodle.mp4",
+  "format": "story",
+  "title": "컵라면 바닥이 텅 비어 있는 진짜 이유",
+  "description": "원조 컵라면을 반으로 자르면 면이 바닥에 닿지 않고 떠 있어요. 배송 중에 면이 부서지지 않게 일부러 중간에 끼워 둔 거예요.\n\n그런데 면을 넣을 때마다 기울고 뒤집혔대요. 만든 사람은 어느 날 밤 누워 있다가 천장이 도는 것 같은 순간에 답을 찾았어요.\n\n닛신 컵누들 이야기예요. 다른 컵라면은 구조가 다를 수 있어요.\n\n참고: 닛신식품 공식 연대기 https://www.nissin.com/jp/about/chronicle/\n그림은 직접 만들었어요.\n#컵라면 #라면 #발명이야기",
+  "tags": "#컵라면 #라면 #컵누들 #닛신 #컵라면비밀 #발명이야기 #물건이야기 #생활상식 #잡학 #음식이야기 #일본라면 #안도모모후쿠",
+  "affiliate": false,
+  "ai_disclosure": false,
+  "ai_disclosure_reason": "직접 그린 평면 애니메이션이라 실제 장면으로 오해할 여지가 없음. 음성은 특정 인물을 흉내 내지 않는 내레이션. 2026-12-25 도움말의 '사실적이지 않음'에 해당한다고 판단",
+  "sources": [
+    {
+      "url": "https://www.nissin.com/jp/about/chronicle/",
+      "rights": "사실만 참고. 문장과 그림은 직접 제작"
+    },
+    {
+      "url": "https://serai.jp/gourmet/1209380",
+      "rights": "사실만 참고"
+    },
+    {
+      "url": "https://gendai.media/articles/-/75592",
+      "rights": "사실만 참고"
+    }
+  ],
+  "experiment": "첫 story 편: 계속 시청함 55% 이상, 72시간 3천 회 이상이 나오는가",
+  "publish_at": "2026-12-26T18:00:00+09:00"
+}

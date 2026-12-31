@@ -1,0 +1,164 @@
+[
+  {
+    "video_id": "Rmi6pXCItB4",
+    "recorded_at": "2026-12-22T17:45:33+09:00",
+    "results": {},
+    "title": "남편과 따로 자고 싶은 사람한테 김나영이 추천한 것",
+    "file": "output/2026-12-22/kimnayoung-doll-v6/s1_doll.mp4",
+    "format": "celebrity",
+    "experiment": "관계형 0초 대사와 상단 타이틀을 일치시키면 계속 시청함이 55%를 넘는가",
+    "publish_at": "2026-12-24T11:30:00+09:00",
+    "ai_disclosure": false,
+    "note": "처음 12-22 21:00 공개(조회 3회) 후 사용자가 비공개로 돌리고 12-24 11:30으로 다시 예약(12-23 14시 확인). 성과는 재공개 시각부터 계산 / 12-25 09:03 공개 페이지 조회수 4회(재공개 예약 시각부터 약 21시간 33분). Studio 접근 불가로 피드 비율 미확인 / 12-25 15:40 Studio: 목록 4회·분석 2회, Shorts 피드 유입 없음 / 12-26 09:08 Studio(재공개 약 46시간): 목록 4회·분석 2회, Shorts 피드 유입 없음 / 12-27 09:01 Studio(재공개 약 69.5시간): 목록 4회·분석 2회, Shorts 피드 유입 없음 / 12-28 09시 Studio(재공개 약 93.5시간): 목록 4회·분석 2회, Shorts 피드 유입 없음 / 12-29 09:02 Studio(재공개 약 117.5시간): 목록 6회·분석 4회, Shorts 피드 0.0% / 12-31 01:03 Studio(재공개 약 157.5시간): 목록 7회·분석 5회, 유입 경로에 Shorts 피드 없음",
+    "product_tags": [
+      {
+        "name": "워미스 warmies 오리지널 애착인형 4종(곰돌이,강아지,공룡,거북이)",
+        "seller": "오늘의집",
+        "price": 82000,
+        "commission": "7.2%",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "video_id": "FWEJYSdH3II",
+    "recorded_at": "2026-12-23T14:02:31+09:00",
+    "results": {
+      "72h": {
+        "observed_at": "2026-12-27T09:01:00+09:00",
+        "hours_since_publish": 87,
+        "views": 1331,
+        "shorts_feed_pct": 96.6,
+        "continued_watching_pct": 54.0,
+        "avg_view_pct": 90.3,
+        "likes": 3,
+        "subscribers": 0
+      },
+      "7d": {
+        "observed_at": "2026-12-31T01:03:00+09:00",
+        "hours_since_publish": 175,
+        "views": 1332,
+        "shorts_feed_pct": 96.3,
+        "continued_watching_pct": 54.2,
+        "avg_view_pct": 90,
+        "likes": 3
+      }
+    },
+    "title": "서인영이 이혼할 때 유일하게 안고 나온 조명, 당근에 올린 결과",
+    "file": "output/2026-12-23/seoinyoung-lamp-v3/s1_lamp.mp4",
+    "format": "celebrity",
+    "experiment": "첫 화면 시안을 사용자가 고른 뒤 만든 첫 편: 노출당 시청 9초 이상, 72시간 3천 회 이상이 나오는가",
+    "publish_at": "2026-12-23T18:00:00+09:00",
+    "ai_disclosure": false,
+    "product_tags": [
+      {
+        "name": "Artemide 아르떼미데 디오스큐리 테이블 조명 white, 14cm(옵션 2개)",
+        "seller": "소키오",
+        "price": 297000,
+        "commission": "1%",
+        "checked_on": "2026-12-23"
+      }
+    ],
+    "note": "공개 5시간 3회, Shorts 피드 0%(12-23 23시). 피드 미노출이라 형식 실험 판정에서 제외. references/research/2026-12-24-shorts-feed-drop.md / 12-24 09:16 공개 15시간: 분석 화면 2회(목록 4회), Shorts 피드 0% / 12-25 09:03 공개 페이지 조회수 1,336회·좋아요 3(공개 약 39시간). Studio 접근 불가로 피드 비율·계속 시청함 미확인 / 12-25 15:40 Studio(공개 약 46시간): 1,336회, Shorts 피드 96.9%, 계속 시청함 54.0%, 평균 조회율 90.1%, 좋아요 3. 하루 넘게 0회 가까이 머물다 급증 / 12-26 09:08 Studio(공개 약 63시간): 1,331회, Shorts 피드 96.6%, 계속 시청함 54.0%, 평균 시청 22초, 평균 조회율 90%, 좋아요 3 / 12-27 09:01 Studio(공개 약 87시간): 1,331회로 전날과 같음, Shorts 피드 96.6%. 72시간 3천 회 목표 미달 / 12-28 09시 Studio(공개 약 111시간): 1,330회, Shorts 피드 96.6%, 평균 조회율 90.3%, 좋아요 3 / 12-29 09:02 Studio(공개 약 135시간): 1,332회, Shorts 피드 96.3% / 12-31 01:03 Studio(공개 약 175시간): 1,332회, Shorts 피드 96.3%, 계속 시청함 54.2%, 평균 시청 22초"
+  },
+  {
+    "video_id": "jWgOTx2MOxE",
+    "recorded_at": "2026-12-28T20:09:00+09:00",
+    "results": {
+      "24h": {
+        "observed_at": "2026-12-31T01:03:00+09:00",
+        "hours_since_publish": 32,
+        "views": 1890,
+        "shorts_feed_pct": 97.9,
+        "continued_watching_pct": 60.6,
+        "likes": 11
+      }
+    },
+    "title": "류현진 유니폼 사러 나온 찐팬이 눈앞의 류현진을 못 알아봤다",
+    "file": "output/2026-12-25/ryuhyunjin-uniform-v3/s1_uniform.mp4",
+    "format": "celebrity",
+    "experiment": "팬의 표정이 보이는 상태로 정체를 늦게 알아보는 장면이 계속 시청함 55%를 넘는가",
+    "publish_at": "2026-12-29T17:00:00+09:00",
+    "ai_disclosure": false,
+    "uploaded_by": "claude (사용자 요청, 파일 첨부만 사용자)",
+    "note": "12-28 20시 Studio 목록에서 12-29 17:00 공개 예약 확인. 저작권 검사 문제 없음, 광고 적합성 검토는 진행 중이었음 / 12-29 09시 Studio 목록: 예약됨(날짜만 표시), 알림 없음. 광고 적합성 결과 화면은 열지 않음 / 12-29 20시대 Studio(공개 약 3시간 15분): 대시보드 1.3천 회(목록 1,238회), 평균 조회율 83.8%, 좋아요 10, 최근 10편 중 3위. 피드 비율·계속 시청함은 열어 보지 않음 / 12-31 01:03 Studio(공개 약 32시간): 1,890회, Shorts 피드 97.9%, 계속 시청함 60.6%, 평균 시청 20초"
+  },
+  {
+    "video_id": "9bKcysBgk9o",
+    "recorded_at": "2026-12-29T09:15:00+09:00",
+    "results": {
+      "24h": {
+        "observed_at": "2026-12-31T01:03:00+09:00",
+        "hours_since_publish": 56,
+        "views": 1466,
+        "shorts_feed_pct": 98.2,
+        "continued_watching_pct": 55.8,
+        "avg_view_pct": 101,
+        "likes": 3
+      }
+    },
+    "title": "빚 대신 받은 900년 된 항아리, 1억 원 가치 실화? 🏺 #골동품 #대박",
+    "file": "output/2026-12-27/jangyoungran-jar-v2/s1_jar.mp4",
+    "format": "celebrity",
+    "experiment": "놀란 표정과 감정가 질문으로 시작해 끝에서 답을 주면 계속 시청함 55%를 넘는가",
+    "publish_at": "2026-12-28T17:00:00+09:00",
+    "ai_disclosure": null,
+    "uploaded_by": "user",
+    "note": "사용자가 직접 올린 첫 편. 준비한 upload.txt와 다른 제목·설명. AI 사용 답변은 확인하지 않음. file은 준비한 원본 기준 / 12-29 09:02 Studio(공개 약 16시간): 1,451회, Shorts 피드 98.3%, 계속 시청함 55.5%, 평균 시청 23초, 평균 조회율 100.9%, 좋아요 3 / 12-31 01:03 Studio(약 56시간): 1,466회, Shorts 피드 98.2%, 계속 시청함 55.8%, 평균 시청 23초. 17:00은 그래프 시작 시각이라 실제 공개 시각은 미확인"
+  },
+  {
+    "video_id": "cyU7KLJuhs0",
+    "recorded_at": "2026-12-29T20:19:27+09:00",
+    "results": {},
+    "title": "이지혜가 결혼기념일 선물로 산 515만 원 시계, 남편이 보낸 돈을 확인한 순간",
+    "file": "output/2026-12-28/leejihye-watch-v2/s1_watch.mp4",
+    "format": "celebrity",
+    "experiment": "크게 웃는 얼굴과 '남편이 얼마를 보냈나'라는 질문 하나로 시작해 끝에서 답을 주면 계속 시청함 55%를 넘는가",
+    "publish_at": "2026-12-30T18:00:00+09:00",
+    "ai_disclosure": false,
+    "uploaded_by": "claude (사용자 요청, 파일 첨부만 사용자)",
+    "note": "12-29 20시대 Studio 목록에서 12-30 18:00 공개 예약 확인. 저작권 검사 문제 없음, 광고 적합성 검토는 진행 중이었음 / 같은 날 강주은 편 예약 뒤 목록에서 검토 중 표시가 사라지고 알림 없음 / 12-31 01:03 Studio(공개 약 7시간): 1,280회, Shorts 피드 96.9%, 계속 시청함 41.5%, 평균 시청 23초, 평균 조회율 98.8%"
+  },
+  {
+    "video_id": "X7Mu9s3FTHg",
+    "recorded_at": "2026-12-29T20:33:39+09:00",
+    "results": {},
+    "title": "강주은이 남편 몰래 산 명품을 꺼낸 순간 최민수한테 전화가 왔다",
+    "file": "output/2026-12-24/kangjooeun-call-v2/s1_call.mp4",
+    "format": "celebrity",
+    "experiment": "비밀을 말하는 순간 걸려 온 전화로 시작하면 계속 시청함 55%를 넘는가 (첫 오전 8시 공개, 같은 날 18시 이지혜 편과 함께 공개)",
+    "publish_at": "2026-12-30T08:00:00+09:00",
+    "ai_disclosure": false,
+    "uploaded_by": "claude (사용자 요청, 파일 첨부만 사용자)",
+    "note": "12-29 20시대 Studio 목록에서 12-30 예약, 확인 창에서 08:00 공개 확인(시각은 사용자 지정). 저작권 검사 문제 없음, 광고 적합성 검토는 진행 중이었음 / 12-31 01:03 Studio(공개 약 17시간): 1,524회, Shorts 피드 98.4%, 계속 시청함 48.4%, 평균 시청 23초"
+  },
+  {
+    "video_id": "QCSq4gBQCyg",
+    "recorded_at": "2026-12-31T12:24:49+09:00",
+    "results": {},
+    "title": "차예련 이지혜 신다은이 똑같이 고른 키친타월, 결국 이걸로 돌아온 이유",
+    "file": "output/2026-12-31/kirkland-towel-final/s1_towel.mp4",
+    "format": "celebrity",
+    "experiment": "한 물건을 연예인 셋이 고른 장면을 전환 내레이션으로 엮으면 72시간 조회수가 5천 회를 넘는가 (새 기획 1편째)",
+    "publish_at": "2027-01-01T17:00:00+09:00",
+    "ai_disclosure": false,
+    "uploaded_by": "claude (사용자 요청, 파일 첨부만 사용자)",
+    "product_tags": [
+      {
+        "name": "커클랜드 시그니춰 종이타월 160매 x 6개 키친타올 주방타월",
+        "seller": "현대홈쇼핑",
+        "price": 24900,
+        "commission": "15%",
+        "checked_on": "2026-12-31"
+      },
+      {
+        "name": "커클랜드 시그니춰 종이타월 160매 x 3개 키친타올 주방타월",
+        "seller": "현대홈쇼핑",
+        "price": 15900,
+        "commission": "15%",
+        "checked_on": "2026-12-31"
+      }
+    ],
+    "note": "새 기획 '한 물건, 연예인 여럿' 1편째. 12-31 Studio 확인 창에서 2027-01-01 17:00 공개 예약 확인. 저작권·광고 적합성 검사 문제 없음. 올린 파일은 사용자가 CapCut에서 음성·효과음을 넣어 내보낸 26.1초 영상"
+  }
+]

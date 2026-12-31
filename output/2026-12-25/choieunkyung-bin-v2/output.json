@@ -1,0 +1,45 @@
+{
+  "reference": "docs/playbook.md",
+  "recorded_on": "2026-12-25",
+  "source_url": "https://www.youtube.com/watch?v=8Vhy53eDdS8",
+  "shorts": [
+    {
+      "id": "s1_bin",
+      "source_facts": [
+        {
+          "fact": "휴지통 바닥에 구멍이 있음",
+          "source_timecode": "12:36–12:40"
+        },
+        {
+          "fact": "비닐을 끼워 뽑아 쓰는 구조라고 설명",
+          "source_timecode": "12:40–12:45"
+        },
+        {
+          "fact": "강아지 배변 봉투 크기가 맞는다고 들었다고 말함",
+          "source_timecode": "12:48–12:50"
+        },
+        {
+          "fact": "라벨: ロールゴミ袋用 ゴミ箱(롤 쓰레기봉투용 휴지통), 2,000원",
+          "source_timecode": "12:34"
+        }
+      ],
+      "thumbnail_candidates": [
+        {
+          "title": "다이소 휴지통 바닥에\n구멍이 뚫린 이유"
+        }
+      ],
+      "selected_title": "다이소 휴지통 바닥에\n구멍이 뚫린 이유",
+      "selection_reason": "2026-12-25 사용자가 12-23 시안을 선택",
+      "opening_check": "첫 프레임부터 자막과 타이틀 표시, 프레임 확인",
+      "upload_title": {
+        "selected": "최은경이 다이소에서 발견한 미니 휴지통, 바닥에 구멍이 뚫린 이유"
+      },
+      "description": "다이소에서 미니 휴지통을 집어 든 최은경. 그런데 바닥에 구멍이 뚫려 있었어요.\n\n돌돌 말린 비닐을 끼워 두고 한 장씩 뽑아 쓰는 구조라고 해요. 작은 비닐은 강아지 배변 봉투가 딱 맞는다고 들었대요.\n\n원본 화면의 라벨에는 2,000원으로 적혀 있어요. 가격과 재고는 매장마다, 시점마다 다를 수 있어요.\n\n출처: 최은경의 관리사무소 https://www.youtube.com/watch?v=8Vhy53eDdS8\n#최은경 #다이소 #자취템",
+      "hashtags": "#최은경 #다이소 #다이소추천템 #다이소휴지통 #미니휴지통 #휴지통 #자취템 #자취꿀템 #살림템 #정리템 #욕실용품 #배변봉투 #생활꿀템 #다이소꿀템 #연예인유튜브",
+      "unmet_conditions": [
+        "소리를 귀로 듣지 않음",
+        "심사 미실행"
+      ]
+    }
+  ]
+}

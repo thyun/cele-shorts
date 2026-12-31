@@ -1,0 +1,1 @@
+[2026-12-31 11:20:32.845] [ctranslate2] [thread 22998345] [warning] Tip: experimental MPS backend is available and often 2x+ faster than CPU on Apple Silicon (varies by workload and hardware). Try device="mps".

@@ -1,0 +1,31 @@
+{
+  "reviewer": "shorts-upload-reviewer",
+  "reviewed_at": "2026-12-23",
+  "review_mode": "production",
+  "output_directory": "output/2026-12-23/kimhoyoung-bag-v2/",
+  "videos": [
+    {
+      "id": "s1_gift",
+      "file": "s1_gift.upload.mp4",
+      "content_verdict": "수정 후 재심",
+      "publication_status": "게시 전 확인 필요",
+      "rationale": "조건을 충족한 최화정의 말이 전달되지 않아 마지막 '나 딱 말했잖아'가 무엇을 가리키는지 알기 어렵다",
+      "required_changes": [
+        "3.42~4.25초: '너무 이쁘다'가 끝나는 지점까지 늘리고 자막 추가",
+        "설명의 '최화정이 부러워하자'를 확인된 사실로 교체"
+      ],
+      "optional_improvements": [
+        "마지막 자막 '어우 나 딱 말했잖아'",
+        "흐린 배경에 번지는 구운 자막 줄이기"
+      ],
+      "unverified": [
+        "음성 청취",
+        "훅 끝 발화 겹침",
+        "화자",
+        "제품·브랜드",
+        "Content ID·이용 허락",
+        "모바일 UI 가림"
+      ]
+    }
+  ]
+}

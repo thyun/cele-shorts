@@ -1,0 +1,29 @@
+{
+  "reviewer": "shorts-upload-reviewer",
+  "reviewed_at": "2026-12-23",
+  "review_mode": "production",
+  "output_directory": "output/2026-12-23/kimhoyoung-bag-v3/",
+  "scope": "v2 재심. 0.25초 간격 스틸·음량·자동 자막 확인. 청취와 연속 재생은 하지 않음",
+  "videos": [
+    {
+      "id": "s1_gift",
+      "file": "s1_gift.upload.mp4",
+      "content_verdict": "업로드 추천",
+      "publication_status": "게시 전 확인 필요",
+      "rationale": "두 사람이 함께 나오는 0초 훅, 새 팔레트를 받는 보상, 미리 챙긴 이유가 15.9초 안에 이어진다. 중대한 편집·사실 문제는 관찰되지 않았다.",
+      "required_changes": [],
+      "optional_improvements": [
+        "마지막 자막을 '어우 나 딱 말했잖아'로 변경"
+      ],
+      "unverified": [
+        "'안 말하면 안 줘야 돼'·'너무 이쁘다'의 실제 발화(자동 자막 근거)",
+        "'너무 이쁘다'의 화자. 최화정이 아니면 재판단 필요",
+        "훅 끝 2.5초 말끝과 1.2배속의 자연스러움",
+        "제품·브랜드",
+        "배경 음악 Content ID",
+        "원본 이용 허락(미확인, 정책상 진행)",
+        "모바일 UI 가림"
+      ]
+    }
+  ]
+}

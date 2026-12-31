@@ -1,0 +1,29 @@
+{
+  "reviewer": "shorts-upload-reviewer",
+  "reviewed_at": "2026-12-22",
+  "review_mode": "production",
+  "output_directory": "output/2026-12-22/kimnayoung-doll-v5/",
+  "videos": [
+    {
+      "id": "s1_doll",
+      "file": "s1_doll.upload.mp4",
+      "content_verdict": "업로드 추천",
+      "publication_status": "게시 전 확인 필요",
+      "rationale": "관계형 첫 대사와 혼자 두 마리를 껴안고 잔다는 결말이 맞물리고 중대한 왜곡이 관찰되지 않음. 중반 제품 설명은 평범해 추천 강도는 중간",
+      "required_changes": [],
+      "optional_improvements": [
+        "애착인형·애착템 태그 제거",
+        "첫 컷 크롭을 오른쪽으로",
+        "2~8.4초 설명 단축"
+      ],
+      "unverified": [
+        "1.5~2.2초 말끊김·'근데' 포함·음량 튐",
+        "보정 후 잡음",
+        "상품 링크·제휴 문구",
+        "이용 허락(정책상 진행)",
+        "배경 음악 Content ID",
+        "앱 UI 가림"
+      ]
+    }
+  ]
+}

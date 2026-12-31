@@ -1,0 +1,3 @@
+#!/bin/sh
+# long.mp4 = v2와 같은 구성(첫 화면 2초 + src.mp4), 팬 얼굴 흐림 없음(2026-12-28 사용자 결정)
+cd "$(dirname "$0")" && ffmpeg -v error -n -i src.mp4 -filter_complex "[0:v]fps=30,tpad=stop_mode=clone:stop_duration=1,split[x][y];[x]trim=start_frame=1258:end_frame=1318,setpts=PTS-STARTPTS[hv];[y]trim=end_frame=2850,setpts=PTS-STARTPTS[bv];[hv][bv]concat=n=2:v=1:a=0[v];[0:a]asplit[a][b];[a]atrim=29.72:31.4,asetpts=PTS-STARTPTS,volume=6dB,apad,atrim=duration=2[h];[b]atrim=duration=95,asetpts=PTS-STARTPTS[c];[h][c]concat=n=2:v=0:a=1[o]" -map "[v]" -map "[o]" -r 30 -c:v libx264 -preset veryfast -crf 15 -pix_fmt yuv420p -c:a aac -b:a 192k long.mp4

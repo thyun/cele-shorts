@@ -1,0 +1,47 @@
+{
+  "reference": "docs/playbook.md",
+  "recorded_on": "2026-12-23",
+  "source_url": "https://www.youtube.com/watch?v=2mF41cQ1vIA",
+  "shorts": [
+    {
+      "id": "s1_book",
+      "source_facts": [
+        {
+          "fact": "'여러분 근데 꼭 읽으세요. 저만 힘들 수 없으니까'",
+          "source_timecode": "5:24–5:27"
+        },
+        {
+          "fact": "'누가 미로에 가둬놓고 불을 끈 느낌이었거든요'",
+          "source_timecode": "5:37–5:40"
+        }
+      ],
+      "thumbnail_candidates": [
+        {
+          "title": "카리나가 혼자\n힘들 수 없다며 한 말",
+          "decision": "선정: 이유와 대상을 보류"
+        },
+        {
+          "title": "카리나를 미로에\n가둬 버린 것",
+          "decision": "탈락: 비유를 사건처럼 오해시킴"
+        },
+        {
+          "title": "카리나가 읽고\n힘들었다는 소설",
+          "decision": "탈락: 결론 선공개"
+        }
+      ],
+      "selected_title": "카리나가 혼자\n힘들 수 없다며 한 말",
+      "upload_title": {
+        "selected": "카리나가 읽다가 미로에 갇힌 느낌이었다는 소설, 꼭 읽으래요"
+      },
+      "description": "\"여러분 근데 꼭 읽으세요. 저만 힘들 수 없으니까.\" 카리나가 최근 이상의 '날개'를 읽고 한 말이에요.\n\n그중에서도 '지도의 암실'을 꼭 읽었으면 좋겠다며, 누가 미로에 가둬놓고 불을 끈 느낌이었다고 했어요.\n\n출처: DAZED KOREA 〈HI CONFUSED | 카리나의 GOOD STUFF〉 https://www.youtube.com/watch?v=2mF41cQ1vIA\n#카리나 #이상 #날개",
+      "tags": "#카리나 #에스파 #aespa #이상 #날개 #지도의암실 #책추천 #소설추천 #한국소설 #카리나책 #아이돌책추천 #독서 #데이즈드 #카리나인터뷰 #KARINA",
+      "opening_check": "첫 프레임부터 카리나 얼굴이 크게 보임",
+      "unmet_conditions": [
+        "음성은 직접 청취하지 못함",
+        "책 화면이 원본에 없음",
+        "'저를 누가'의 '저를'은 컷에서 제외",
+        "배경 음악 Content ID는 업로드 검사에서 확인"
+      ]
+    }
+  ]
+}

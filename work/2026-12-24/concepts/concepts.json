@@ -1,0 +1,62 @@
+[
+  {
+    "id": "1_kangjooeun",
+    "clip": "kang_call.mp4",
+    "time": 31.0,
+    "crop": [
+      0.2,
+      0.04,
+      0.72,
+      0.71
+    ],
+    "title": "남편 몰래 산 명품 꺼내자\n최민수한테 전화가 왔다",
+    "title_highlights": [
+      "전화가 왔다"
+    ],
+    "title_names": [
+      "최민수"
+    ],
+    "caption": "유성이 아빠 전화가 오는 거 있지",
+    "source": "깡주은"
+  },
+  {
+    "id": "2_seoinyoung",
+    "clip": "seo.mp4",
+    "time": 215.0,
+    "crop": [
+      0.24,
+      0.02,
+      0.8,
+      0.83
+    ],
+    "title": "서인영이 마지막 명품백\n2개를 팔고 받은 돈",
+    "title_highlights": [
+      "받은 돈"
+    ],
+    "title_names": [
+      "서인영"
+    ],
+    "caption": "아까 600 얼마라고 얘기했으면서?",
+    "source": "개과천선 서인영"
+  },
+  {
+    "id": "3_songhabin",
+    "clip": "song.mp4",
+    "time": 28.5,
+    "crop": [
+      0.2,
+      0.0,
+      0.76,
+      0.83
+    ],
+    "title": "350만 원 프라다 입고\n결혼식 갔다가 들은 말",
+    "title_highlights": [
+      "들은 말"
+    ],
+    "title_names": [
+      "350만 원"
+    ],
+    "caption": "진짜 인생 처음 사 본 거예요",
+    "source": "통닭천사의 깔깔튜브"
+  }
+]

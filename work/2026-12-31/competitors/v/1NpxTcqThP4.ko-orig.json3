@@ -1,0 +1,411 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  }, {
+    "mhModeHint": 2,
+    "juJustifCode": 0,
+    "sdScrollDir": 3
+  } ],
+  "wpWinPositions": [ {
+  
+  }, {
+    "apPoint": 6,
+    "ahHorPos": 20,
+    "avVerPos": 100,
+    "rcRows": 2,
+    "ccCols": 40
+  } ],
+  "events": [ {
+    "tStartMs": 0,
+    "dDurationMs": 27120,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 1680,
+    "dDurationMs": 2720,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "대박인데?"
+    } ]
+  }, {
+    "tStartMs": 2510,
+    "dDurationMs": 1890,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2520,
+    "dDurationMs": 3360,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "\u003e\u003e 술",
+      "isSpeakerChange": 1
+    }, {
+      "utf8": " 따라.",
+      "tOffsetMs": 440
+    } ]
+  }, {
+    "tStartMs": 4390,
+    "dDurationMs": 1490,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 4400,
+    "dDurationMs": 2440,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "\u003e\u003e 소주를",
+      "isSpeakerChange": 1
+    }, {
+      "utf8": " 위스키로",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " 바꾸는",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " 마법의",
+      "tOffsetMs": 1120
+    } ]
+  }, {
+    "tStartMs": 5870,
+    "dDurationMs": 970,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 5880,
+    "dDurationMs": 2760,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "통이라는데요?"
+    } ]
+  }, {
+    "tStartMs": 6830,
+    "dDurationMs": 1810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 6840,
+    "dDurationMs": 2240,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "\u003e\u003e 그리고",
+      "isSpeakerChange": 1
+    }, {
+      "utf8": " 비싼",
+      "tOffsetMs": 280
+    }, {
+      "utf8": " 술을",
+      "tOffsetMs": 560
+    }, {
+      "utf8": " 좀",
+      "tOffsetMs": 840
+    }, {
+      "utf8": " 덜",
+      "tOffsetMs": 1120
+    }, {
+      "utf8": " 사게",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " 되는",
+      "tOffsetMs": 1640
+    } ]
+  }, {
+    "tStartMs": 8630,
+    "dDurationMs": 450,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 8640,
+    "dDurationMs": 1840,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "거"
+    }, {
+      "utf8": " 같아요.",
+      "tOffsetMs": 120
+    } ]
+  }, {
+    "tStartMs": 9070,
+    "dDurationMs": 1410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 9080,
+    "dDurationMs": 4400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "\u003e\u003e 연애계",
+      "isSpeakerChange": 1
+    }, {
+      "utf8": " 주당",
+      "tOffsetMs": 320
+    }, {
+      "utf8": " 신동엽이",
+      "tOffsetMs": 520
+    }, {
+      "utf8": " 향에",
+      "tOffsetMs": 960
+    }, {
+      "utf8": " 한번,",
+      "tOffsetMs": 1200
+    } ]
+  }, {
+    "tStartMs": 10470,
+    "dDurationMs": 3010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 10480,
+    "dDurationMs": 4120,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "맛에"
+    }, {
+      "utf8": " 한번",
+      "tOffsetMs": 240
+    }, {
+      "utf8": " 놀랐는데요.",
+      "tOffsetMs": 400
+    } ]
+  }, {
+    "tStartMs": 13470,
+    "dDurationMs": 1130,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 13480,
+    "dDurationMs": 1960,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "\u003e\u003e 어,",
+      "isSpeakerChange": 1
+    }, {
+      "utf8": " 야.",
+      "tOffsetMs": 280
+    } ]
+  }, {
+    "tStartMs": 14590,
+    "dDurationMs": 850,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 14600,
+    "dDurationMs": 1440,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "어,"
+    }, {
+      "utf8": " 근데",
+      "tOffsetMs": 80
+    }, {
+      "utf8": " 맛있다는",
+      "tOffsetMs": 240
+    } ]
+  }, {
+    "tStartMs": 15430,
+    "dDurationMs": 610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 15440,
+    "dDurationMs": 1960,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "\u003e\u003e 네,",
+      "isSpeakerChange": 1
+    }, {
+      "utf8": " 너무",
+      "tOffsetMs": 40
+    }, {
+      "utf8": " 맛있어요.",
+      "tOffsetMs": 160
+    } ]
+  }, {
+    "tStartMs": 16030,
+    "dDurationMs": 1370,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 16040,
+    "dDurationMs": 2920,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "\u003e\u003e 최정안도",
+      "isSpeakerChange": 1
+    }, {
+      "utf8": " 숙성",
+      "tOffsetMs": 480
+    }, {
+      "utf8": " 중이라는데요.",
+      "tOffsetMs": 760
+    } ]
+  }, {
+    "tStartMs": 17390,
+    "dDurationMs": 1570,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 17400,
+    "dDurationMs": 3600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "\u003e\u003e 이렇게",
+      "isSpeakerChange": 1
+    }, {
+      "utf8": " 숙성해서",
+      "tOffsetMs": 280
+    }, {
+      "utf8": " 막",
+      "tOffsetMs": 760
+    }, {
+      "utf8": " 오크",
+      "tOffsetMs": 880
+    }, {
+      "utf8": " 냄새",
+      "tOffsetMs": 960
+    }, {
+      "utf8": " 막",
+      "tOffsetMs": 1400
+    } ]
+  }, {
+    "tStartMs": 18950,
+    "dDurationMs": 2050,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 18960,
+    "dDurationMs": 4080,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "이런"
+    }, {
+      "utf8": " 거",
+      "tOffsetMs": 160
+    }, {
+      "utf8": " 오다리",
+      "tOffsetMs": 280
+    }, {
+      "utf8": " 있으면",
+      "tOffsetMs": 680
+    }, {
+      "utf8": " 오크통이",
+      "tOffsetMs": 1040
+    }, {
+      "utf8": " 있어",
+      "tOffsetMs": 1800
+    } ]
+  }, {
+    "tStartMs": 20990,
+    "dDurationMs": 2050,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 21000,
+    "dDurationMs": 2680,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "가지고"
+    }, {
+      "utf8": " 숙성돼서",
+      "tOffsetMs": 360
+    }, {
+      "utf8": " 약간",
+      "tOffsetMs": 920
+    }, {
+      "utf8": " 어떤",
+      "tOffsetMs": 1080
+    }, {
+      "utf8": " 뭐",
+      "tOffsetMs": 1440
+    }, {
+      "utf8": " 위스키",
+      "tOffsetMs": 1640
+    } ]
+  }, {
+    "tStartMs": 23030,
+    "dDurationMs": 650,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 23040,
+    "dDurationMs": 4080,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "정도나"
+    }, {
+      "utf8": " 이런",
+      "tOffsetMs": 320
+    } ]
+  }, {
+    "tStartMs": 23670,
+    "dDurationMs": 3450,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 23680,
+    "dDurationMs": 3440,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "\u003e\u003e 아,",
+      "isSpeakerChange": 1
+    }, {
+      "utf8": " 진짜로?",
+      "tOffsetMs": 80
+    }, {
+      "utf8": " 대박.",
+      "tOffsetMs": 1200
+    } ]
+  } ]
+}

@@ -1,0 +1,65 @@
+{
+ "sources": {
+  "b": {
+   "file": "b.mp4",
+   "source": "백지영 Baek Z Young",
+   "source_url": "https://www.youtube.com/watch?v=PIs6pYSTYAM",
+   "source_title": "기능 시험용"
+  }
+ },
+ "shorts": [
+  {
+   "id": "t1",
+   "layout": "center",
+   "title": "기능 시험\n원본 두 개와 그림",
+   "title_highlights": [
+    "그림"
+   ],
+   "source": "고은언니 한고은",
+   "segments": [
+    [
+     72.6,
+     75.4,
+     0.5
+    ],
+    [
+     80.2,
+     83.0,
+     0.5
+    ],
+    [
+     "b:60.2",
+     "b:63.2",
+     0.45
+    ]
+   ],
+   "captions": [
+    [
+     80.4,
+     81.8,
+     "다물어지는 거예요?"
+    ],
+    [
+     "b:60.6",
+     "b:62.0",
+     "이게 무슨 일이에요?"
+    ]
+   ],
+   "narration_cues": [
+    {
+     "start": 72.7,
+     "end": 75.3,
+     "text": "틀보다 큰 걸 써야 잘 붙어요"
+    }
+   ],
+   "inserts": [
+    {
+     "start": 73.6,
+     "end": 75.3,
+     "file": "assets/size.png",
+     "license": "직접 제작"
+    }
+   ]
+  }
+ ]
+}

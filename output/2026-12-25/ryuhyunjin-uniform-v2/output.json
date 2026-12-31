@@ -1,0 +1,44 @@
+{
+  "reference": "docs/playbook.md",
+  "recorded_on": "2026-12-25",
+  "source_url": "https://www.youtube.com/watch?v=kqVnpkcuE0E",
+  "shorts": [
+    {
+      "id": "s1_uniform",
+      "source_facts": [
+        {
+          "fact": "류현진이 직접 유니폼을 팔고 팬이 바로 알아보지 못함",
+          "source_timecode": "13:40–13:59"
+        },
+        {
+          "fact": "팬이 류현진 선수냐고 묻고 놀람",
+          "source_timecode": "14:02–14:12"
+        },
+        {
+          "fact": "네일아트를 보고 여성 판매자인 줄 알았다고 말함",
+          "source_timecode": "14:32–14:44"
+        }
+      ],
+      "thumbnail_candidates": [
+        {
+          "title": "류현진 찐팬이 눈앞의\n류현진을 못 알아봄"
+        },
+        {
+          "title": "류현진 유니폼 사러 갔는데\n판매자가 류현진이었다"
+        }
+      ],
+      "selected_title": "류현진 찐팬이 눈앞의\n류현진을 못 알아봄",
+      "selection_reason": "2026-12-25 사용자가 12-23 시안을 선택",
+      "opening_check": "첫 프레임부터 자막과 타이틀 표시, 프레임 확인",
+      "upload_title": {
+        "selected": "류현진 유니폼 사러 나온 찐팬이 눈앞의 류현진을 못 알아봤다"
+      },
+      "description": "류현진 유니폼을 중고로 사러 나온 찐팬. 그런데 물건을 건넨 판매자가 류현진 본인이었어요.\n\n유니폼만 꼼꼼히 살피다 뒤늦게 얼굴을 올려다본 팬은 그대로 카페로 끌려 들어갔어요. 판매글 사진에 네일아트가 보여서 여자분인 줄 알았다고 해요.\n\n거래하신 분의 얼굴은 흐리게 가렸고, 대화는 원본의 일부를 짧게 줄인 것이에요.\n\n출처: 배지현 BaeJihyun https://www.youtube.com/watch?v=kqVnpkcuE0E\n#류현진 #배지현 #중고거래",
+      "hashtags": "#류현진 #배지현 #류현진유니폼 #류현진배지현 #한화이글스 #야구 #야구선수 #야구팬 #중고거래 #당근 #깜짝카메라 #몰래카메라 #유니폼 #찐팬 #연예인유튜브",
+      "unmet_conditions": [
+        "소리를 귀로 듣지 않음",
+        "심사 미실행"
+      ]
+    }
+  ]
+}

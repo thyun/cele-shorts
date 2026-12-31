@@ -1,0 +1,33 @@
+{
+  "t1": [
+    {
+      "segment": 1,
+      "edge": "start",
+      "from": 80.2,
+      "to": 80.082,
+      "status": "moved"
+    },
+    {
+      "segment": 1,
+      "edge": "end",
+      "from": 83.0,
+      "to": 83.516,
+      "status": "moved"
+    },
+    {
+      "segment": 2,
+      "edge": "start",
+      "from": "b:60.2",
+      "to": "b:59.944",
+      "status": "moved"
+    },
+    {
+      "segment": 2,
+      "edge": "end",
+      "from": "b:63.2",
+      "to": "b:63.2",
+      "status": "warning",
+      "reason": "가까운 무음을 찾지 못함(배경음·빠른 말일 수 있음)"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+[
+ {"id":"1_cupnoodle","format":"story","title":"컵라면 바닥을 일부러\n비워 놓은 이유","title_highlights":["일부러"],
+  "script":["원조 컵라면을 자르면 면이 떠 있어요.","면을 작게 만들면 넣기는 쉬운데, 배송하다 흔들려서 부서지거든요.","그래서 컵 바닥보다 크게 만들어서 중간에 끼웠어요.","그런데 이번엔 넣을 때마다 면이 기울고 뒤집혔어요.","만든 사람은 자나 깨나 이 생각만 했대요.","그러다 어느 날 밤, 누워 있는데 천장이 빙글 도는 것 같더래요.","그때 답이 떠올랐어요. 면을 컵에 넣지 말고,","면 위에 컵을 뒤집어씌우자."],
+  "facts":[
+   {"claim":"면이 컵보다 작으면 수송 중 부서져, 컵 바닥보다 큰 면을 중간에 고정(중간보지법). 넣을 때 기울고 뒤집힘. 천장이 돈 듯한 착각 뒤 면 위에 컵을 씌우는 방법을 떠올림","url":"https://www.nissin.com/jp/about/chronicle/","checked_on":"2026-12-25"},
+   {"claim":"컵을 면에 씌우는 역발상으로 해결, 중간에 고정돼 수송 중 부서지지 않음","url":"https://serai.jp/gourmet/1209380","checked_on":"2026-12-25"},
+   {"claim":"면 덩어리에 컵을 씌우는 역발상으로 해결","url":"https://gendai.media/articles/-/75592","checked_on":"2026-12-25"}],
+  "rights":"직접 그린 도형"},
+ {"id":"2_cutter","format":"story","title":"커터칼에 줄이 있는 건\n초콜릿 때문이다","title_highlights":["초콜릿"],
+  "script":["커터칼에 그어진 이 줄, 판초콜릿을 보고 떠올린 거예요.","예전엔 면도날로 종이를 잘랐는데, 무뎌지면 버려야 했어요.","그런데 구두 고치는 사람들은 유리 조각을 깨서 새 날을 만들어 썼대요.","문제는 쇠가 유리처럼 쉽게 안 깨진다는 거였죠.","그래서 초콜릿처럼 미리 줄을 그어 뒀어요.","정작 큰 회사들은 칼이 부러지면 안 된다며 거절했고요.","결국 직접 만든 게 올파예요. 이름부터 '부러뜨리는 날'이라는 뜻이에요."],
+  "facts":[
+   {"claim":"1956년 오카다 요시오가 발명, 초콜릿 조각과 깨진 유리에서 착안","url":"https://olfa.com/pages/about-olfa","checked_on":"2026-12-25"},
+   {"claim":"구두 수선공의 유리 조각, 미군의 판초콜릿, 대형 제조사의 거절, 자기 자금으로 제조","url":"https://www.watch.impress.co.jp/docs/series/yoshimura/2037901.html","checked_on":"2026-12-25"},
+   {"claim":"면도날은 무뎌지면 버려야 했음, 제조사 거절","url":"https://precious.jp/articles/-/13243?page=2","checked_on":"2026-12-25"},
+   {"claim":"상표명은 折る(부러뜨리다)+刃(날)에서 나옴","url":"https://zatsuneta.com/archives/007002.html","checked_on":"2026-12-25"},
+   {"claim":"상표명 어원(위와 같음)","url":"https://en.wikipedia.org/wiki/OLFA","checked_on":"2026-12-25"}],
+  "rights":"직접 그린 도형"},
+ {"id":"3_bubblewrap","format":"story","title":"집 벽에 뽁뽁이를\n바르려던 사람들","title_highlights":["뽁뽁이"],
+  "script":["뽁뽁이는 원래 벽지로 만든 거였어요.","1957년에 두 사람이 샤워 커튼 두 장을 붙여서 올록볼록한 벽지를 만들었거든요.","그런데 안 팔렸어요.","그래서 온실 단열재로 내놨는데, 이것도 반응이 별로였고요.","그러다 비싼 컴퓨터를 배송해야 하는 IBM을 찾아갔어요.","컴퓨터를 이걸로 싸 보자고 한 거죠. 그게 통했어요.","그런데 우리는 겨울만 되면 이걸 다시 창문에 붙이고 있네요."],
+  "facts":[
+   {"claim":"1957년 샤워 커튼 두 장, 벽지 실패, 온실 단열재도 부진, IBM 1401 포장","url":"https://www.mentalfloss.com/history/7-snappy-facts-about-bubble-wrap","checked_on":"2026-12-25"},
+   {"claim":"같은 내용","url":"https://www.todayifoundout.com/index.php/2011/11/bubble-wrap-was-originally-designed-to-be-used-as-w","checked_on":"2026-12-25"},
+   {"claim":"같은 내용","url":"https://en.wikipedia.org/wiki/Bubble_Wrap_(brand)","checked_on":"2026-12-25"}],
+  "rights":"직접 그린 도형"}
+]

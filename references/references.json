@@ -1,12 +1,13 @@
 {
-  "updated_on": "2026-12-14",
+  "updated_on": "2026-12-31",
   "purpose": "쇼핑 쇼츠 원본 소재 목록. scout(.claude/agents/shorts-scout.md)가 카드를 추가하고 편집자가 상태를 갱신한다. 새 소재를 고를 때 이 파일을 먼저 본다.",
   "how_to_use": [
     "상태 흐름: 발견 → 후보 → 1단계 → 사용, 또는 제외. 편집자는 '후보'부터 꺼내 쓴다.",
     "새 카드 형식은 docs/scouting.md '소재 카드 형식'을 따른다. 2026-12-10 이전 항목은 points·note 등 이전 필드를 그대로 둔다.",
     "작업 전에 반드시 `python3 shorts/cli.py history --url 'URL'`로 이력 DB를 다시 조회한다.",
     "원본 이용은 AGENTS.md의 원본 선택 정책을 따른다: 지상파·재사용 금지 명시 원본 제외, 잡지·개인 채널은 허락 미확인(정책상 진행)으로 기록. 배경음악 등 별도 권리는 따로 확인한다.",
-    "같은 URL은 항목 하나로 관리하고 history에 어느 조사에서 다뤘는지 남긴다."
+    "같은 URL은 항목 하나로 관리하고 history에 어느 조사에서 다뤘는지 남긴다.",
+    "발견일부터 7일 동안 선택되지 않은 발견·후보는 제외한다. 기준은 docs/operations.md '후보 재사용과 제외'(2026-12-27 사용자 결정)."
   ],
   "status_values": {
     "발견": "제목·조회수만 보고 고른 원본. 장면·대사 미확인.",
@@ -39,9 +40,96 @@
     "batch3_viral_2026_12_10": {
       "found_on": "2026-12-10",
       "method": "yt-dlp로 매거진 채널 최근 업로드 목록·메타데이터·한국어 자동 자막 확인, 쿠팡 검색으로 상품 존재 확인(YouTube 쇼핑 태그 가능 여부는 업로드 화면에서 별도 확인). 2026-12-10 원본 선택 정책 적용: 지상파 아님, 설명란 재사용 금지 문구 없음."
-    }
+    },
+    "concepts_2026_12_24": "12-24 첫 화면 시안 소재 3건",
+    "concepts_2026_12_27": "12-27 첫 화면 시안 소재 2건 + 발견 1건",
+    "concepts_2026_12_28": "12-28 첫 화면 시안 소재 2건 + 제외 2건",
+    "concepts_2026_12_29": "12-29 첫 화면 시안 소재 2건 + 후보 1건 + 제외 1건",
+    "concepts_2026_12_31": "12-31 첫 화면 시안 소재 2건",
+    "multi_celeb_2026_12_31": "12-31 '한 물건, 연예인 여럿' 제품 후보 3개(원본 8편)"
   },
   "sources": [
+    {
+      "celebrity": "서인영",
+      "title": "이혼 전 물건 싹다 중고로 내놨다가 떼돈 벌게 된 서인영 (+다이어트 떡볶이)",
+      "url": "https://www.youtube.com/watch?v=LBzHE56cDKk",
+      "channel": "개과천선 서인영",
+      "channel_type": "개인",
+      "upload_date": "2026-11-25",
+      "duration": "28:34",
+      "views": "212.9만(2026-12-23 확인)",
+      "license": "표준(license 필드 없음)",
+      "reuse_ban_check": "설명란에 재사용 금지 문구 없음(2026-12-23 확인). 화면 문구는 미확인",
+      "sponsorship": "블라누스 협업 할인·이벤트 표기 있음. 광고 구간(10:18~11:55)은 쓰지 않음",
+      "history_check": "사용 이력 없음(2026-12-23)",
+      "status": "사용",
+      "points": "2:02~4:57, 16:00~16:20, 22:00~22:15 이혼할 때 들고 나온 조명을 당근에 35만 원에 올림. 산 값은 본인 기억으로 500만 원",
+      "found_on": "2026-12-23",
+      "batch": "concepts_2026_12_23",
+      "used": [
+        {
+          "date": "2026-12-23",
+          "job": "seoinyoung-lamp-v3",
+          "item": "이혼할 때 안고 나온 조명을 당근에 올림(s1_lamp)",
+          "output": "output/2026-12-23/seoinyoung-lamp-v3/",
+          "note": "사용자가 고른 시안으로 제작. v1은 자막 밀림 수정 전, v2는 첫 프레임 변경 전. Celeb Dj 2026-12-23 18:00 예약, https://www.youtube.com/shorts/FWEJYSdH3II"
+        }
+      ]
+    },
+    {
+      "celebrity": "류현진, 배지현",
+      "title": "“류현진이 여기서 왜 나와…?\" 본인 유니폼 당근하는 류현진 실존 (깜짝 카메라, 실착 유니폼)",
+      "url": "https://www.youtube.com/watch?v=kqVnpkcuE0E",
+      "channel": "배지현 BaeJihyun",
+      "channel_type": "개인",
+      "upload_date": "2026-01-12",
+      "duration": "17:47",
+      "views": "101만(2026-12-23 확인)",
+      "license": "표준(license 필드 없음)",
+      "reuse_ban_check": "설명란에 재사용 금지 문구 없음(2026-12-23 확인). 화면 문구는 미확인",
+      "sponsorship": "수익금 기부 예정이라고 표기. 일반인 거래자 얼굴이 나와 노출 판단 필요",
+      "history_check": "사용 이력 없음(2026-12-23)",
+      "status": "사용",
+      "points": "6:10~6:45, 13:10~14:41 류현진이 직접 나가 유니폼을 파는데 찐팬이 못 알아봄",
+      "found_on": "2026-12-23",
+      "batch": "concepts_2026_12_23",
+      "scenes": [
+        {
+          "time": "13:35~14:45",
+          "item": "류현진이 얼굴을 가리고 나가 유니폼을 팔고, 찐팬은 유니폼만 확인하다 뒤늦게 알아봄",
+          "first_line": "류현진 선수세요?",
+          "speaker": "다른 출연자(일반인 거래자)",
+          "transcript_basis": "원본 구운 자막 + 자동 자막, 음성 미청취",
+          "product_identified": "한화 이글스 류현진 유니폼(정확한 모델 미확인)",
+          "affiliate": "미확인",
+          "risks": [
+            "일반인 거래자 얼굴 노출"
+          ]
+        }
+      ],
+      "note": "12-25 연예인 이야기형 시안 1번(추천). 끝: '네일아트가 있길래 여성분인 줄 알았는데', '체격이 엄청 크신 분이' / 12-25 사용자가 12-23 시안(못 알아봄)을 골라 제작. 팬 얼굴은 흐리게 처리 / 12-28 사용자 결정으로 흐림을 뺀 v3 제작",
+      "used": "2026-12-25 ryuhyunjin-uniform-v3 (jWgOTx2MOxE, 12-29 17:00 공개 예약. v2는 얼굴 흐림 버전)"
+    },
+    {
+      "celebrity": "최은경",
+      "title": "사길 잘했다🤗 소장 강추 정리템까지! 🌟내돈내산🌟 다이소 쇼핑리스트🛒",
+      "url": "https://www.youtube.com/watch?v=8Vhy53eDdS8",
+      "channel": "최은경의 관리사무소",
+      "channel_type": "개인",
+      "upload_date": "2026-10-02",
+      "duration": "20:36",
+      "views": "74.5만(2026-12-23 확인)",
+      "license": "표준(license 필드 없음)",
+      "reuse_ban_check": "설명란에 재사용 금지 문구 없음(2026-12-23 확인). 화면 문구는 미확인",
+      "sponsorship": "설명란 광고·협찬 표기 없음, 제목에 내돈내산(2026-12-23 확인)",
+      "history_check": "사용 이력 없음(2026-12-23)",
+      "status": "사용",
+      "points": "12:22~12:50 바닥에 구멍이 있는 미니 휴지통. 비닐을 끼우고 뽑아 쓰는 구조, 강아지 배변 봉투가 맞는다고 말함",
+      "found_on": "2026-12-23",
+      "batch": "concepts_2026_12_23",
+      "used": "2026-12-25 choieunkyung-bin-v2 (업로드 대기) / 2026-12-30 사용자가 올리지 않기로 결정(기대가 되지 않음). 다시 권하지 않음",
+      "note": "라벨: ロールゴミ袋用 ゴミ箱(롤 비닐용 휴지통), 2,000원"
+    },
     {
       "celebrity": "서강준·안은진",
       "title": "서강준·안은진 인사이드 백",
@@ -91,6 +179,13 @@
           "item": "아연(s1_zinc) 상단 타이틀 변경본: '서강준 한 말에 / 안은진 반응이 '지겨워'?'",
           "output": "output/2026-12-15/seokangjun-zinc-title",
           "note": "영상은 fullframe-v3 s1과 같음. 아연 편 게시본. 미게시"
+        },
+        {
+          "date": "2026-12-23",
+          "job": "toothcare-celebs-v4",
+          "item": "기획 A '별난 양치템 3가지' 중 서강준·안은진 장면",
+          "output": "output/2026-12-23/toothcare-celebs-v4/",
+          "note": "2026-12-23 사용자 결정으로 업로드 제외(궁금증·재미·정보 모두 약함). 다시 권하지 않음"
         }
       ],
       "remaining": "커플 괄사(2:54~3:15, 1단계 추천 2번·미렌더), 보조배터리 추천 '할아버지'(8:15~8:28), 한교동 '규동'(7:08~7:25)",
@@ -113,7 +208,7 @@
       "views": "10만 (2026-11-11 게시)",
       "license": "표준",
       "sponsorship": "설명란 협찬 표기 없음",
-      "status": "후보",
+      "status": "사용",
       "points": "이상 '날개' '꼭 읽으세요. 저만 힘들 수 없으니까'(5:18~5:42). 책 화면 노출 미확인",
       "found_on": "2026-12-10",
       "batch": "batch3_viral_2026_12_10",
@@ -129,7 +224,9 @@
         "method": "같은 채널 롱폼 업로드 목록(videos 탭)에서 원본 앞뒤 15개 영상 조회수 중앙값 대비",
         "provisional": false,
         "age_days": 37
-      }
+      },
+      "used": "2026-12-23 karina-book-v2 렌더(5:20~5:43 이상 '날개'). 심사 '수정 후 재심', 미게시. 예비로 보류",
+      "correction": "2026-12-23: 책 화면은 원본에 나오지 않음"
     },
     {
       "celebrity": "ITZY 유나",
@@ -140,7 +237,7 @@
       "views": "5만 (2026-12-07 게시)",
       "license": "표준",
       "sponsorship": "카카오톡 선물하기 협찬",
-      "status": "발견",
+      "status": "제외",
       "points": "카카오톡 선물하기 협찬, 단독 상품 위주라 제휴 태그 어려움. 예지가 준 핫팩 물주머니(7:04~7:31)만 가능성",
       "found_on": "2026-12-10",
       "batch": "batch3_viral_2026_12_10",
@@ -157,7 +254,9 @@
         "provisional": true,
         "age_days": 11
       },
-      "status_note": "2026-12-18 사용자 결정: outlier 배수 0.2(게시 11일, 잠정)라 발견으로 내림. 2027-01-06 이후 다시 재서 판단"
+      "status_note": "2026-12-18 사용자 결정: outlier 배수 0.2(게시 11일, 잠정)라 발견으로 내림. 2027-01-06 이후 다시 재서 판단",
+      "excluded_on": "2026-12-27",
+      "exclude_reason": "7일 동안 미선택"
     },
     {
       "celebrity": "송혜교",
@@ -459,7 +558,7 @@
       "celebrity": "화사",
       "title": "화사 W",
       "url": "https://www.youtube.com/watch?v=wG1XyaiT-yU",
-      "status": "후보",
+      "status": "제외",
       "points": "간식, 향수",
       "note": "향수·과자 모두 자막만으로는 제품 미식별. 편집자가 화면에서 브랜드를 확인하지 못하면 이 원본은 버릴 것.",
       "found_on": "2026-12-06",
@@ -537,14 +636,16 @@
         "method": "같은 채널 롱폼 업로드 목록(videos 탭)에서 원본 앞뒤 15개 영상 조회수 중앙값 대비",
         "provisional": false,
         "age_days": 338
-      }
+      },
+      "excluded_on": "2026-12-27",
+      "exclude_reason": "7일 동안 미선택"
     },
     {
       "celebrity": "원희",
       "title": "원희 W",
       "url": "https://www.youtube.com/watch?v=BMJIaeuEq6w",
       "views": "46.4만 / 댓글 311(2026-12-15 확인)",
-      "status": "후보",
+      "status": "제외",
       "points": "파우치템",
       "note": "뷰티 파우치 위주라 혼자 말하는 칭찬이 많음. 7:16 Q&A 구간의 '학생 때 용돈' 대사가 가장 구체적. ILLIT(#13)와 인물 겹침.",
       "found_on": "2026-12-06",
@@ -620,7 +721,9 @@
         "method": "같은 채널 롱폼 업로드 목록(videos 탭)에서 원본 앞뒤 15개 영상 조회수 중앙값 대비",
         "provisional": false,
         "age_days": 335
-      }
+      },
+      "excluded_on": "2026-12-27",
+      "exclude_reason": "7일 동안 미선택"
     },
     {
       "celebrity": "백예린",
@@ -1300,7 +1403,18 @@
       "license": "표준",
       "sponsorship": "설명란 협찬 표기 없음",
       "status": "사용",
-      "used": "output/2026-12-10/asahi-saltpaste s1_saltpaste 렌더(2026-12-10, 미게시)",
+      "used": [
+        {
+          "note": "output/2026-12-10/asahi-saltpaste s1_saltpaste 렌더(2026-12-10, 미게시)"
+        },
+        {
+          "date": "2026-12-23",
+          "job": "toothcare-celebs-v4",
+          "item": "기획 A '별난 양치템 3가지' 중 아사히 장면",
+          "output": "output/2026-12-23/toothcare-celebs-v4/",
+          "note": "2026-12-23 사용자 결정으로 업로드 제외(궁금증·재미·정보 모두 약함). 다시 권하지 않음"
+        }
+      ],
       "points": "벨레다 소금치약 '바닷물이 잘못 입에 들어간 느낌'(3:41~4:09), 바세린 민트 립밤 3개씩(2:06~2:36)",
       "found_on": "2026-12-10",
       "batch": "batch3_viral_2026_12_10",
@@ -1480,6 +1594,11 @@
           "item": "워미스 애착인형(s1_doll), 중앙 배치",
           "output": "output/2026-12-17/kimnayoung-winter-v4/",
           "note": "v1~v3(kimnayoung-winter, -v2, -v3)은 마지막 구간 원본 그래픽이 타이틀과 겹친 전체 화면 비교본, 미게시. v4도 미게시"
+        },
+        {
+          "date": "2026-12-22",
+          "job": "kimnayoung-doll-v6",
+          "item": "워미스 인형(s1_doll), 자막·화면·음량을 고친 판. Celeb Dj 2026-12-22 21:00 예약, https://www.youtube.com/shorts/Rmi6pXCItB4"
         }
       ],
       "remaining": "발 온열기(10:13~10:56, 1단계 추천 2번·미렌더), 안경 세정제 시연(20:03~21:01, 추천 3번·미렌더), 선물 받은 대목(0:29~0:33)",
@@ -1506,7 +1625,7 @@
       "reuse_ban_check": "설명란에 재사용·재업로드 금지 문구 없음(2026-12-14 확인). 화면 문구는 미확인",
       "sponsorship": "위프(Whiff) 탈취제 유료 광고·제휴 링크·이벤트 표기 있음. 광고 구간은 자막상 15:41~17:04",
       "history_check": "history 조회 결과 사용·생성 이력 없음(2026-12-14)",
-      "status": "후보",
+      "status": "사용",
       "found_on": "2026-12-14",
       "found_by": "shorts-scout",
       "scenes": [
@@ -1572,7 +1691,20 @@
         "method": "같은 채널 롱폼 업로드 목록(videos 탭)에서 원본 앞뒤 15개 영상 조회수 중앙값 대비",
         "provisional": true,
         "age_days": 15
-      }
+      },
+      "used": [
+        {
+          "note": "2026-12-23 kimhoyoung-bag-v3 렌더(20:24.8 훅, 19:51~20:29 팔레트 선물). 심사 업로드 추천이었으나 2026-12-23 사용자가 '무엇을 설명하는지 모르겠다, 저퀄리티'로 업로드 제외 결정. 미게시, 다시 올리지 않음"
+        },
+        {
+          "date": "2026-12-23",
+          "job": "toothcare-celebs-v4",
+          "item": "기획 A '별난 양치템 3가지' 중 김호영·최화정 장면",
+          "output": "output/2026-12-23/toothcare-celebs-v4/",
+          "note": "2026-12-23 사용자 결정으로 업로드 제외(궁금증·재미·정보 모두 약함). 다시 권하지 않음"
+        }
+      ],
+      "correction": "2026-12-23: 19:52 장면의 물건은 립밤 스틱이 아니라 거울 달린 립·치크 팔레트. 21:09 안경·거울·양말·빨대는 가방이 아니라 김호영 차 안 장면"
     },
     {
       "celebrity": "최화정",
@@ -1891,6 +2023,1003 @@
       "history": [
         "scout_2026_12_14_gift_talk"
       ]
+    },
+    {
+      "channel_type": "개인",
+      "license": "표준(license 필드 없음)",
+      "reuse_ban_check": "설명란에 재사용 금지 문구 없음(2026-12-24 확인). 화면 문구는 미확인",
+      "history_check": "사용 이력 없음(2026-12-24)",
+      "status": "사용",
+      "found_on": "2026-12-24",
+      "batch": "concepts_2026_12_24",
+      "competition": "미확인",
+      "celebrity": "강주은, 최민수",
+      "title": "⭐️민수 몰래 FLEX⭐️ 올해 산 명품 싹 다 공개! (샤넬, 에르메스, 버버리, 베라왕)",
+      "url": "https://www.youtube.com/watch?v=JwE4ru46TR8",
+      "channel": "깡주은",
+      "upload_date": "2026-07-08",
+      "duration": "31:50",
+      "views": "88.7만(2026-12-24 확인)",
+      "outlier": {
+        "ratio": 1.75,
+        "views": 887348,
+        "neighbor_median": 506000,
+        "checked_on": "2026-12-24",
+        "provisional": false,
+        "age_days": 169
+      },
+      "sponsorship": "설명란에 오메가3유산균 할인 링크, 영상 13:15~16:44 해당 제품 구간. 그 구간은 쓰지 않는다",
+      "scenes": [
+        {
+          "time": "21:17~22:50",
+          "item": "남편에게 말 안 한 쇼핑, 그 순간 걸려 온 최민수 전화",
+          "first_line": "유성이 아빠 전화가 오는 거 있지",
+          "speaker": "본인",
+          "transcript_basis": "자동 자막 + 원본 구운 자막, 음성 미청취",
+          "product_identified": "베라왕 귀걸이(화면 표기, 모델 미확인)",
+          "affiliate": "미확인"
+        },
+        {
+          "time": "2:35~3:55",
+          "item": "명품 산 걸 고백하려고 남편을 다이소에 데려간 이야기",
+          "first_line": "내가 쇼핑하면은 얘기 안 해",
+          "speaker": "본인",
+          "transcript_basis": "자동 자막 + 원본 구운 자막, 음성 미청취",
+          "product_identified": "없음",
+          "affiliate": "미확인"
+        }
+      ],
+      "note": "12-24 시안 1번(추천). 끝: 최민수가 '2만 원 안에서 먹어, 5만 원 안에서 먹어'. 두 번째 장면의 끝은 '그래서 다이소에서 나한테 잘해 줬구나'. 12-25 연예인 이야기형 시안 2번은 두 번째 장면(실제 구간 3:05~4:01)",
+      "used": "2026-12-24 kangjooeun-call-v2 (X7Mu9s3FTHg, 12-30 08:00 공개 예약) / 이전 기록: 2026-12-24 kangjooeun-call-v2 (21:17~22:39 통화 장면, 미게시)"
+    },
+    {
+      "channel_type": "개인",
+      "license": "표준(license 필드 없음)",
+      "reuse_ban_check": "설명란에 재사용 금지 문구 없음(2026-12-24 확인). 화면 문구는 미확인",
+      "history_check": "사용 이력 없음(2026-12-24)",
+      "status": "제외",
+      "found_on": "2026-12-24",
+      "batch": "concepts_2026_12_24",
+      "competition": "미확인",
+      "celebrity": "서인영",
+      "title": "워터밤으로 모두 탕진하고 2개남은 명품백 팔러간 서인영 (+과연 가격은?)",
+      "url": "https://www.youtube.com/watch?v=IcXGMP9tmkU",
+      "channel": "개과천선 서인영",
+      "upload_date": "2026-08-26",
+      "duration": "24:44",
+      "views": "485만(2026-12-24 확인)",
+      "outlier": {
+        "ratio": 1.68,
+        "views": 4851570,
+        "neighbor_median": 2850000,
+        "checked_on": "2026-12-24",
+        "provisional": false,
+        "age_days": 120
+      },
+      "sponsorship": "설명란 협찬 표기 없음",
+      "scenes": [
+        {
+          "time": "4:39~11:28",
+          "item": "샤넬·에르메스 가방 2개 매입 협상",
+          "first_line": "아까 600 얼마라고 얘기했으면서?",
+          "speaker": "본인",
+          "transcript_basis": "자동 자막 + 원본 구운 자막, 음성 미청취",
+          "product_identified": "샤넬 가방(2012~13년쯤), 에르메스 에르백(2021년). 매장 직원 설명",
+          "affiliate": "미확인"
+        }
+      ],
+      "note": "12-24 시안 2번. 샤넬 160만 + 에르메스 260만 제시 → 라이브 방송 5분 출연 등 협상 → 합계 445만 원. 600만 원은 매장 직원의 당시 정가 추정. 매장 직원 얼굴이 나옴. 12-23 조명 편과 인물·소재가 겹침",
+      "shown_on": [
+        "2026-12-24"
+      ],
+      "excluded_on": "2026-12-31",
+      "exclude_reason": "7일 동안 미선택"
+    },
+    {
+      "channel_type": "개인",
+      "license": "표준(license 필드 없음)",
+      "reuse_ban_check": "설명란에 재사용 금지 문구 없음(2026-12-24 확인). 화면 문구는 미확인",
+      "history_check": "사용 이력 없음(2026-12-24)",
+      "status": "제외",
+      "found_on": "2026-12-24",
+      "batch": "concepts_2026_12_24",
+      "competition": "미확인",
+      "celebrity": "송하빈, 곽준빈, 찰스엔터, 통닭천사",
+      "title": "돈 주고 이런 걸 샀다고?(with 곽준빈, 찰스엔터, 송하빈)",
+      "url": "https://www.youtube.com/watch?v=OI7N4h_qmmc",
+      "channel": "통닭천사의 깔깔튜브",
+      "upload_date": "2026-11-27",
+      "duration": "31:05",
+      "views": "84.8만(2026-12-24 확인)",
+      "outlier": {
+        "ratio": 2.0,
+        "views": 847755,
+        "neighbor_median": 423000,
+        "checked_on": "2026-12-24",
+        "provisional": true,
+        "age_days": 27
+      },
+      "sponsorship": "설명란에 타입넘버 핸드크림·바디스크럽 구매 링크, 영상 1:44~4:20 해당 제품 구간. 그 구간은 쓰지 않는다",
+      "scenes": [
+        {
+          "time": "9:36~10:12",
+          "item": "350만 원 주고 산 프라다 재킷",
+          "first_line": "진짜 인생 처음 사 본 거예요",
+          "speaker": "본인",
+          "transcript_basis": "자동 자막 + 원본 구운 자막, 음성 미청취",
+          "product_identified": "프라다 코튼 재킷 코르크 베이지 셀레스테(원본 화면 표기)",
+          "affiliate": "미확인"
+        }
+      ],
+      "note": "12-24 시안 3번. 끝: 결혼식에서 '작업 끝나고 왔어?', '야근하고 왔어?'",
+      "shown_on": [
+        "2026-12-24"
+      ],
+      "excluded_on": "2026-12-31",
+      "exclude_reason": "7일 동안 미선택"
+    },
+    {
+      "channel_type": "개인",
+      "license": "표준(license 필드 없음)",
+      "reuse_ban_check": "설명란에 재사용 금지 문구 없음(2026-12-26 확인). 화면 문구는 미확인",
+      "history_check": "사용 이력 없음(2026-12-26)",
+      "status": "사용",
+      "found_on": "2026-12-26",
+      "batch": "concepts_2026_12_26",
+      "celebrity": "이지혜, 문재완",
+      "title": "이지혜 샤넬, 에르메스 최대 70%에 산 꿀팁 최초공개(국세청 압수 물품 경매)",
+      "url": "https://www.youtube.com/watch?v=rlbB6hx3Ph8",
+      "channel": "밉지않은 관종언니",
+      "upload_date": "2026-11-30",
+      "duration": "18:17",
+      "views": "171.8만(2026-12-26 확인)",
+      "outlier": {
+        "ratio": 2.47,
+        "views": 1718333,
+        "neighbor_median": 689000,
+        "checked_on": "2026-12-26",
+        "provisional": true,
+        "age_days": 26,
+        "method": "앞 4개, 뒤 15개 영상 중앙값"
+      },
+      "sponsorship": "설명란 협찬 표기 없음. 서울옥션 직원이 안내하는 구성이라 협조 관계는 미확인",
+      "competition": "쇼츠 검색 1회 결과 없음(2026-12-26), 전체 확인은 아님",
+      "scenes": [
+        {
+          "time": "9:40~11:26, 15:12~15:52",
+          "item": "샤넬 반지(코코 크러쉬 스몰) 경매",
+          "first_line": "내가 50만 원 줄게",
+          "speaker": "본인",
+          "relation_or_duration": "결혼 앞둔 스태프",
+          "transcript_basis": "자동 자막 + 원본 구운 자막, 음성 미청취",
+          "product_identified": "Chanel Small Coco Crush Ring(원본 경매 화면)",
+          "affiliate": "미확인"
+        },
+        {
+          "time": "0:11~0:20, 13:28~14:01, 16:03~16:11, 17:17~18:10",
+          "item": "결혼 9주년 선물 샤넬 시계",
+          "first_line": "얼마 넣었는지 나도 몰라",
+          "speaker": "본인",
+          "relation_or_duration": "남편, 결혼 9주년",
+          "transcript_basis": "자동 자막 + 원본 구운 자막, 음성 미청취",
+          "product_identified": "샤넬 시계(모델 미확인)",
+          "affiliate": "미확인"
+        }
+      ],
+      "note": "12-26 시안 1번·2번(추천은 2번). 자동 자막은 남편 입금액을 '500만 원'으로 잘못 적음. 원본에 박힌 자막은 200만 원. 시계는 430만 원 낙찰, 수수료 포함 515만 1,400원. 스태프와 주변 응찰자 얼굴이 나옴 / 12-28 시계 시안을 다시 보여 줌",
+      "shown_on": [
+        "2026-12-26",
+        "2026-12-28"
+      ],
+      "used": "12-28 시계 편 제작(output/2026-12-28/leejihye-watch-v2, cyU7KLJuhs0, 12-30 18:00 공개 예약). 반지 장면은 미사용"
+    },
+    {
+      "channel_type": "개인",
+      "license": "표준(license 필드 없음)",
+      "reuse_ban_check": "설명란에 재사용 금지 문구 없음(2026-12-26 확인). 화면 문구는 미확인",
+      "history_check": "사용 이력 없음(2026-12-26)",
+      "status": "후보",
+      "found_on": "2026-12-26",
+      "batch": "concepts_2026_12_26",
+      "celebrity": "선우용여",
+      "title": "빚 갚느라 꼴랑 2개 남은 선우용여 명품백 가격은? (충격결말)",
+      "url": "https://www.youtube.com/watch?v=cEb_tpc-y8E",
+      "channel": "순풍 선우용여",
+      "upload_date": "2025-11-26",
+      "duration": "21:59",
+      "views": "101.6만(2026-12-26 확인)",
+      "outlier": {
+        "ratio": 0.95,
+        "views": 1016280,
+        "neighbor_median": 1050000,
+        "checked_on": "2026-12-26",
+        "provisional": false,
+        "age_days": 395
+      },
+      "sponsorship": "아웃백 광고 포함(설명란 링크, 9분대부터 식당 장면). 그 구간은 쓰지 않는다",
+      "competition": "미확인",
+      "scenes": [
+        {
+          "time": "2:42~3:06, 4:45~6:43, 8:57~9:02",
+          "item": "남편이 사 준 가방 두 개 감정",
+          "first_line": "금액이 많이 나오지가 않아요",
+          "speaker": "감정사(이야기는 본인)",
+          "relation_or_duration": "남편 선물, 30년 넘은 셀린느",
+          "transcript_basis": "자동 자막 + 원본 구운 자막, 음성 미청취",
+          "product_identified": "셀린느 빈티지 백, donna elissa 악어백(원본 화면 표기)",
+          "affiliate": "미확인"
+        }
+      ],
+      "note": "12-26 시안 3번. 배수 1배 미만이지만 원본이 100만 회를 넘고 결말이 분명해 예외로 올림. 끝: 감정가 10만 원, 빨간 가방은 에르메스 아님, '아버지를 다시 그리게 만들었네'",
+      "shown_on": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "channel_type": "개인",
+      "license": "표준(license 필드 없음)",
+      "reuse_ban_check": "설명란에 '사전 동의 없는 외부 사이트 공유나 기사화는 삼가' 문구 있음",
+      "status": "제외",
+      "found_on": "2026-12-26",
+      "batch": "concepts_2026_12_26",
+      "celebrity": "없음(일반 유튜버로 보임)",
+      "title": "매너온도 0℃와 직접 당근 거래 해봤습니다.",
+      "url": "https://www.youtube.com/watch?v=8Hhba-PYSmw",
+      "channel": "어쩔수없는윤화",
+      "upload_date": "2025-12-28",
+      "views": "250만(2026-12-26 확인)",
+      "note": "연예인이 아니고 외부 공유 제한 문구가 있어 제외"
+    },
+    {
+      "channel_type": "개인",
+      "license": "표준(license 필드 없음)",
+      "reuse_ban_check": "설명란에 재사용 금지 문구 없음(2026-12-27 확인). 화면 문구는 미확인",
+      "history_check": "사용 이력 없음(2026-12-27)",
+      "found_on": "2026-12-27",
+      "batch": "concepts_2026_12_27",
+      "status": "사용",
+      "competition": "쇼츠 검색 1회 결과 없음(2026-12-27), 전체 확인은 아님",
+      "celebrity": "장영란, 한창",
+      "title": "의사집안 장영란 시댁에서 '집안 가보'로 내려오는 고려시대 유물 감정가는?(시어머니 폭발,형제의 난)",
+      "url": "https://www.youtube.com/watch?v=ewHc-_msTs8",
+      "channel": "A급 장영란",
+      "upload_date": "2025-11-12",
+      "duration": "20:59",
+      "views": "64.9만(2026-12-27 확인)",
+      "outlier": {
+        "ratio": 1.31,
+        "views": 648595,
+        "neighbor_median": 496000,
+        "checked_on": "2026-12-27",
+        "provisional": false,
+        "age_days": 410
+      },
+      "sponsorship": "필라이트 클리어 광고 포함(5:00~5:55, 18:59~19:37). 그 구간은 쓰지 않는다",
+      "scenes": [
+        {
+          "time": "13:16~13:47, 14:55~15:16, 15:47~16:07",
+          "item": "고려 초기 토기 항아리 감정",
+          "first_line": "거의 한 900년",
+          "speaker": "감정사(반응은 본인)",
+          "relation_or_duration": "시댁 가보, 시아버지가 빌려준 돈 대신 받음",
+          "transcript_basis": "자동 자막 + 원본 구운 자막, 음성 미청취",
+          "product_identified": "고려 초기 토기(감정사 설명)",
+          "affiliate": "미확인",
+          "first_second": {
+            "visual": "항아리 옆에서 입을 크게 벌리고 놀란 장영란",
+            "question": "얼마짜리길래 저렇게 놀라나",
+            "ad_risk": "없음"
+          }
+        }
+      ],
+      "note": "12-27 시안 1번(추천). 예상가 시아버지 200만, 장영란 1000만, 시어머니 3000만, 남편 1억. 끝: 안 깨졌으면 100만 원, 깨져서 30만 원. '아니, 900년인데'. 시부모와 감정사 얼굴이 나옴. 예비 장면: 7:12~9:23 올림픽 복권 병풍 / 12-27 사용자가 골라 제작",
+      "used": "2026-12-27 jangyoungran-jar-v2 렌더, 사용자가 업로드해 12-28 17:00 공개(9bKcysBgk9o)"
+    },
+    {
+      "channel_type": "개인",
+      "license": "표준(license 필드 없음)",
+      "reuse_ban_check": "설명란에 재사용 금지 문구 없음(2026-12-27 확인). 화면 문구는 미확인",
+      "history_check": "사용 이력 없음(2026-12-27)",
+      "found_on": "2026-12-27",
+      "batch": "concepts_2026_12_27",
+      "status": "후보",
+      "competition": "쇼츠 검색 1회 결과 없음(2026-12-27), 전체 확인은 아님",
+      "celebrity": "백지영",
+      "title": "장안의 화제였던 백지영 에르메스 결국... (명품백복원, 수선비용)",
+      "url": "https://www.youtube.com/watch?v=PIs6pYSTYAM",
+      "channel": "백지영 Baek Z Young",
+      "upload_date": "2024-02-09",
+      "duration": "17:33",
+      "views": "130.1만(2026-12-27 확인)",
+      "outlier": {
+        "ratio": 3.41,
+        "views": 1301360,
+        "neighbor_median": 381500,
+        "checked_on": "2026-12-27",
+        "provisional": false,
+        "age_days": 1052
+      },
+      "sponsorship": "달바 광고 포함(1:49~2:20, 8:04~8:28, 15:26~16:24). 그 구간은 쓰지 않는다",
+      "scenes": [
+        {
+          "time": "2:38~2:46, 3:26~3:56, 4:22~4:54, 5:23~5:37, 6:08~6:22",
+          "item": "물에 빠져 수선 맡긴 버킨백",
+          "first_line": "이게 무슨 일이에요?",
+          "speaker": "본인",
+          "relation_or_duration": "60일 만에 돌려받음(원본 자막)",
+          "transcript_basis": "자동 자막 + 원본 구운 자막, 음성 미청취",
+          "product_identified": "에르메스 버킨백",
+          "affiliate": "미확인",
+          "first_second": {
+            "visual": "흰 가방을 들고 놀란 백지영",
+            "question": "왜 다른 색 가방이 돌아왔나",
+            "ad_risk": "낮음"
+          }
+        }
+      ],
+      "note": "12-27 시안 2번. 흰 가방은 제작진 몰래카메라. 끝: 복원된 진짜 가방을 보고 울컥, '와, 이게 이렇게 살아나는구나'. 가방이 물에 빠진 이전 편: https://www.youtube.com/watch?v=cJ_CrPR2ahg (미확인)",
+      "shown_on": [
+        "2026-12-27",
+        "2026-12-31"
+      ]
+    },
+    {
+      "channel_type": "개인",
+      "license": "표준(license 필드 없음)",
+      "reuse_ban_check": "설명란에 재사용 금지 문구 없음(2026-12-27 확인). 화면 문구는 미확인",
+      "history_check": "사용 이력 없음(2026-12-27)",
+      "found_on": "2026-12-27",
+      "batch": "concepts_2026_12_27",
+      "status": "발견",
+      "celebrity": "장영란",
+      "title": "장영란이 27년 동안 개고생하며 모은 명품백 최초공개 (구구절절, 너무웃김)",
+      "url": "https://www.youtube.com/watch?v=MLeXeWiQ8zI",
+      "channel": "A급 장영란",
+      "upload_date": "2025-08-13",
+      "duration": "19:15",
+      "views": "108.3만(2026-12-27 확인)",
+      "outlier": {
+        "ratio": 1.83,
+        "views": 1082931,
+        "neighbor_median": 546000,
+        "checked_on": "2026-12-27",
+        "provisional": false,
+        "age_days": 501
+      },
+      "sponsorship": "설명란 협찬 표기 없음",
+      "note": "13:59~14:33 남편이 큰 실수를 하고 반성문과 함께 사 준 프라다 가방, '들 때마다 남편이 움찔'. 가방을 들어 보이는 구도이고 실수의 내용이 공개되지 않아 12-27 시안에서 뺌"
+    },
+    {
+      "channel_type": "개인",
+      "license": "표준(license 필드 없음)",
+      "history_check": "사용 이력 없음(2026-12-28)",
+      "found_on": "2026-12-28",
+      "batch": "concepts_2026_12_28",
+      "status": "후보",
+      "shown_on": [
+        "2026-12-28",
+        "2026-12-29"
+      ],
+      "celebrity": "한혜진",
+      "title": "자기가 지은 집. 잔인하고 살벌하게 리뷰하기.",
+      "url": "https://www.youtube.com/watch?v=_6VCeVtrmvk",
+      "channel": "한혜진 Han Hye Jin",
+      "upload_date": "2025-08-07",
+      "duration": "20:19",
+      "views": "274.1만(2026-12-28 확인)",
+      "reuse_ban_check": "설명란에 재사용 금지 문장은 없음. 'Copyright © 2025 Merry Go Round Company - All Rights Reserved' 표기 있음(2026-12-28 확인). 화면 문구는 미확인",
+      "outlier": {
+        "ratio": 6.53,
+        "views": 2740758,
+        "neighbor_median": 419500,
+        "checked_on": "2026-12-28",
+        "provisional": false,
+        "age_days": 508
+      },
+      "sponsorship": "삼성 비스포크 AI 원바디 협찬 추정(설명란 이벤트, 16:41~19:45 제품 구간). 그 구간은 쓰지 않는다",
+      "competition": "쇼츠 검색 1회 결과 없음(2026-12-28), 전체 확인은 아님",
+      "scenes": [
+        {
+          "time": "9:56~10:49",
+          "item": "우사를 닮은 별장",
+          "first_second": {
+            "visual": "길게 뻗은 별장 앞에 선 한혜진",
+            "question": "도로에서 뭘 깨달았나",
+            "ad_risk": "없음"
+          },
+          "first_line": "엄마가 자꾸 우사같이 생겼다고",
+          "first_line_elements": [
+            "관계",
+            "의외의 고백"
+          ],
+          "speaker": "본인",
+          "relation_or_duration": "엄마, 3년 살아 본 집",
+          "transcript_basis": "자동 자막 + 원본 구운 자막, 음성 미청취",
+          "product_identified": "없음(집)",
+          "affiliate": "없음"
+        }
+      ],
+      "note": "12-28 시안 1번(추천). 끝: '진짜 우사인 거야', 소를 합성한 원본 화면, '우사 맞더라고', '잘못 지었어'. 설계 6개월 이상은 2:29. 예비 장면: 12:04 상부장, 13:33 난로는 유일하게 잘한 선택"
+    },
+    {
+      "channel_type": "개인",
+      "license": "표준(license 필드 없음)",
+      "history_check": "사용 이력 없음(2026-12-28)",
+      "found_on": "2026-12-28",
+      "batch": "concepts_2026_12_28",
+      "status": "후보",
+      "shown_on": [
+        "2026-12-28"
+      ],
+      "celebrity": "김지민, 김준호, 장영란",
+      "title": "벌써 각방 쓴다는 김지민♥김준호 럭셔리 가성비 신혼집 최초공개 (첫날밤썰, 수면이혼)",
+      "url": "https://www.youtube.com/watch?v=o4uvSygF8rM",
+      "channel": "A급 장영란",
+      "upload_date": "2025-12-24",
+      "duration": "23:09",
+      "views": "141.4만(2026-12-28 확인)",
+      "reuse_ban_check": "설명란에 재사용 금지 문구 없음(2026-12-28 확인). 화면 문구는 미확인",
+      "outlier": {
+        "ratio": 3.99,
+        "views": 1413506,
+        "neighbor_median": 354500,
+        "checked_on": "2026-12-28",
+        "provisional": false,
+        "age_days": 369
+      },
+      "sponsorship": "설명란 협찬 표기 없음",
+      "competition": "쇼츠 검색 1회 결과 없음(2026-12-28), 전체 확인은 아님",
+      "scenes": [
+        {
+          "time": "14:36~15:25",
+          "item": "비밀 연애를 들킨 현관 비밀번호",
+          "first_second": {
+            "visual": "이야기하는 김지민과 입을 벌린 장영란",
+            "question": "비밀번호로 어떻게 들켰나",
+            "ad_risk": "없음"
+          },
+          "first_line": "미쳤어, 진짜",
+          "first_line_elements": [
+            "의외의 고백"
+          ],
+          "speaker": "본인(첫 대사는 장영란)",
+          "relation_or_duration": "비밀 연애 시절 김준호 집",
+          "transcript_basis": "자동 자막 + 원본 구운 자막, 음성 미청취",
+          "product_identified": "안마 의자 언급, 제품 미식별",
+          "affiliate": "미확인"
+        }
+      ],
+      "note": "12-28 시안 2번. 끝: 생일 841130 → 비밀번호 8430으로 홍인규(원본에서는 '인규 선배')가 알아챔, '형, 지민이 만나지?'. 원본 전체는 성적인 농담이 섞여 있어 이 구간만 쓴다"
+    },
+    {
+      "channel_type": "개인",
+      "license": "표준(license 필드 없음)",
+      "found_on": "2026-12-28",
+      "batch": "concepts_2026_12_28",
+      "status": "제외",
+      "celebrity": "한혜진",
+      "title": "!엄마한테 최초 공개! 몰래 산 오토바이 타다 들킨 혜진의 최후｜강원도 가을 여행, 장작 패기, 송어회 먹방",
+      "url": "https://www.youtube.com/watch?v=PDZBUZ8n0ek",
+      "channel": "한혜진 Han Hye Jin",
+      "duration": "16:42",
+      "views": "78.9만(2026-12-28 확인)",
+      "upload_date": "2023-11-10",
+      "excluded_on": "2026-12-28",
+      "exclude_reason": "엄마의 반응이 짧고 결말이 없음. 클럭 유료 광고"
+    },
+    {
+      "channel_type": "개인",
+      "license": "표준(license 필드 없음)",
+      "found_on": "2026-12-28",
+      "batch": "concepts_2026_12_28",
+      "status": "제외",
+      "celebrity": "장영란, 한창",
+      "title": "장영란이 남편이랑 싸우면서까지 사려고 한 살림템? (코스트코 꿀팁)",
+      "url": "https://www.youtube.com/watch?v=JLcfMZtoXDo",
+      "channel": "A급 장영란",
+      "duration": "24:49",
+      "views": "52.4만(2026-12-28 확인)",
+      "upload_date": "2025-08-27",
+      "excluded_on": "2026-12-28",
+      "exclude_reason": "궁금증을 풀 결말이 없음. 갈비 비교도 어느 쪽인지 확인 못 하고 끝남. 케일 판매 구간이 김"
+    },
+    {
+      "channel_type": "개인",
+      "license": "표준(license 필드 없음)",
+      "history_check": "사용 이력 없음(2026-12-29)",
+      "found_on": "2026-12-29",
+      "batch": "concepts_2026_12_29",
+      "status": "사용",
+      "shown_on": [
+        "2026-12-29"
+      ],
+      "celebrity": "한가인, 김동준",
+      "title": "한가인이 남장 메이크업하고 도플갱어 김동준 만나러가면 벌어지는 일 (+ Face ID 재도전)",
+      "url": "https://www.youtube.com/watch?v=IHAi_h1OxYo",
+      "channel": "자유부인 한가인",
+      "upload_date": "2026-02-19",
+      "duration": "22:13",
+      "views": "370.0만(2026-12-29 확인)",
+      "reuse_ban_check": "설명란에 재사용 금지 문구 없음(2026-12-29 확인). 화면 문구는 미확인",
+      "outlier": {
+        "ratio": 4.78,
+        "views": 3699642,
+        "neighbor_median": 773500,
+        "checked_on": "2026-12-29",
+        "provisional": false,
+        "age_days": 313,
+        "neighbors": 16
+      },
+      "sponsorship": "설명란에 협찬 표기 없음",
+      "competition": "쇼츠 검색 1회에서 같은 장면 쇼츠 없음. 같은 채널의 첫 Face ID 시도 롱폼 있음(Zo6tOuGIgpE, 168.0만)",
+      "scenes": [
+        {
+          "time": "19:24~20:37",
+          "item": "김동준 얼굴로 잠근 휴대폰",
+          "first_second": {
+            "visual": "같은 옷을 입은 두 사람이 휴대폰을 들여다봄",
+            "question": "한가인 얼굴로 열릴까",
+            "ad_risk": "없음"
+          },
+          "first_line": "왜 페이스 아이디가 안 됐냐고",
+          "first_line_elements": [
+            "의외의 고백·결과 시연"
+          ],
+          "speaker": "본인",
+          "relation_or_duration": "닮은꼴",
+          "transcript_basis": "자동 자막 + 원본 구운 자막, 음성 미청취",
+          "product_identified": "없음",
+          "affiliate": "없음"
+        }
+      ],
+      "note": "12-29 시안 1번(추천). 끝: 두 번 시도 뒤 '확실하게 안 돼'. 첫 화면(20:16쯤)은 김동준이 다시 확인하는 순간이라 '어 됐다' 음성을 얹으면 한가인이 연 것처럼 보이므로 쓰지 않는다. 배수 이웃은 목록 끝이라 16편뿐",
+      "used": "2026-12-29 hangain-faceid-v2 렌더 / 2026-12-30 사용자가 올리지 않기로 결정(기대가 되지 않음). 다시 권하지 않음"
+    },
+    {
+      "channel_type": "개인",
+      "license": "표준(license 필드 없음)",
+      "history_check": "사용 이력 없음(2026-12-29)",
+      "found_on": "2026-12-29",
+      "batch": "concepts_2026_12_29",
+      "status": "후보",
+      "shown_on": [
+        "2026-12-29"
+      ],
+      "celebrity": "한가인",
+      "title": "명품부터 결혼 예물, 국내 디자이너 브랜드까지 한가인이 23년 동안 모은 주얼리 최초공개 (PPL 아님)",
+      "url": "https://www.youtube.com/watch?v=SzA-E4Mqsec",
+      "channel": "자유부인 한가인",
+      "upload_date": "2026-10-15",
+      "duration": "24:14",
+      "views": "102.3만(2026-12-29 확인)",
+      "reuse_ban_check": "설명란에 재사용 금지 문구 없음(2026-12-29 확인). 화면 문구는 미확인",
+      "outlier": {
+        "ratio": 3.26,
+        "views": 1022990,
+        "neighbor_median": 314000,
+        "checked_on": "2026-12-29",
+        "provisional": false,
+        "age_days": 75
+      },
+      "sponsorship": "설명란과 본인 발언에 광고·협찬 없음",
+      "competition": "쇼츠 검색 1회 결과 없음, 전체 확인은 아님",
+      "scenes": [
+        {
+          "time": "11:14~11:39, 16:23~17:23",
+          "item": "잃어버린 결혼반지와 결혼 목걸이",
+          "first_second": {
+            "visual": "입을 가리고 웃는 한가인",
+            "question": "남편한테서 뭘 가져왔나",
+            "ad_risk": "없음"
+          },
+          "first_line": "이거는 비밀인데",
+          "first_line_elements": [
+            "의외의 고백",
+            "관계"
+          ],
+          "speaker": "본인",
+          "relation_or_duration": "남편, 결혼 때 나눠 찬 목걸이",
+          "transcript_basis": "자동 자막 + 원본 구운 자막, 음성 미청취",
+          "product_identified": "원본 자막 기준 Tiffany & Co. 크로스 펜던트",
+          "affiliate": "판매처 미확인"
+        }
+      ],
+      "note": "12-29 시안 2번. 끝: '오빠 요즘에 그 목걸이 차?' '안 차는데?' '그럼 내놔, 내가 차게'. 반지를 잃어버려서 목걸이를 가져왔다는 인과는 원본에 없으므로 만들지 않는다. 결혼 당시 기사 사진 구간은 빼는 것이 안전"
+    },
+    {
+      "channel_type": "개인",
+      "license": "표준(license 필드 없음)",
+      "history_check": "사용 이력 없음(2026-12-29)",
+      "found_on": "2026-12-29",
+      "batch": "concepts_2026_12_29",
+      "status": "후보",
+      "shown_on": [],
+      "celebrity": "이민정, 이병헌",
+      "title": "※설날 특집※ 블러 해제된 BH와 함께하는 이민정 시댁방문 2탄. *이번에도 허락받고 찍음",
+      "url": "https://www.youtube.com/watch?v=d4c3AACfvEY",
+      "channel": "이민정 MJ",
+      "upload_date": "2026-02-16",
+      "duration": "22:20",
+      "views": "156.8만(2026-12-29 확인)",
+      "reuse_ban_check": "재사용 금지 문장은 없음. 'All Rights Reserved' 표기 있음(2026-12-29 확인). 화면 문구 미확인",
+      "outlier": {
+        "ratio": 4.96,
+        "views": 1568276,
+        "neighbor_median": 316000,
+        "checked_on": "2026-12-29",
+        "provisional": false,
+        "age_days": 316
+      },
+      "sponsorship": "에그드랍(21:16 이후). 그 구간은 쓰지 않는다",
+      "competition": "쇼츠 검색 2회 결과 없음, 전체 확인은 아님",
+      "scenes": [
+        {
+          "time": "3:41~4:30",
+          "item": "시어머니를 알아보는 사람들",
+          "first_second": {
+            "visual": "전 부치는 시어머니 뒤로 계란물 만드는 이병헌",
+            "question": "사람들이 뭐라고 물었나",
+            "ad_risk": "없음"
+          },
+          "first_line": "그래서 요새 어디를 가면은",
+          "first_line_elements": [
+            "관계"
+          ],
+          "speaker": "이병헌 어머니",
+          "relation_or_duration": "며느리와 시어머니",
+          "transcript_basis": "자동 자막 + 원본 구운 자막, 음성 미청취",
+          "product_identified": "없음",
+          "affiliate": "없음"
+        }
+      ],
+      "note": "시안은 만들지 않음. 옛날엔 '이병헌 씨 어머니', 요새는 '이민정 씨 시어머니 아니세요?'. 끝: 이민정 '저는 라이징 스타예요'. 말하는 사람이 연예인 본인이 아니라 12-29 두 시안보다 약하다고 봄"
+    },
+    {
+      "channel_type": "개인",
+      "license": "표준(license 필드 없음)",
+      "history_check": "사용 이력 없음(2026-12-29)",
+      "found_on": "2026-12-29",
+      "batch": "concepts_2026_12_29",
+      "status": "제외",
+      "celebrity": "이혜영",
+      "title": "👜버킨보다 이 가방! 패션리더 이혜영이 30년간 모아온 빈티지 명품백 최초공개 (+구독자 선물🎁)",
+      "url": "https://www.youtube.com/watch?v=GqLmIe9TbXQ",
+      "channel": "혜영이는 못말려",
+      "upload_date": "2026-12-10",
+      "duration": "38:13",
+      "views": "29.8만(2026-12-29 확인)",
+      "excluded_on": "2026-12-29",
+      "exclude_reason": "딸이 가방을 거절한 말이 한 줄뿐이고 이야기로 이어지지 않음. 가방을 들어 보이는 구도"
+    },
+    {
+      "channel_type": "개인",
+      "license": "표준(license 필드 없음)",
+      "history_check": "사용 이력 없음(2026-12-31)",
+      "found_on": "2026-12-31",
+      "batch": "concepts_2026_12_31",
+      "status": "후보",
+      "shown_on": [
+        "2026-12-31"
+      ],
+      "celebrity": "한고은",
+      "title": "청담동 50평 거실에서 고기구워 술 마시는 한고은 부부 근황 (술안주 레시피 3종, 부부토크)",
+      "url": "https://www.youtube.com/watch?v=PWtXUq6FEd8",
+      "channel": "고은언니 한고은",
+      "upload_date": "2026-03-19",
+      "duration": "20:24",
+      "views": "186.6만(2026-12-31 확인)",
+      "reuse_ban_check": "설명란에 재사용 금지 문구 없음(2026-12-31 확인). 화면 문구 미확인",
+      "outlier": {
+        "ratio": 5.68,
+        "views": 1866460,
+        "neighbor_median": 317000,
+        "checked_on": "2026-12-31",
+        "provisional": false,
+        "age_days": 287
+      },
+      "sponsorship": "설명란에 협찬 표기 없음",
+      "competition": "쇼츠 검색 1회 결과 없음, 전체 확인은 아님",
+      "scenes": [
+        {
+          "time": "13:14~13:54",
+          "item": "남편이 10년째 짜다고 한 기름장",
+          "first_second": {
+            "visual": "손짓하며 하소연하는 남편과 고개를 돌린 한고은",
+            "question": "정말 짠가, 먹어 보고 뭐라고 하나",
+            "ad_risk": "없음"
+          },
+          "first_line": "내가 10년째 말하는데 안 믿어",
+          "first_line_elements": [
+            "관계",
+            "기간",
+            "갈등"
+          ],
+          "speaker": "한고은 남편(신영수)",
+          "relation_or_duration": "부부, 10년",
+          "transcript_basis": "자동 자막 + 원본 구운 자막, 음성 미청취",
+          "product_identified": "없음(직접 만든 기름장)",
+          "affiliate": "없음",
+          "coupang": {
+            "status": "없음"
+          }
+        }
+      ],
+      "note": "12-31 시안 1번(추천). 끝: 한고은이 직접 먹고 원본 자막 '확실히 짜네요', '아 몰랐어, 진짜 몰랐어'. 첫 대사는 PD 시식 뒤에 나오므로 앞으로 옮길 때 인과가 바뀌지 않게 한다"
+    },
+    {
+      "channel_type": "개인",
+      "license": "표준(license 필드 없음)",
+      "history_check": "사용 이력 없음(2026-12-31)",
+      "found_on": "2026-12-31",
+      "batch": "concepts_2026_12_31",
+      "status": "후보",
+      "shown_on": [
+        "2026-12-31"
+      ],
+      "celebrity": "한고은",
+      "title": "편식하던 남편도 -20kg 감량시킨 한고은 부부가 아침에 먹는 것 (샐러드 1kg, 부부레시피)",
+      "url": "https://www.youtube.com/watch?v=LcQv9yOh3Wc",
+      "channel": "고은언니 한고은",
+      "upload_date": "2026-03-26",
+      "duration": "18:43",
+      "views": "253.2만(2026-12-31 확인)",
+      "reuse_ban_check": "설명란에 재사용 금지 문구 없음(2026-12-31 확인). 화면 문구 미확인",
+      "outlier": {
+        "ratio": 8.58,
+        "views": 2532498,
+        "neighbor_median": 291500,
+        "checked_on": "2026-12-31",
+        "provisional": false,
+        "age_days": 280
+      },
+      "sponsorship": "셀로닉스 오메가3(8:49~11:55). 그 구간은 쓰지 않는다",
+      "competition": "쇼츠 검색 1회 결과 없음, 전체 확인은 아님",
+      "scenes": [
+        {
+          "time": "14:07~16:10",
+          "item": "CRIMPiT 또띠아 실러",
+          "first_second": {
+            "visual": "허리를 굽혀 두 손으로 또띠아를 꾹 누르는 한고은",
+            "question": "저걸 왜 누르지, 정말 안 새나",
+            "ad_risk": "중간(도구 시연)"
+          },
+          "first_line": "그래서 이게 오늘 제가 보여드릴 킥",
+          "first_line_elements": [],
+          "speaker": "한고은",
+          "relation_or_duration": "없음",
+          "transcript_basis": "자동 자막 + 원본 구운 자막, 음성 미청취",
+          "product_identified": "CRIMPiT(크림핏) 랩 또띠아 실러. 화면 속 노란 뚜껑의 'MPiT' 글자와 모양으로 확인, 크기는 미확인",
+          "affiliate": "YouTube 태그 가능 여부 미확인",
+          "coupang": {
+            "status": "판매 확인",
+            "product": "CRIMP-W-01 CRIMPiT 크림핏 랩 또띠아 메이커 토르티야 실러",
+            "url": "https://www.coupang.com/vp/products/9641153925?itemId=28807623993&vendorItemId=96162022532",
+            "price": 61500,
+            "alt": "대형(10~12인치) https://www.coupang.com/vp/products/9585534864 48,900원",
+            "checked_on": "2026-12-31"
+          }
+        }
+      ],
+      "note": "발견 쇼핑. 12-31 시안 2번. 해외 배송이라 도착 예정이 1월 하순. 소형(6인치)과 대형(10~12인치)이 있고 영상 속 크기는 특정하지 못함. 다이어트·감량 효과로 연결하지 않는다. 구울 때 벌어졌다는 후기가 있어 '속이 안 새는 이유' 타이틀은 쓰지 않는다. 조사: work/2026-12-31/concepts/product-crimpit.md"
+    },
+    {
+      "channel_type": "개인",
+      "license": "표준(license 필드 없음)",
+      "history_check": "사용 이력 없음(2026-12-31)",
+      "found_on": "2026-12-31",
+      "batch": "multi_celeb_2026_12_31",
+      "status": "사용",
+      "shown_on": [
+        "2026-12-31"
+      ],
+      "celebrity": "차예련",
+      "title": "쟁여두는 코스트코 가성비 추천템부터 요즘 잘쓴템까지ㅣ식료품, 간식, 주방템, 건강템, 패션템 추천, 10만 구독 감사 이벤트♥️",
+      "url": "https://www.youtube.com/watch?v=kmnyWQiBglg",
+      "channel": "차장금 차예련",
+      "upload_date": "2025-07-02",
+      "duration": "14:20",
+      "views": "28.6만(2026-12-31 확인)",
+      "reuse_ban_check": "설명란에 재사용 금지 문구 없음(12-31, 키워드 확인). 화면 문구 미확인",
+      "scenes": [
+        {
+          "time": "1:05~1:18",
+          "item": "커클랜드 키친타월",
+          "transcript_basis": "자동 자막 + 원본 구운 자막, 음성 미청취"
+        }
+      ],
+      "note": "'한 물건, 연예인 여럿' 후보 1. 자세한 내용은 work/2026-12-31/product-scout/candidates.md",
+      "used": "output/2026-12-31/kirkland-towel-final (키친타월, QCSq4gBQCyg, 2027-01-01 17:00 공개 예약)"
+    },
+    {
+      "channel_type": "개인",
+      "license": "표준(license 필드 없음)",
+      "history_check": "사용 이력 없음(2026-12-31)",
+      "found_on": "2026-12-31",
+      "batch": "multi_celeb_2026_12_31",
+      "status": "사용",
+      "shown_on": [
+        "2026-12-31"
+      ],
+      "celebrity": "이지혜",
+      "title": "코스트코 고인물 이지혜가 알려주는 쇼핑 목록 최초공개(+애들 음식, 뽕뽑템)",
+      "url": "https://www.youtube.com/watch?v=ZGJ1HkfdRL4",
+      "channel": "밉지않은 관종언니",
+      "upload_date": "2026-04-09",
+      "duration": "18:32",
+      "views": "35.6만(2026-12-31 확인)",
+      "reuse_ban_check": "설명란에 재사용 금지 문구 없음(12-31, 키워드 확인). 화면 문구 미확인",
+      "scenes": [
+        {
+          "time": "14:01~14:20",
+          "item": "커클랜드 키친타월",
+          "transcript_basis": "자동 자막 + 원본 구운 자막, 음성 미청취"
+        }
+      ],
+      "note": "'한 물건, 연예인 여럿' 후보 1. 자세한 내용은 work/2026-12-31/product-scout/candidates.md",
+      "used": "output/2026-12-31/kirkland-towel-final (키친타월, QCSq4gBQCyg, 2027-01-01 17:00 공개 예약)"
+    },
+    {
+      "channel_type": "개인",
+      "license": "표준(license 필드 없음)",
+      "history_check": "사용 이력 없음(2026-12-31)",
+      "found_on": "2026-12-31",
+      "batch": "multi_celeb_2026_12_31",
+      "status": "사용",
+      "shown_on": [
+        "2026-12-31"
+      ],
+      "celebrity": "신다은",
+      "title": "신다은 코스트코 추천템🛒 보이면 무조건 쟁이는 살림템부터 설날 음식까지 싹 쟁여왔습니다✌️",
+      "url": "https://www.youtube.com/watch?v=H3XC5KAhtdE",
+      "channel": "낭만육아 신다은",
+      "upload_date": "2026-02-13",
+      "duration": "10:23",
+      "views": "8.7만(2026-12-31 확인)",
+      "reuse_ban_check": "설명란에 재사용 금지 문구 없음(12-31, 키워드 확인). 화면 문구 미확인",
+      "scenes": [
+        {
+          "time": "1:26~1:55",
+          "item": "커클랜드 키친타월",
+          "transcript_basis": "자동 자막 + 원본 구운 자막, 음성 미청취"
+        }
+      ],
+      "note": "'한 물건, 연예인 여럿' 후보 1. 자세한 내용은 work/2026-12-31/product-scout/candidates.md",
+      "used": "output/2026-12-31/kirkland-towel-final (키친타월, QCSq4gBQCyg, 2027-01-01 17:00 공개 예약)"
+    },
+    {
+      "channel_type": "개인",
+      "license": "표준(license 필드 없음)",
+      "history_check": "사용 이력 없음(2026-12-31)",
+      "found_on": "2026-12-31",
+      "batch": "multi_celeb_2026_12_31",
+      "status": "후보",
+      "shown_on": [
+        "2026-12-31"
+      ],
+      "celebrity": "고소영",
+      "title": "품절주의! 쇼핑퀸 고소영이 코스트코에서 쟁여두는 인생템 (내돈내산, 남편선물)",
+      "url": "https://www.youtube.com/watch?v=Jsq4lWfL1a0",
+      "channel": "고소영",
+      "upload_date": "2026-11-17",
+      "duration": "18:35",
+      "views": "98.7만(2026-12-31 확인)",
+      "reuse_ban_check": "설명란에 재사용 금지 문구 없음(12-31, 키워드 확인). 화면 문구 미확인",
+      "scenes": [
+        {
+          "time": "9:15~9:35",
+          "item": "커클랜드 오가닉 후무스",
+          "transcript_basis": "자동 자막 + 원본 구운 자막, 음성 미청취"
+        }
+      ],
+      "note": "'한 물건, 연예인 여럿' 후보 2. 자세한 내용은 work/2026-12-31/product-scout/candidates.md"
+    },
+    {
+      "channel_type": "개인",
+      "license": "표준(license 필드 없음)",
+      "history_check": "사용 이력 없음(2026-12-31)",
+      "found_on": "2026-12-31",
+      "batch": "multi_celeb_2026_12_31",
+      "status": "후보",
+      "shown_on": [
+        "2026-12-31"
+      ],
+      "celebrity": "강주은",
+      "title": "[ENG SUB]강주은 PICK 코스트코에서 무조건 사야하는 찐 애정템(+보관법,레시피)",
+      "url": "https://www.youtube.com/watch?v=LDm_XWLq4x8",
+      "channel": "깡주은",
+      "upload_date": "2024-12-18",
+      "duration": "26:03",
+      "views": "264.4만(2026-12-31 확인)",
+      "reuse_ban_check": "설명란에 재사용 금지 문구 없음(12-31, 키워드 확인). 화면 문구 미확인",
+      "scenes": [
+        {
+          "time": "2:56~3:40",
+          "item": "esti 스파이시 후무스",
+          "transcript_basis": "자동 자막 + 원본 구운 자막, 음성 미청취"
+        }
+      ],
+      "note": "'한 물건, 연예인 여럿' 후보 2. 자세한 내용은 work/2026-12-31/product-scout/candidates.md"
+    },
+    {
+      "channel_type": "개인",
+      "license": "표준(license 필드 없음)",
+      "history_check": "사용 이력 없음(2026-12-31)",
+      "found_on": "2026-12-31",
+      "batch": "multi_celeb_2026_12_31",
+      "status": "후보",
+      "shown_on": [
+        "2026-12-31"
+      ],
+      "celebrity": "브라이언",
+      "title": "21년차 코스트코 고인물 브라이언이 무조건 사오는 필수템 최초공개 | ENG",
+      "url": "https://www.youtube.com/watch?v=J6B0TYLDc5A",
+      "channel": "더브라이언 The Brian",
+      "upload_date": "2026-03-24",
+      "duration": "15:47",
+      "views": "110.5만(2026-12-31 확인)",
+      "reuse_ban_check": "설명란에 재사용 금지 문구 없음(12-31, 키워드 확인). 화면 문구 미확인",
+      "scenes": [
+        {
+          "time": "9:30~9:55",
+          "item": "Blue Moose 후무스",
+          "transcript_basis": "자동 자막 + 원본 구운 자막, 음성 미청취"
+        }
+      ],
+      "note": "'한 물건, 연예인 여럿' 후보 2. 자세한 내용은 work/2026-12-31/product-scout/candidates.md"
+    },
+    {
+      "channel_type": "개인",
+      "license": "표준(license 필드 없음)",
+      "history_check": "사용 이력 없음(2026-12-31)",
+      "found_on": "2026-12-31",
+      "batch": "multi_celeb_2026_12_31",
+      "status": "후보",
+      "shown_on": [
+        "2026-12-31"
+      ],
+      "celebrity": "차예련",
+      "title": "2025 최고의 아이템 👑｜셀 수 없는 재구매 찐템 공개, 화장품, 리빙, 주방, 아이간식, 영양제, 비타민, 샴푸, 에센스, 강추템",
+      "url": "https://www.youtube.com/watch?v=yUoKxmbRqpE",
+      "channel": "차장금 차예련",
+      "upload_date": "2025-12-31",
+      "duration": "11:16",
+      "views": "13.5만(2026-12-31 확인)",
+      "reuse_ban_check": "설명란에 재사용 금지 문구 없음(12-31, 키워드 확인). 화면 문구 미확인",
+      "scenes": [
+        {
+          "time": "2:43~3:25",
+          "item": "올리브오일(애플로히아)",
+          "transcript_basis": "자동 자막 + 원본 구운 자막, 음성 미청취"
+        }
+      ],
+      "note": "'한 물건, 연예인 여럿' 후보 3. 자세한 내용은 work/2026-12-31/product-scout/candidates.md"
+    },
+    {
+      "channel_type": "개인",
+      "license": "표준(license 필드 없음)",
+      "history_check": "사용 이력 없음(2026-12-31)",
+      "found_on": "2026-12-31",
+      "batch": "multi_celeb_2026_12_31",
+      "status": "후보",
+      "shown_on": [
+        "2026-12-31"
+      ],
+      "celebrity": "이민정, 이병헌",
+      "title": "최소 3번 이상 구매한 제품들로만 모았습니다! 온가족이 즐겨먹는 이민정네 식료품 리뷰",
+      "url": "https://www.youtube.com/watch?v=efI4rKoZBgs",
+      "channel": "이민정 MJ",
+      "upload_date": "2026-02-10",
+      "duration": "16:28",
+      "views": "49.3만(2026-12-31 확인)",
+      "reuse_ban_check": "설명란에 재사용 금지 문구 없음(12-31, 키워드 확인). 화면 문구 미확인",
+      "scenes": [
+        {
+          "time": "1:52~2:06",
+          "item": "올리브오일+그릭요거트",
+          "transcript_basis": "자동 자막 + 원본 구운 자막, 음성 미청취"
+        }
+      ],
+      "note": "'한 물건, 연예인 여럿' 후보 3. 자세한 내용은 work/2026-12-31/product-scout/candidates.md"
     }
   ]
 }
