@@ -48,3 +48,6 @@ node_modules/
 *.tiff
 *.heic
 *.HEIC
+
+# yt-dlp metadata (download URLs contain the local IP address)
+*.info.json
