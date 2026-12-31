@@ -4,7 +4,7 @@
 ``{"start": s, "end": s, "text": "...", "volume": 0.25}`` in source seconds.
 Each cue marks a stretch with no spoken dialogue (no caption overlaps it)
 inside one segment. The renderer only prepares it: the MP4 shows the
-narration line in its own boxed style, and the CapCut draft gets a
+narration line in its own style, and the CapCut draft gets a
 ``narration`` text segment (to be voiced with CapCut's text-to-speech in the
 app) while the original audio under it is lowered to ``volume``. No voice is
 generated here.

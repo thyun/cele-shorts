@@ -24,6 +24,8 @@ import os
 import re
 import subprocess
 
+from sources import locate, table_of
+
 SEARCH = 0.5          # seconds searched on each side of an edge
 MIN_PAUSE = 0.08      # shortest quiet stretch counted as a pause
 LEAD_IN = 0.04        # kept before the first sound of a segment
@@ -124,6 +126,9 @@ def _timed_points(short):
         points += [start, end]
     for start, end, *_ in short.get("editorial_notes", []):
         points += [start, end]
+    for item in short.get("inserts", []):
+        points += [item["start"], item["end"]]
+    points += [item["at"] for item in short.get("sound_effects", [])]
     return points
 
 
@@ -177,7 +182,15 @@ def snap_short(short, pauses_for):
 def snap_plan(plan, source):
     """Snap every short of a plan; returns (new plan, {short id: report})."""
     snapped, reports = copy.deepcopy(plan), {}
+    table = table_of(plan, source)
+
+    def pauses(start, end):
+        # The middle of the window is the edge itself, so it names the right source.
+        entry, middle = locate(table, (start + end) / 2)
+        base, half = (start + end) / 2 - middle, (end - start) / 2
+        return [(base + a, base + b) for a, b in detect_pauses(entry["path"], middle - half, middle + half)]
+
     for i, short in enumerate(plan["shorts"]):
         snapped["shorts"][i], reports[short["id"]] = snap_short(
-            short, lambda start, end: detect_pauses(source, start, end))
+            short, pauses)
     return snapped, reports

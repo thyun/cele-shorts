@@ -39,9 +39,11 @@ CAPTION_CC = {"size": 14.0, "y": -0.46875, "border": 40.0}
 SOURCE_CC = {"size": 7.0, "y": -0.6359, "border": 25.0}
 DISCLOSURE_CC = {"size": 6.0}
 # Mid-video narration line (2026-12-02): on the caption line, which has no
-# dialogue caption at that moment, smaller and on a dark box so the channel's
-# voice reads differently from the speaker's words.
-NARRATION_CC = {"size": 11.0, "y": CAPTION_CC["y"], "box": "#000000", "box_alpha": 0.72}
+# dialogue caption at that moment. Bold gothic with a soft shadow and no box
+# (2026-12-31 user choice; the dark box looked dated), so the channel's voice
+# reads differently from the speaker's outlined words.
+NARRATION_CC = {"size": 9.9, "y": CAPTION_CC["y"],
+                "shadow": {"alpha": 0.9, "diffuse": 30.0, "distance": 3.0, "angle": -90.0}}
 
 TITLE_SIZE = round(TITLE_CC["size"] * TEXT_PX_PER_SIZE)      # 95
 TITLE_LINE_PITCH = 132                                        # measured line-to-line distance
@@ -54,7 +56,8 @@ CAPTION_MAX_WIDTH = W - 120
 SOURCE_SIZE = round(SOURCE_CC["size"] * UI_PX_PER_SIZE)      # 45
 SOURCE_STROKE = 3
 DISCLOSURE_SIZE = round(DISCLOSURE_CC["size"] * UI_PX_PER_SIZE)  # 39
-NARRATION_SIZE = round(NARRATION_CC["size"] * TEXT_PX_PER_SIZE)  # 58
+NARRATION_SIZE = round(NARRATION_CC["size"] * UI_PX_PER_SIZE)  # 64
+NARRATION_BLUR = 7
 # AppleSDGothicNeo ink sits about 3px above CapCut's text when drawn with
 # anchor "mm"; the title font needs no correction.
 UI_INK_OFFSET = 3
@@ -106,11 +109,23 @@ def ui_font(size):
     return f
 
 
-def fit_size(text, size, max_width, minimum=30):
+def narration_font(size):
+    """Bold face of the system gothic; a .ttc needs the face index, not a variation."""
+    for index in range(20):
+        try:
+            f = ImageFont.truetype(UI_FONT, size, index=index)
+        except OSError:
+            break
+        if f.getname() == ("Apple SD Gothic Neo", "Bold"):
+            return f
+    return ui_font(size)
+
+
+def fit_size(text, size, max_width, minimum=30, face=None):
     """Largest size (step 2) at or below ``size`` whose line fits ``max_width``."""
     probe = ImageDraw.Draw(Image.new("RGBA", (1, 1)))
-    lines = text.split("\n")
-    while size > minimum and max(probe.textlength(l, font=font(size)) for l in lines) > max_width:
+    lines, face = text.split("\n"), face or font
+    while size > minimum and max(probe.textlength(l, font=face(size)) for l in lines) > max_width:
         size -= 2
     return size
 

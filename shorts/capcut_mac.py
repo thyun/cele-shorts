@@ -9,6 +9,8 @@ import unicodedata
 import uuid
 from pathlib import Path
 
+from filename import safe_title
+
 
 # CapCut app version -> draft "new_version" written by that app on macOS.
 SUPPORTED_VERSIONS = {"9.8.0": "193.0.0", "9.9.0": "195.0.0"}
@@ -21,11 +23,7 @@ def app_project_name(date, job, short_id, upload_title=None):
     Characters a folder name cannot hold are replaced, whitespace collapsed."""
     if not upload_title or not upload_title.strip():
         return f"{date}-{job}-{short_id}-mac98"
-    title = unicodedata.normalize("NFC", upload_title)
-    title = "".join(" " if unicodedata.category(c).startswith("C") else c for c in title)
-    title = title.replace("/", "／").replace(":", "：")
-    title = " ".join(title.split()).strip(" .")
-    return f"{date}-{title}"
+    return f"{date}-{safe_title(upload_title)}"
 
 
 def _unique_folder(root, name):

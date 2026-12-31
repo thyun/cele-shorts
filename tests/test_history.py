@@ -4,12 +4,21 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
-os.environ["SHORTS_DB_TABLE_PREFIX"] = "shorts_test_"
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "shorts"))
 import history
 from history import lookup, record_generation, record_uses, video_id
+
+
+class RenderedNameTests(unittest.TestCase):
+    def test_prefers_upload_title_and_still_finds_older_renders(self):
+        with tempfile.TemporaryDirectory() as directory:
+            output, short = Path(directory), {"id": "s1", "upload_title": "업로드 제목"}
+            self.assertEqual(history.rendered_name(output, short), "s1")
+            (output / "업로드 제목.mp4").touch()
+            self.assertEqual(history.rendered_name(output, short), "업로드 제목")
 
 
 class VideoIdTests(unittest.TestCase):
@@ -27,6 +36,11 @@ class VideoIdTests(unittest.TestCase):
 @unittest.skipUnless((ROOT / ".env").is_file(), "DB 접속 정보(.env)가 없음")
 class HistoryDbTests(unittest.TestCase):
     def setUp(self):
+        # Set on the module itself: another test may have imported history already,
+        # and an environment variable would then be too late (it wiped the real tables).
+        patcher = patch.object(history, "PREFIX", f"shorts_test_{os.getpid()}_")
+        patcher.start()
+        self.addCleanup(patcher.stop)
         self.conn = history.connect(ROOT)
         self._drop()
         self.conn.close()
@@ -37,6 +51,7 @@ class HistoryDbTests(unittest.TestCase):
         self.conn.close()
 
     def _drop(self):
+        assert history.PREFIX.startswith("shorts_test_")
         with self.conn.cursor() as cur:
             cur.execute(f"DROP TABLE IF EXISTS {history.PREFIX}source_uses, {history.PREFIX}generations")
 

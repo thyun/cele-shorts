@@ -9,7 +9,11 @@ from title_style import title_ranges
 import captions as caption_fx
 import layout
 from narration import narration_clips, narration_cues, volume_pieces
+from filename import output_name
 from crop import segment_crop, source_dimensions
+from inserts import area, inserts as plan_inserts, prepare as prepare_insert
+from sfx import sound_effects
+from sources import label_windows, locate, table_of
 if sys.platform == "darwin":
     from capcut_mac import create_mac98_draft
 with open(os.environ["SHORTS_PLAN"], encoding="utf-8") as plan_file:
@@ -18,8 +22,8 @@ SHORTS, SRC = plan["shorts"], os.environ["SHORTS_SOURCE"]
 
 ROOT = os.path.abspath(os.environ["SHORTS_DRAFTS"])
 os.makedirs(ROOT, exist_ok=True)
-SRC_ABS = os.path.abspath(SRC)
-SOURCE_SIZE = source_dimensions(SRC_ABS)
+SOURCES = table_of(plan, os.path.abspath(SRC))
+SOURCE_SIZES = {entry["path"]: source_dimensions(entry["path"]) for entry in SOURCES}
 SPEED = float(os.environ.get("SHORTS_SPEED", "1.2"))
 END_FADE = float(os.environ.get("SHORTS_END_FADE", "0.2"))
 if SPEED <= 0:
@@ -97,6 +101,9 @@ for s in SHORTS:
     cues = narration_cues(s)
     if cues:
         script.add_track(cc.TrackType.text, "narration")
+    overlays = plan_inserts(s, os.environ["SHORTS_WORK"], SPEED)
+    if overlays:
+        script.add_track(cc.TrackType.video, "inserts", relative_index=1)
 
     segs = s["segments"]
     offs, acc = [], 0.0
@@ -111,7 +118,9 @@ for s in SHORTS:
     total = acc
 
     for i, ((a, b, cx), o) in enumerate(zip(segs, offs)):
-        crop_width, crop_height, crop_top = segment_crop(s, i, SOURCE_SIZE)
+        entry, local = locate(SOURCES, a)
+        base = a - local  # start of this source on the internal timeline
+        crop_width, crop_height, crop_top = segment_crop(s, i, SOURCE_SIZES[entry["path"]])
         x0 = max(0.0, min(1 - crop_width, cx - crop_width / 2))
         crop = cc.CropSettings(
             upper_left_x=x0, upper_left_y=crop_top,
@@ -127,7 +136,7 @@ for s in SHORTS:
             speed = SPEED
             if len(pieces) == 1:
                 target = trange(seg_start_us, seg_end_us - seg_start_us)
-                source = trange(tim(f"{a}s"), tim(f"{b-a}s"))
+                source = trange(tim(f"{local:.6f}s"), tim(f"{b-a:.6f}s"))
             else:
                 # Exact target edges; CapCut derives the speed (SPEED within rounding).
                 speed = None
@@ -135,10 +144,10 @@ for s in SHORTS:
                 tb = (seg_end_us if j == len(pieces) - 1
                       else seg_start_us + round((pb - a) * 1_000_000 / SPEED))
                 target = trange(ta, tb - ta)
-                source = trange(round(pa * 1_000_000), round((tb - ta) * SPEED))
-            mat = cc.VideoMaterial(SRC_ABS, crop_settings=crop)
+                source = trange(round((pa - base) * 1_000_000), round((tb - ta) * SPEED))
+            mat = cc.VideoMaterial(entry["path"], crop_settings=crop)
             seg = cc.VideoSegment(mat, target, source_timerange=source, speed=speed,
-                                  volume=volume)
+                                  volume=volume * entry["volume"])
             seg.add_background_filling("blur", 0.75)
             if END_FADE and i == len(segs) - 1 and j == len(pieces) - 1:
                 seg.add_fade(0, round(END_FADE * 1_000_000))
@@ -172,13 +181,29 @@ for s in SHORTS:
     color_ranges(script, len(s["title"]),
                  title_ranges(s))
 
-    source = cc.TextSegment(
-        f"출처: {s['source']}", trange(tim(f"{base_start}s"), tim(f"{base_total-base_start}s")),
-        style=cc.TextStyle(size=layout.SOURCE_CC["size"], color=(1, 1, 1), align=1),
-        clip_settings=cc.ClipSettings(transform_y=layout.SOURCE_CC["y"]),
-        border=cc.TextBorder(color=(0, 0, 0), width=layout.SOURCE_CC["border"]),
-    )
-    script.add_segment(source, "source")
+    placed = []
+    for k, item in enumerate(overlays, 1):
+        oa = to_out(item["start"])
+        ob = to_out(item["end"], oa)
+        entry, _ = locate(SOURCES, segs[item["segment"]][0])
+        w, h, _ = area(s, item["segment"], SOURCE_SIZES[entry["path"]])
+        # Same file as in the MP4; the footage is centred in the draft, so is this.
+        path = prepare_insert(item, (w, h), f"{os.environ['SHORTS_PNG']}/{s['id']}_insert{k}")
+        start_us, end_us = round(oa * 1_000_000), round(ob * 1_000_000)
+        script.add_segment(cc.VideoSegment(
+            cc.VideoMaterial(path), trange(start_us, end_us - start_us),
+            source_timerange=trange(0, end_us - start_us), volume=0.0), "inserts")
+        placed.append((oa, ob, item["credit"]))
+    windows = [(o, o + (b - a) / SPEED) for (a, b, _), o in zip(segs, offs)]
+    windows[-1] = (windows[-1][0], base_total)
+    for text, oa, ob in label_windows(s, SOURCES, windows, placed):
+        start_us, end_us = round(oa * 1_000_000), round(ob * 1_000_000)
+        script.add_segment(cc.TextSegment(
+            text, trange(start_us, end_us - start_us),
+            style=cc.TextStyle(size=layout.SOURCE_CC["size"], color=(1, 1, 1), align=1),
+            clip_settings=cc.ClipSettings(transform_y=layout.SOURCE_CC["y"]),
+            border=cc.TextBorder(color=(0, 0, 0), width=layout.SOURCE_CC["border"]),
+        ), "source")
     if layout.disclosure(s):
         script.add_segment(cc.TextSegment(
             layout.disclosure(s), trange(tim(f"{base_start}s"), tim(f"{base_total-base_start}s")),
@@ -228,13 +253,28 @@ for s in SHORTS:
         start_us, end_us = round(oa * 1_000_000), round(ob * 1_000_000)
         script.add_segment(cc.TextSegment(
             cue["text"], trange(start_us, end_us - start_us),
-            style=cc.TextStyle(size=layout.NARRATION_CC["size"], color=(1, 1, 1), align=1),
+            style=cc.TextStyle(size=layout.capcut_size(
+                layout.NARRATION_CC,
+                layout.fit_size(cue["text"], layout.NARRATION_SIZE, layout.CAPTION_MAX_WIDTH,
+                                face=layout.narration_font),
+                layout.NARRATION_SIZE), bold=True, color=(1, 1, 1), align=1),
             clip_settings=cc.ClipSettings(transform_y=layout.NARRATION_CC["y"]),
-            background=cc.TextBackground(color=layout.NARRATION_CC["box"],
-                                         alpha=layout.NARRATION_CC["box_alpha"],
-                                         round_radius=0.3),
-        ), "narration")
-        layout.capcut_font(script.materials.texts[-1])
+            shadow=cc.TextShadow(**layout.NARRATION_CC["shadow"]),
+        ), "narration")  # no font set: CapCut's system gothic, as for the source label
+
+    lanes = []  # an effect still ringing pushes the next one to another track
+    for effect in sorted(sound_effects(s), key=lambda item: to_out(item["at"])):
+        material = cc.AudioMaterial(effect["path"])
+        start_us, skip_us = round(to_out(effect["at"]) * 1_000_000), round(effect["skip"] * 1_000_000)
+        length_us = min(material.duration - skip_us, round(total * 1_000_000) - start_us)
+        lane = next((k for k, end in enumerate(lanes) if end <= start_us), len(lanes))
+        if lane == len(lanes):
+            lanes.append(0)
+            script.add_track(cc.TrackType.audio, f"sfx{lane + 1}", relative_index=lane)
+        lanes[lane] = start_us + length_us
+        script.add_segment(cc.AudioSegment(
+            material, trange(start_us, length_us), source_timerange=trange(skip_us, length_us),
+            volume=effect["volume"]), f"sfx{lane + 1}")
 
     for a, b, text in s.get("editorial_notes", []):
         start_us, end_us = round(to_out(a) * 1_000_000), round(to_out(b) * 1_000_000)
@@ -262,7 +302,7 @@ for s in SHORTS:
     if sys.platform == "darwin":
         create_mac98_draft(
             os.path.join(ROOT, s["id"]),
-            os.path.join(os.environ["SHORTS_OUTPUT"], f"{s['id']}.mp4"),
+            os.path.join(os.environ["SHORTS_OUTPUT"], f"{output_name(s)}.mp4"),
             s["id"],
             ROOT,
             upload_title=s.get("upload_title"),

@@ -7,6 +7,8 @@ from urllib.parse import parse_qs, urlparse
 import pymysql
 from dotenv import load_dotenv
 
+from filename import output_name
+
 PREFIX = os.environ.get("SHORTS_DB_TABLE_PREFIX", "shorts_")
 
 SCHEMA = """
@@ -100,11 +102,20 @@ def lookup(conn, identifier=None):
     return {"uses": uses, "generations": generations}
 
 
-def record_generation(root, plan, output, conn=None):
+def rendered_name(output, short):
+    """Stem of the rendered files; renders before 2026-12-28 were named after the ID."""
+    name = output_name(short)
+    return name if (output / f"{name}.mp4").is_file() else short["id"]
+
+
+def record_generation(root, plan, output, conn=None, drafts=True):
     output = Path(output)
     for short in plan["shorts"]:
-        for artifact in (output / f"{short['id']}.mp4", output / f"{short['id']}.srt",
-                         output / "capcut_drafts" / short["id"] / "draft_content.json"):
+        name = rendered_name(output, short)
+        artifacts = [output / f"{name}.mp4", output / f"{name}.srt"]
+        if drafts:
+            artifacts.append(output / "capcut_drafts" / short["id"] / "draft_content.json")
+        for artifact in artifacts:
             if not artifact.is_file():
                 raise FileNotFoundError(artifact)
     identifier = video_id(plan["source_url"])
@@ -113,6 +124,8 @@ def record_generation(root, plan, output, conn=None):
     context = {"record": f"{relative}/plan.json", "date": date, "job": job}
     refs = [{"url": plan["source_url"], "title": plan.get("source_title"),
              "channel": plan["shorts"][0]["source"], "role": "source", **context},
+            *[{"url": item["source_url"], "title": item.get("source_title"), "channel": item["source"],
+               "role": "source", **context} for item in plan.get("sources", {}).values()],
             *[ref | context | {"role": "creative_reference"} for ref in plan.get("references", [])]]
     review_path = output / "upload-review.json"
     review = json.loads(review_path.read_text(encoding="utf-8")) if review_path.exists() else None
@@ -131,7 +144,7 @@ def record_generation(root, plan, output, conn=None):
         with conn.cursor() as cur:
             for s in plan["shorts"]:
                 cur.execute(sql, (identifier, date, job, s["id"], s["title"], json.dumps(s["segments"]),
-                                  f"{relative}/{s['id']}.mp4", permission, publication, verdicts.get(s["id"])))
+                                  f"{relative}/{rendered_name(output, s)}.mp4", permission, publication, verdicts.get(s["id"])))
     finally:
         if own:
             conn.close()

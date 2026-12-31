@@ -72,7 +72,28 @@ def segment_crop(short, index, source_size=None):
         # Same aspect as the output frame, so nothing is letterboxed.
         width = min(1.0, height / aspect * OUTPUT_WIDTH / fill)
         return width, height, top
+    if (fill is None and "height" in override and "width" not in override
+            and "crop_width" not in short and isinstance(height, (int, float))):
+        # Centre layout: a closer crop stays 1:1, so the footage keeps its size on screen.
+        return min(1.0, height / aspect), height, top
     return override.get("width", short.get("crop_width", square_width)), height, top
+
+
+def uneven_segments(short, sizes):
+    """[(segment index, footage height px)] that are not 1:1 in the centre layout.
+
+    ``sizes`` holds each segment's source (width, height). Footage that changes
+    height from cut to cut looks restless (2026-12-31 user feedback), so the CLI
+    rejects it unless the short explains why in ``mixed_crop``."""
+    if frame_height(short) is not None:
+        return []
+    result = []
+    for index, (w, h) in enumerate(sizes):
+        width, height, _ = segment_crop(short, index, (w, h))
+        pixels = round(OUTPUT_WIDTH * height * h / (width * w))
+        if abs(pixels - OUTPUT_WIDTH) > OUTPUT_WIDTH * 0.01:
+            result.append((index, pixels))
+    return result
 
 
 def validate_crops(short):

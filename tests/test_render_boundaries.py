@@ -28,7 +28,7 @@ class RenderBoundaryTests(unittest.TestCase):
                 "-c:v", "libx264", "-c:a", "aac", "-shortest", str(source),
             ], check=True)
             short = {
-                "id": "boundary", "layout": "center", "title": "First line\nSecond line",
+                "id": "boundary", "upload_title": "경계 시험: 100% 진짜", "layout": "center", "title": "First line\nSecond line",
                 "title_highlights": ["First"], "source": "Channel",
                 "segments": [[0, 0.49, 0.5], [1.05, 1.4, 0.5]],
                 "captions": [],
@@ -47,7 +47,7 @@ class RenderBoundaryTests(unittest.TestCase):
             }):
                 spec.loader.exec_module(module)
                 module.build(short)
-            result = root / "output/boundary.mp4"
+            result = root / "output/경계 시험： 100% 진짜.mp4"
             pixels = subprocess.check_output([
                 "ffmpeg", "-v", "error", "-i", str(result), "-an",
                 "-vf", "crop=2:2:540:960,format=rgb24",

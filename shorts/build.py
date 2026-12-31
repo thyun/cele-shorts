@@ -1,15 +1,19 @@
 import json, math, os, subprocess, sys
-from PIL import Image, ImageDraw
+from PIL import Image, ImageDraw, ImageFilter
 import layout
 from layout import W, H, font, CAPTION_SIZE, CAPTION_STROKE, CAPTION_Y
 import captions as caption_fx
 from title_style import title_parts
 from narration import narration_clips, narration_cues
+from filename import output_name
 from crop import frame_height, segment_crop, source_dimensions
+from inserts import area, inserts as plan_inserts, prepare as prepare_insert
+from sfx import check_effects, sound_effects
+from sources import label_windows, locate, table_of
 with open(os.environ["SHORTS_PLAN"], encoding="utf-8") as plan_file:
     plan = json.load(plan_file)
 SHORTS, SRC = plan["shorts"], os.environ["SHORTS_SOURCE"]
-SOURCE_SIZE = None
+SOURCES, SOURCE_SIZES = table_of(plan, SRC), {}
 
 OUT = os.environ["SHORTS_OUTPUT"]
 SPEED = float(os.environ.get("SHORTS_SPEED", "1.2"))
@@ -44,6 +48,23 @@ def text_png(path, text, size, y, fill, stroke, box=None, max_width=None, center
     if box:
         d.rounded_rectangle((x + bb[0] - 40, y + bb[1] - 24, x + bb[0] + tw + 40, y + bb[1] + th + 24), 28, fill=box)
     d.text((x, y), text, font=f, fill=fill, stroke_width=stroke, stroke_fill=stroke and (0, 0, 0, 255))
+    im.save(path)
+
+
+def narration_png(path, text):
+    """Narration line: white bold gothic over a soft shadow, on the caption row."""
+    size = layout.fit_size(text, layout.NARRATION_SIZE, layout.CAPTION_MAX_WIDTH,
+                           face=layout.narration_font)
+    f, at = layout.narration_font(size), (W / 2, CAPTION_Y + layout.UI_INK_OFFSET)
+    shadow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    ImageDraw.Draw(shadow).text((at[0], at[1] + 3), text, font=f, anchor="mm", fill=(0, 0, 0, 255),
+                                stroke_width=3, stroke_fill=(0, 0, 0, 255))
+    shadow = shadow.filter(ImageFilter.GaussianBlur(layout.NARRATION_BLUR))
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    for _ in range(2):  # one pass is too faint on bright footage
+        im.alpha_composite(shadow)
+    ImageDraw.Draw(im).text(at, text, font=f, anchor="mm", fill="white",
+                            stroke_width=1, stroke_fill=(0, 0, 0, 150))
     im.save(path)
 
 
@@ -188,10 +209,13 @@ def srt_time(t):
     return f"{ms//3600000:02d}:{ms//60000%60:02d}:{ms//1000%60:02d},{ms%1000:03d}"
 
 
+def source_size(path):
+    if path not in SOURCE_SIZES:
+        SOURCE_SIZES[path] = source_dimensions(path)
+    return SOURCE_SIZES[path]
+
+
 def build(s):
-    global SOURCE_SIZE
-    if SOURCE_SIZE is None:
-        SOURCE_SIZE = source_dimensions(SRC)
     clips = narration_clips(s, os.environ["SHORTS_WORK"])
     segs = s["segments"]
     offs, acc = [], 0.0
@@ -213,16 +237,27 @@ def build(s):
     # layout "center": width-fitted footage 40px above centre. "full": frame_height tall, centred.
     fg_scale = "1080:-2" if fill is None else f"1080:{fill}"
     fg_y = "(H-h)/2-40" if fill is None else "(H-h)/2"
+    # A cue that names its volume (0 for a hand-over between sources) is lowered here too, so
+    # the preview has room for the voice; other cues keep the original sound in the MP4.
+    quiet = [cue for cue, written in zip(narration_cues(s), s.get("narration_cues", [])) if "volume" in written]
     for i, (a, b, cx) in enumerate(segs):
-        crop_width, crop_height, crop_top = segment_crop(s, i, SOURCE_SIZE)
-        inputs += ["-ss", f"{a}", "-t", f"{b-a}", "-i", SRC]
+        entry, local = locate(SOURCES, a)
+        crop_width, crop_height, crop_top = segment_crop(s, i, source_size(entry["path"]))
+        inputs += ["-ss", f"{local:.6f}", "-t", f"{b-a:.6f}", "-i", entry["path"]]
+        # Sources can differ in sample rate and channels; concat needs one format.
+        level = "" if len(SOURCES) == 1 else f"aresample=48000,aformat=channel_layouts=stereo,volume={entry['volume']},"
+        level += "".join(
+            f"volume={cue['volume']}:enable='between(t,{cue['start'] - a:.3f},{cue['end'] - a:.3f})',"
+            for cue in quiet if a <= cue["start"] and cue["end"] <= b)
         x = max(0.0, min(1 - crop_width, cx - crop_width / 2))
+        # The fps filter can add a frame per segment; exact counts keep captions in step.
+        frames = round((offs[i] + (b - a) / SPEED) * FPS) - round(offs[i] * FPS)
         fc.append(
             f"[{i}:v]trim=duration={b-a:.6f},split[bg{i}][fg{i}];"
             f"[bg{i}]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,gblur=sigma=40,eq=brightness=-0.15[b{i}];"
             f"[fg{i}]crop=iw*{crop_width}:ih*{crop_height}:iw*{x:.6f}:ih*{crop_top},scale={fg_scale}[f{i}];"
-            f"[b{i}][f{i}]overlay=0:{fg_y},setsar=1,setpts=(PTS-STARTPTS)/{SPEED},fps=30,format=yuv420p[v{i}];"
-            f"[{i}:a]atrim=duration={b-a:.6f},asetpts=PTS-STARTPTS,afade=t=in:d=0.04,afade=t=out:st={b-a-0.04:.3f}:d=0.04,atempo={SPEED}[a{i}]"
+            f"[b{i}][f{i}]overlay=0:{fg_y},setsar=1,setpts=(PTS-STARTPTS)/{SPEED},fps={FPS},tpad=stop_mode=clone:stop_duration=0.2,trim=end_frame={frames},setpts=PTS-STARTPTS,format=yuv420p[v{i}];"
+            f"[{i}:a]atrim=duration={b-a:.6f},asetpts=PTS-STARTPTS,{level}afade=t=in:d=0.04,afade=t=out:st={b-a-0.04:.3f}:d=0.04,atempo={SPEED},apad,atrim=duration={frames / FPS:.6f}[a{i}]"
         )
     n = len(segs)
     fc.append("".join(f"[v{i}][a{i}]" for i in range(n)) + f"concat=n={n}:v=1:a=1[cv][ca]")
@@ -230,14 +265,26 @@ def build(s):
         fc.append(f"[ca]afade=t=out:st={max(0, total-END_FADE):.6f}:d={END_FADE}[audio]")
 
     # 오버레이 PNG: 상단 후킹 문구 + 하단 자막
-    pngs = []
+    pngs, clips_over = [], []
+    placed = []
+    for k, item in enumerate(plan_inserts(s, os.environ["SHORTS_WORK"], SPEED), 1):
+        oa = to_out(item["start"])
+        ob = to_out(item["end"], oa)
+        entry, _ = locate(SOURCES, segs[item["segment"]][0])
+        w, h, dy = area(s, item["segment"], source_size(entry["path"]))
+        path = prepare_insert(item, (w, h), f"{PNG_DIR}/{s['id']}_insert{k}")
+        clips_over.append((path, oa, ob, (H - h) // 2 + dy, item["video"]))
+        placed.append((oa, ob, item["credit"]))
     tp = f"{PNG_DIR}/{s['id']}_title.png"
     title_png(tp, s)
     pngs.append((tp, 0.0, total))
-    source_png = f"{PNG_DIR}/{s['id']}_source.png"
-    text_png(source_png, f"출처: {s['source']}", layout.SOURCE_SIZE, layout.SOURCE_Y,
-             (255, 255, 255, 255), layout.SOURCE_STROKE, center=True, face=layout.ui_font)
-    pngs.append((source_png, 0.0, total))
+    windows = [(o, o + (b - a) / SPEED) for (a, b, _), o in zip(segs, offs)]
+    for k, (text, oa, ob) in enumerate(label_windows(s, SOURCES, windows, placed), 1):
+        source_png = f"{PNG_DIR}/{s['id']}_source{k}.png"
+        text_png(source_png, text, layout.SOURCE_SIZE, layout.SOURCE_Y, (255, 255, 255, 255),
+                 layout.SOURCE_STROKE, max_width=layout.CAPTION_MAX_WIDTH, center=True, face=layout.ui_font)
+        # "between" includes both ends: stop just short so two labels never share a frame.
+        pngs.append((source_png, oa, ob if ob >= total - 1e-6 else ob - 0.005))
     if layout.disclosure(s):
         disclosure_png = f"{PNG_DIR}/{s['id']}_disclosure.png"
         left_text_png(disclosure_png, layout.disclosure(s), layout.DISCLOSURE_SIZE,
@@ -256,16 +303,13 @@ def build(s):
             pngs.append((p, oa, ob))
         srt.append((oa + intro_duration, ob + intro_duration, t))
 
-    # Mid-video narration: boxed line on the caption row; the voice itself is
+    # Mid-video narration: a line on the caption row; the voice itself is
     # added in CapCut (text-to-speech), so the MP4 keeps the original audio.
-    box = tuple(int(layout.NARRATION_CC["box"][i:i + 2], 16) for i in (1, 3, 5)) + (
-        round(layout.NARRATION_CC["box_alpha"] * 255),)
     for k, cue in enumerate(narration_cues(s), 1):
         oa = to_out(cue["start"])
         ob = to_out(cue["end"], oa)
         p = f"{PNG_DIR}/{s['id']}_narration{k}.png"
-        text_png(p, cue["text"], layout.NARRATION_SIZE, CAPTION_Y, (255, 255, 255, 255), 0,
-                 box=box, max_width=layout.CAPTION_MAX_WIDTH - 80, center=True)
+        narration_png(p, cue["text"])
         pngs.append((p, oa, ob))
         srt.append((oa + intro_duration, ob + intro_duration, cue["text"]))
     srt.sort(key=lambda item: item[0])
@@ -287,6 +331,12 @@ def build(s):
         pngs.append((p, to_out(a), to_out(b)))
 
     last = "cv"
+    for j, (p, oa, ob, y, moving) in enumerate(clips_over):
+        inputs += ["-i", p]
+        shift = f"[{n}:v]setpts=PTS-STARTPTS+{oa:.6f}/TB[m{j}];" if moving else ""
+        picture = f"[m{j}]" if moving else f"[{n}:v]"
+        fc.append(f"{shift}[{last}]{picture}overlay=0:{y}:enable='between(t,{oa:.3f},{ob - 0.005:.3f})'[p{j}]")
+        last, n = f"p{j}", n + 1
     for j, (p, oa, ob) in enumerate(pngs):
         inputs += ["-i", p]
         idx = n + j
@@ -297,10 +347,24 @@ def build(s):
         inputs += ["-framerate", str(FPS), "-i", pattern]
         fc.append(f"[{last}][{n + len(pngs)}:v]overlay=0:{CAPTION_BAND_TOP}:eof_action=pass[cap]")
         last = "cap"
-    out = f"{OUT}/{s['id']}.mp4"
+    sound = "audio" if END_FADE else "ca"
+    effects = sound_effects(s)
+    check_effects(s, to_out)
+    first = inputs.count("-i")
+    for k, effect in enumerate(effects):
+        inputs += ["-i", effect["path"]]
+        fc.append(f"[{first + k}:a]atrim=start={effect['skip']},asetpts=PTS-STARTPTS,aresample=48000,"
+                  f"aformat=channel_layouts=stereo,volume={effect['volume']},"
+                  f"adelay={round(to_out(effect['at']) * 1000)}:all=1[x{k}]")
+    if effects:
+        fc.append(f"[{sound}]aresample=48000,aformat=channel_layouts=stereo[dry]")
+        fc.append("[dry]" + "".join(f"[x{k}]" for k in range(len(effects)))
+                  + f"amix=inputs={len(effects) + 1}:duration=first:normalize=0,alimiter=limit=0.97:level=0[mix]")
+        sound = "mix"
+    out = f"{OUT}/{output_name(s)}.mp4"
     base = os.path.join(PNG_DIR, f"{s['id']}_base.mp4") if clips else out
     cmd = ["ffmpeg", "-v", "error", "-n"] + inputs + [
-        "-filter_complex", ";".join(fc), "-map", f"[{last}]", "-map", "[audio]" if END_FADE else "[ca]",
+        "-filter_complex", ";".join(fc), "-map", f"[{last}]", "-map", f"[{sound}]",
         "-t", f"{total:.6f}",
         "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p",
         "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", base,
@@ -327,7 +391,7 @@ def build(s):
         if "outro" in clips:
             start = intro_duration + base_duration
             srt.append((start, start + clips["outro"]["duration"], clips["outro"]["text"]))
-    with open(f"{OUT}/{s['id']}.srt", "x", encoding="utf8") as subtitle:
+    with open(f"{OUT}/{output_name(s)}.srt", "x", encoding="utf8") as subtitle:
         subtitle.write("\n\n".join(
             f"{i}\n{srt_time(a)} --> {srt_time(b)}\n{text}"
             for i, (a, b, text) in enumerate(srt, 1)

@@ -4,7 +4,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "shorts"))
 from cli import validate_visual_options
-from crop import segment_crop
+from crop import segment_crop, uneven_segments
 
 
 class VisualOptionsTests(unittest.TestCase):
@@ -29,6 +29,17 @@ class VisualOptionsTests(unittest.TestCase):
         self.assertEqual(segment_crop(short, 0, (1920, 1080)), (0.5625, 1.0, 0.0))
         self.assertEqual(segment_crop(short, 0, (1080, 1920)), (1.0, 0.5625, 0.21875))
         self.assertEqual(segment_crop(short, 0, (1440, 1080)), (0.75, 1.0, 0.0))
+
+    def test_centre_height_alone_stays_square(self):
+        short = {"id": "test", "layout": "center", "segments": [[10, 15, 0.5], [20, 25, 0.5], [30, 35, 0.5]],
+                 "segment_crops": [{}, {"height": 0.7, "top": 0.0}, {"width": 0.52, "height": 0.67}]}
+        validate_visual_options(short)
+        width, height, top = segment_crop(short, 1, (1920, 1080))
+        self.assertAlmostEqual(width * 1920, height * 1080)
+        self.assertEqual((height, top), (0.7, 0.0))
+        self.assertEqual(uneven_segments(short, [(1920, 1080)] * 3), [(2, 783)])
+        full = short | {"layout": "full"}
+        self.assertEqual(uneven_segments(full, [(1920, 1080)] * 3), [])
 
     def test_invalid_crop_height(self):
         for height in (0, -0.1, 1.1, "full", float("nan")):
@@ -85,7 +96,7 @@ class VisualOptionsTests(unittest.TestCase):
         self.assertAlmostEqual(width, 0.7 * 1080 / 1920 * 1080 / 1920)  # frame_height 1920 by default
         centre = base | {"layout": "center"}
         validate_visual_options(centre)
-        self.assertEqual(segment_crop(centre, 0, (1920, 1080))[0], 0.5625)
+        self.assertAlmostEqual(segment_crop(centre, 0, (1920, 1080))[0], 0.39375)  # height alone stays 1:1
         legacy_full = base | {"frame_height": 1600}  # plans written before "layout"
         validate_visual_options(legacy_full)
         for bad in (base, base | {"layout": "middle"},

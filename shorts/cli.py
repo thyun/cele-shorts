@@ -11,8 +11,12 @@ from urllib.parse import urlparse
 from title_style import highlight_color, title_parts
 from narration import check_cue_lengths, narration_clips, narration_cues
 from history import connect, import_json, lookup, record_generation, record_uses, video_id
-from crop import validate_crops
+from crop import source_dimensions, uneven_segments, validate_crops
+from filename import check_upload_title, output_name
 from silence import snap_plan
+from inserts import LONG, credits, inserts
+from sfx import sound_effects
+from sources import KEY, locate, resolve, restore, volume_gaps, written
 import captions as caption_fx
 import layout
 
@@ -72,6 +76,10 @@ def main():
     for cmd in (prepare, sub.add_parser("render", help="검토된 plan.json으로 MP4, SRT 및 캡컷 초안 생성")):
         cmd.add_argument("--date", type=valid_date, default=date.today().isoformat())
         cmd.add_argument("--job", type=valid_job, required=True)
+    prepare.add_argument("--source", metavar="키",
+                         help="이미 준비한 작업 폴더에 추가 원본으로 내려받기(예: b → b.mp4)")
+    sub.choices["render"].add_argument("--no-capcut", action="store_true",
+                                       help="캡컷 초안 없이 MP4와 SRT만 생성(캡컷이 열려 있어도 됨)")
     args = parser.parse_args()
     if args.command == "history":
         conn = connect(ROOT)
@@ -82,7 +90,16 @@ def main():
     work = ROOT / "work" / args.date / args.job
     output = ROOT / "output" / args.date / args.job
     if args.command == "prepare":
-        work.mkdir(parents=True, exist_ok=False)
+        name = args.source or "long"
+        if args.source:
+            if not re.fullmatch(KEY, args.source) or args.source == "long":
+                raise ValueError("--source는 long이 아닌 영문 소문자 이름이어야 합니다")
+            if not (work / "long.mp4").is_file():
+                raise FileNotFoundError("먼저 --source 없이 기본 원본을 준비하세요")
+            if (work / f"{name}.mp4").exists():
+                raise FileExistsError(work / f"{name}.mp4")
+        else:
+            work.mkdir(parents=True, exist_ok=False)
         print(f"작업 폴더: {work}", flush=True)
         conn = connect(ROOT)
         known = lookup(conn, video_id(args.url))
@@ -93,13 +110,13 @@ def main():
             "-f", "bv*[height<=1080][ext=mp4]+ba[ext=m4a]/b[height<=1080]",
             "--merge-output-format", "mp4", "--write-info-json", "--write-subs", "--write-auto-subs",
             "--sub-langs", "ko-orig,ko", "--convert-subs", "srt",
-            "-o", str(work / "long.%(ext)s"), "--", args.url,
+            "-o", str(work / f"{name}.%(ext)s"), "--", args.url,
         ], check=True)
-        if not (work / "long.mp4").is_file():
-            raise FileNotFoundError(f"다운로드된 MP4가 없습니다: {work / 'long.mp4'}")
-        if not list(work.glob("long.*.srt")):
+        if not (work / f"{name}.mp4").is_file():
+            raise FileNotFoundError(f"다운로드된 MP4가 없습니다: {work / f'{name}.mp4'}")
+        if not list(work.glob(f"{name}.*.srt")):
             print("한국어 자막이 없습니다. 전사 또는 수동 대본이 필요합니다.", file=sys.stderr)
-        metadata = json.loads((work / "long.info.json").read_text(encoding="utf-8"))
+        metadata = json.loads((work / f"{name}.info.json").read_text(encoding="utf-8"))
         record_uses(conn, [{
             "url": args.url, "title": metadata["title"], "channel": metadata.get("uploader"),
             "role": "prepared", "date": args.date, "job": args.job,
@@ -115,17 +132,28 @@ def main():
         raise FileNotFoundError(f"롱폼 영상이 없습니다: {source}")
     if not isinstance(plan.get("shorts"), list) or not plan["shorts"]:
         raise ValueError("plan.json에는 비어 있지 않은 shorts 목록이 필요합니다")
-    seen = set()
+    for item in plan.get("sources", {}).values() if isinstance(plan.get("sources", {}), dict) else ():
+        if isinstance(item, dict):
+            video_id(item.get("source_url") or "")
+    speed = float(os.environ.get("SHORTS_SPEED", "1.2"))
+    plan = resolve(plan, work)
+    table = plan["_sources"]
+    sizes = {entry["path"]: source_dimensions(entry["path"]) for entry in table}
+    show = lambda t: written(table, t) if t >= 100_000 else f"{t:.2f}"
+    seen, files = set(), set()
     for short in plan["shorts"]:
         name = valid_job(short["id"])
         if name in seen:
             raise ValueError(f"중복 쇼츠 ID: {name}")
         seen.add(name)
         title_parts(short)
-        upload_title = short.get("upload_title")
-        if upload_title is not None and (not isinstance(upload_title, str)
-                                         or not upload_title.strip() or "\n" in upload_title):
-            raise ValueError(f"{name}: upload_title은 줄바꿈 없는 한 줄 문자열이어야 합니다")
+        check_upload_title(short)
+        if not short.get("upload_title"):
+            print(f"{name}: upload_title이 없어 파일명에 쇼츠 ID를 씁니다", file=sys.stderr)
+        file_name = output_name(short).casefold()
+        if file_name in files:
+            raise ValueError(f"{name}: 다른 쇼츠와 파일명(업로드 제목)이 같습니다")
+        files.add(file_name)
         highlight_color(short)
         if not short["segments"]:
             raise ValueError(f"{name}: 영상 구간이 없습니다")
@@ -136,9 +164,25 @@ def main():
             if not text or not any(a <= start < end <= b for a, b, _ in short["segments"]):
                 raise ValueError(f"{name}: 자막이 한 구간에 속해야 합니다")
         validate_visual_options(short)
+        reason = short.get("mixed_crop")
+        if reason is not None and (not isinstance(reason, str) or not reason.strip()):
+            raise ValueError(f"{name}: mixed_crop에는 1:1을 벗어나는 이유를 적습니다")
+        uneven = uneven_segments(short, [sizes[locate(table, a)[0]["path"]] for a, _, _ in short["segments"]])
+        if uneven and not reason:
+            listed = ", ".join(f"{index}번 {pixels}px" for index, pixels in uneven)
+            raise ValueError(f"{name}: 중앙 영상이 1:1(1080px)이 아닌 구간이 있습니다: {listed}. "
+                             "segment_crops에 height만 적으면 1:1로 잘립니다. 꼭 필요하면 mixed_crop에 이유를 적으세요")
         narration_clips(short, work)
         narration_cues(short)
-        check_cue_lengths(short, float(os.environ.get("SHORTS_SPEED", "1.2")))
+        check_cue_lengths(short, speed)
+        sound_effects(short)
+        for k, item in enumerate(inserts(short, work, speed), 1):
+            if item["seconds"] > LONG:
+                print(f"{name}: 삽입 자료 {k}가 {item['seconds']:.1f}초입니다. 2초 안팎을 권합니다", file=sys.stderr)
+        if len(table) > 1:
+            for key, volume in volume_gaps(short, table):
+                print(f"{name}: 원본 {key}의 소리 크기가 많이 다릅니다. "
+                      f"sources.{key}.volume을 {volume}쯤으로 맞춰 보세요", file=sys.stderr)
         if short.get("boundary_snap", True) not in (True, False):
             raise ValueError(f"{name}: boundary_snap은 true 또는 false여야 합니다")
 
@@ -148,9 +192,9 @@ def main():
         for item in report:
             edge = "시작" if item["edge"] == "start" else "끝"
             if item["status"] == "moved":
-                print(f"[무음 보정] {name} 구간 {item['segment']} {edge}: {item['from']:.2f} → {item['to']:.2f}")
+                print(f"[무음 보정] {name} 구간 {item['segment']} {edge}: {show(item['from'])} → {show(item['to'])}")
             else:
-                print(f"[무음 경고] {name} 구간 {item['segment']} {edge} {item['from']:.2f}: {item['reason']}",
+                print(f"[무음 경고] {name} 구간 {item['segment']} {edge} {show(item['from'])}: {item['reason']}",
                       file=sys.stderr)
 
     output.mkdir(parents=True, exist_ok=False)
@@ -158,6 +202,8 @@ def main():
     png.mkdir(parents=True, exist_ok=False)
     snapped_plan = png / "plan.snapped.json"
     snapped_plan.write_text(json.dumps(plan, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    for item in (item for report in snap_reports.values() for item in report):
+        item["from"], item["to"] = written(table, item["from"]), written(table, item["to"])
     (output / "boundary_snap.json").write_text(
         json.dumps(snap_reports, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     env = os.environ | {
@@ -165,11 +211,16 @@ def main():
         "SHORTS_WORK": str(work), "SHORTS_OUTPUT": str(output),
         "SHORTS_PNG": str(png), "SHORTS_DRAFTS": str(output / "capcut_drafts"),
     }
-    for script in ("build.py", "capcut.py"):
+    for script in ("build.py",) if args.no_capcut else ("build.py", "capcut.py"):
         subprocess.run([sys.executable, str(ROOT / "shorts" / script)], env=env, check=True)
+    lines = {line: None for short in plan["shorts"] for line in credits(inserts(short, work, speed))}
+    if lines:
+        (output / "credits.txt").write_text("\n".join(lines) + "\n", encoding="utf-8")
+        print(f"업로드 설명에 넣을 자료 표기: {output / 'credits.txt'}")
+    plan = restore(plan)
     (output / "plan.json").write_text(json.dumps(plan, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     if plan.get("source_url"):
-        record_generation(ROOT, plan, output)
+        record_generation(ROOT, plan, output, drafts=not args.no_capcut)
     else:
         print("source_url이 없어 중앙 제작 이력을 기록하지 못했습니다.", file=sys.stderr)
     print(f"결과: {output}")
